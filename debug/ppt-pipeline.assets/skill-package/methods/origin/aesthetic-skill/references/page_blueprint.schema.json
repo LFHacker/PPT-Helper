@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PPT 页面视觉语法蓝图",
+  "type": "object",
+  "required": [
+    "page_id",
+    "page_goal",
+    "core_message",
+    "relation",
+    "visual_form",
+    "nodes"
+  ],
+  "properties": {
+    "page_id": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "string",
+          "minLength": 1
+        }
+      ]
+    },
+    "page_goal": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 80
+    },
+    "core_message": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 100
+    },
+    "relation": {
+      "type": "string",
+      "enum": [
+        "causal_chain",
+        "process_sequence",
+        "chronological_timeline",
+        "comparison",
+        "hierarchy",
+        "cycle_feedback",
+        "composition",
+        "progression",
+        "claim_evidence",
+        "independent_list"
+      ]
+    },
+    "visual_form": {
+      "type": "string",
+      "minLength": 2
+    },
+    "reading_direction": {
+      "type": "string"
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "role"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 28
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "cause",
+              "center",
+              "child",
+              "claim",
+              "comparison_subject",
+              "effect",
+              "evidence",
+              "item",
+              "parent",
+              "stage",
+              "step"
+            ]
+          },
+          "importance": {
+            "type": "string",
+            "enum": [
+              "primary",
+              "support",
+              "context"
+            ]
+          }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "time_markers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "comparison_axes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "center_node": {
+      "type": "string"
+    },
+    "progression_metric": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "visual_anchor": {
+      "type": "string"
+    },
+    "style_intent": {
+      "type": "string"
+    },
+    "anti_patterns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,3674 @@
+{
+  "version": 1,
+  "corpus_dir": "ppt",
+  "page_root": "skills\\8.ppt学习.aesthetic.skill\\references\\pages",
+  "deck_count": 5,
+  "page_count": 104,
+  "decks": [
+    {
+      "file": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+      "slide_count": 33,
+      "record_start": 0,
+      "record_end": 33
+    },
+    {
+      "file": "扶悦佳 公正司法pptx.pptx",
+      "slide_count": 31,
+      "record_start": 33,
+      "record_end": 64
+    },
+    {
+      "file": "数学智慧与乐趣ppt.pptx",
+      "slide_count": 9,
+      "record_start": 64,
+      "record_end": 73
+    },
+    {
+      "file": "自然学概论（斯宾诺莎PPT）.pptx",
+      "slide_count": 9,
+      "record_start": 73,
+      "record_end": 82
+    },
+    {
+      "file": "钟佳怡 202430501251.pptx",
+      "slide_count": 22,
+      "record_start": 82,
+      "record_end": 104
+    }
+  ],
+  "pages": [
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:001",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 1
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_001.png",
+      "title_candidate": "选自第一章第三节：成就出彩人生——用工匠精神打磨青春",
+      "text_excerpt": "选自第一章第三节：成就出彩人生——用工匠精神打磨青春\n《思想道德与法治》\n成就出彩人生——用工匠精神打磨青春说课",
+      "page_role": "cover",
+      "relation_tags": [
+        "cover"
+      ],
+      "visual_archetypes": [
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 4,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 7
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "cover"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:002",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 2
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_002.png",
+      "title_candidate": "目录-CONTENTS",
+      "text_excerpt": "目录-CONTENTS\n01\n教学分析\n02\n教学实施\n03\n教学反思",
+      "page_role": "cover",
+      "relation_tags": [
+        "process_sequence"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 9,
+        "groups": 6,
+        "text_blocks": 7,
+        "element_count": 22
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "cover",
+        "native_diagram_or_typographic_composition",
+        "process_sequence"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:003",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 3
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_003.png",
+      "title_candidate": "教学分析",
+      "text_excerpt": "教学分析\nPART 01\n1",
+      "page_role": "explanation",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 2,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 5
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "independent_list",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:004",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 4
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_004.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n教学实施\n教学分析\n成就出彩人生\n用工匠精神打磨青春\n立德树人为根本任务\n掌握工匠精神起源、内涵与青年践行路径\n知识上\n能力上\n素养上\n能够辨别消极心态，把工匠精神落实到日常学习\n厚植家国担当，将个人理想融入国家与家乡发展\n教学目标\n教学重难点\n教学方法",
+      "page_role": "explanation",
+      "relation_tags": [
+        "process_sequence",
+        "chronological_timeline",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 21,
+        "groups": 1,
+        "text_blocks": 8,
+        "element_count": 30
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "explanation",
+        "native_diagram_or_typographic_composition",
+        "process_sequence",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:005",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 5
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_005.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n教学实施\n教学分析\n成就出彩人生\n用工匠精神打磨青春\n教学目标\n教学重难点\n教学方法\n人\n教学重点\n教学难点\n工匠精神时代内涵与守初心、真实干、敢担当三条践行路径\n破除认知误区，实现价值认同转化为自觉行动",
+      "page_role": "explanation",
+      "relation_tags": [
+        "process_sequence",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 16,
+        "groups": 3,
+        "text_blocks": 4,
+        "element_count": 23
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "explanation",
+        "native_diagram_or_typographic_composition",
+        "process_sequence",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:006",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 6
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_006.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n教学实施\n教学分析\n成就出彩人生\n用工匠精神打磨青春\n教学目标\n教学重难点\n教学方法\n人\n教学重点\n教学难点\n工匠精神时代内涵与守初心、真实干、敢担当三条践行路径\n破除认知误区，实现价值认同转化为自觉行动",
+      "page_role": "explanation",
+      "relation_tags": [
+        "process_sequence",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 16,
+        "groups": 3,
+        "text_blocks": 4,
+        "element_count": 23
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "explanation",
+        "native_diagram_or_typographic_composition",
+        "process_sequence",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:007",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 7
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_007.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n教学实施\n教学分析\n成就出彩人生\n用工匠精神打磨青春\n教学目标\n教学方法\n教学重难点\n问题驱动\n分层案例\n小组研讨\n价值引领",
+      "page_role": "discussion",
+      "relation_tags": [
+        "process_sequence",
+        "progression",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 17,
+        "groups": 4,
+        "text_blocks": 5,
+        "element_count": 26
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "claim_evidence",
+        "discussion",
+        "native_diagram_or_typographic_composition",
+        "process_sequence",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:008",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 8
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_008.png",
+      "title_candidate": "教学实施",
+      "text_excerpt": "教学实施\nPART 02\n2",
+      "page_role": "explanation",
+      "relation_tags": [
+        "process_sequence"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 2,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 5
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "process_sequence",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:009",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 9
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_009.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n教学实施\n教学分析\n成就出彩人生\n用工匠精神打磨青春\n情景导入，抛出设问“青春为何需要工匠精神打磨”\n溯源明理，追溯工匠起源\n案例探究，分层展示三大典型案例\n四是行动提升，落脚青年实践，讲解三大践行路径",
+      "page_role": "explanation",
+      "relation_tags": [
+        "process_sequence",
+        "chronological_timeline",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 11,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "explanation",
+        "process_sequence",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:010",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 10
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_010.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\nPART 03\n3",
+      "page_role": "explanation",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 2,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 5
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "independent_list",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:011",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 11
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_011.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n教学实施\n教学分析\n成就出彩人生\n用工匠精神打磨青春\n本课优势\n逻辑闭环完整\n案例分层本土化\n突出学生主体",
+      "page_role": "explanation",
+      "relation_tags": [
+        "process_sequence",
+        "cycle_feedback",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 9,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 10
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "claim_evidence",
+        "cycle_feedback",
+        "explanation",
+        "process_sequence"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:012",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 12
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_012.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n教学实施\n教学分析\n成就出彩人生\n用工匠精神打磨青春\n本课不足\n理论讲解偏多\n内向学生参与不足\n课后实践缺少长效跟踪\n后续改进将精简理论、丰富匿名发言等互动形式，细化工匠精神微行动打卡机制，深挖课堂生成问题，进一步提升思政课堂实效性",
+      "page_role": "discussion",
+      "relation_tags": [
+        "process_sequence",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 11,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "discussion",
+        "process_sequence",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:013",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 13
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_013.png",
+      "title_candidate": "成就出彩人生",
+      "text_excerpt": "成就出彩人生\n用工匠精神打磨青春\n以工匠精神为载体，引导青年摒弃浮躁、踏实奋斗，引导学生以实干成就出彩青春，落实思政课育人目标",
+      "page_role": "explanation",
+      "relation_tags": [
+        "chronological_timeline",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 1,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 2
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "explanation",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:014",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 14
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_014.png",
+      "title_candidate": "选自第一章第三节：成就出彩人生——用工匠精神打磨青春",
+      "text_excerpt": "选自第一章第三节：成就出彩人生——用工匠精神打磨青春\n《思想道德与法治》\n成就出彩人生——用工匠精神打磨青春",
+      "page_role": "section",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 4,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 7
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "independent_list",
+        "section"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:015",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 15
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_015.png",
+      "title_candidate": "目  录",
+      "text_excerpt": "目  录\n什么是工匠精神\n01\n工匠精神的内涵（当代践行案例）\n02\n青年如何践行工匠精神\n03",
+      "page_role": "explanation",
+      "relation_tags": [
+        "chronological_timeline",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 8,
+        "groups": 6,
+        "text_blocks": 7,
+        "element_count": 21
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "claim_evidence",
+        "explanation",
+        "native_diagram_or_typographic_composition"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:016",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 16
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_016.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n我的青春好好的，为什么要去打磨？\n而且我为什么要用工匠精神去打磨呢？",
+      "page_role": "discussion",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 7,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "claim_evidence",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:017",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 17
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_017.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n一、什么是工匠精神\n究竟什么是工匠精神？\n在距今七八千年前，人类社会第二次社会大分工，手工业从农业中分离出来，于是就有了专门从事手工业的工匠，“工匠”一词也由此得来。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 11,
+        "groups": 1,
+        "text_blocks": 1,
+        "element_count": 16
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:018",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 18
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_018.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n一、什么是工匠精神\n鲁班 · 木作始祖\n发明了锯子、墨斗、曲尺，奠定了传统木工的标准；\n李冰 · 治水先贤\n战国时期主持修建了举世闻名的都江堰。\n李春 · 造桥大师\n隋代杰出工匠，设计并建造了赵州桥。\n以匠心守初心，以实干创实绩。他们用自己的聪明才智与汗水，为中华文明添砖加瓦，是我们学习的榜样。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 5,
+        "native_shapes": 15,
+        "groups": 1,
+        "text_blocks": 1,
+        "element_count": 22
+      },
+      "design_decision_status": "vision_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "discussion",
+        "evidence_grid"
+      ],
+      "vision_annotation": {
+        "status": "ok",
+        "analysis": {
+          "page_role": "教学内容展示页",
+          "relation_tags": [
+            "comparison",
+            "hierarchy",
+            "progression",
+            "claim_evidence",
+            "independent_list"
+          ],
+          "visual_archetypes": [
+            "信息卡片"
+          ],
+          "visual_anchor": "标题中的星星，底部红色总结条",
+          "design_decisions": [
+            "顶部导航栏突出'课堂讲授'；标题用红色和金色突出重点；三个卡片布局整齐，每个卡片有图片和文字；底部红色总结条强调核心观点；每个卡片标题用红色，文字排版清晰"
+          ],
+          "evidence_role": "历史人物案例、具体实例",
+          "material_and_color": "背景白色，顶部和底部红色，卡片白色背景，蓝色边框，文字红色",
+          "do_not_copy": [
+            "不确定"
+          ]
+        },
+        "raw_analysis": {
+          "page_role": "教学内容展示页",
+          "relation_tags": [
+            "对比",
+            "层级",
+            "递进",
+            "观点证据",
+            "独立列表"
+          ],
+          "visual_archetypes": "信息卡片",
+          "visual_anchor": "标题中的星星，底部红色总结条",
+          "design_decisions": "顶部导航栏突出'课堂讲授'；标题用红色和金色突出重点；三个卡片布局整齐，每个卡片有图片和文字；底部红色总结条强调核心观点；每个卡片标题用红色，文字排版清晰",
+          "evidence_role": "历史人物案例、具体实例",
+          "material_and_color": "背景白色，顶部和底部红色，卡片白色背景，蓝色边框，文字红色",
+          "do_not_copy": "不确定"
+        }
+      }
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:019",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 19
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_019.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n一、什么是工匠精神\n具有工匠精神的共同点\n都以打造精品为追求，如琢如磨、精益求精，坚持一生只做一件事，并把这件事做到极致，这就是工匠精神的风骨。\n家国情怀 · 精神坐标\n把国家发展大事，作为自己人生价值的坐标系，把自我与民族发展同呼吸、共命运，这也是工匠精神在当代，留给我们青年的宝贵精神财富。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "composition",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 18,
+        "groups": 3,
+        "text_blocks": 1,
+        "element_count": 25
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "composition",
+        "discussion",
+        "evidence_grid",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:020",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 20
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_020.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n二、工匠精神的内涵（当代践行案例）\n中国天眼 (FAST)：“一眼”望穿百亿光年\n“中国天眼”，坐落在贵州山区，直径将近500米，是世界上最大、最灵敏的单口径射电望远镜。有一个人为了建设它，燃烧了自己20多年的人生，他就是“天眼之父”南仁东。\n中国天文台台长严俊曾说：“20多年来他只做这一件事。天眼项目就像为南仁东而生，也燃烧了他最后20多年的人生。”\n（一）国家重大领域匠人案例——南仁东",
+      "page_role": "discussion",
+      "relation_tags": [
+        "process_sequence",
+        "chronological_timeline",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 12,
+        "groups": 2,
+        "text_blocks": 2,
+        "element_count": 19
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "claim_evidence",
+        "discussion",
+        "evidence_grid",
+        "process_sequence"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:021",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 21
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_021.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n二、工匠精神的内涵（当代践行案例）\n（二）地方一线匠人案例——潘从明（甘肃陇原工匠）\n扎根陇原\n他扎根陇原大地，坚守在西北工矿一线数十年，把青春和热血都奉献给了西北建设。\n刚参加工作时，投身艰苦的重工一线，与机器为伴、与精度较真，常年扎根戈壁深山，离城市的繁华喧嚣，环境简陋、条件艰苦，但他从不抱怨，走到哪里就把根扎在哪里，默默坚守、初心不改。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 12,
+        "groups": 1,
+        "text_blocks": 3,
+        "element_count": 19
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "claim_evidence",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:022",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 22
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_022.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n二、工匠精神的内涵（当代践行案例）\n（二）地方一线匠人案例——潘从明（甘肃陇原工匠）\n01\n第一个十年 · 钻研与成长\n踏实钻研，执着于工艺打磨和技术革新。这一阶段，他完成了从一名普通工人到业务骨干的蜕变，在日复一日的积累中筑牢了职业根基。\n02\n第二个十年 · 坚守与极致\n坚守核心岗位，不为名利所动。在看似平凡的岗位上，他以匠心致初心，将每一道工序都打磨到极致，诠释了“干一行、爱一行、精一行”的职业信念。\n03\n第三个十年 · 奔赴与奉献\n主动走出舒适区，奔赴甘肃高海拔、偏远艰苦地区。投身西部能源开发、工矿技改和乡村电力保障建设，用实际行动诠释了新时代产业工人的责任与担当。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 22,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 27
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "claim_evidence",
+        "discussion",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:023",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 23
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_023.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n二、工匠精神的内涵（当代践行案例）\n（二）地方一线匠人案例——潘从明（甘肃陇原工匠）\n他们为什么愿意抛弃安逸生活，选择扎根艰苦偏远的西北大地？\n到祖国最需要的地方去，到家乡建设最需要的岗位上去，这就是最朴素的本分与担当。\n潘从明的担当",
+      "page_role": "discussion",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 11,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 17
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "claim_evidence",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:024",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 24
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_024.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n二、工匠精神的内涵（当代践行案例）\n（三）青年践行案例——仲林（95后返乡治沙者）\n95后青年的“治沙答卷”\n▍大漠边缘的家乡：仲林来自被巴丹吉林和腾格里两大沙漠三面包围的甘肃民勤，这里自然条件恶劣，生态脆弱，风沙侵袭严重。\n▍扎根乡土的坚守：毕业后，他毅然拒绝杭州高薪offer，带着仅有的3万元积蓄返乡投身治沙与助农，这一坚持，就是六年。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 12,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 18
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "claim_evidence",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:025",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 25
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_025.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n二、工匠精神的内涵（当代践行案例）\n以实干践行工匠精神\n仲林只是一名普通创业者，却用六年的实干生动诠释了工匠精神。他的故事告诉我们：改变，从来都不是遥不可及的大事，而是从身边的小事做起。\n工匠精神是态度、坚持与传承\n工匠精神不是让我们短期内成能手、大师，而是为浮躁动摇的心注入温润与坚定，培养专注、坚持、务实的习惯。在互联网+时代，工匠精神从未落伍，它是态度、坚持，更是传承。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 13,
+        "groups": 1,
+        "text_blocks": 1,
+        "element_count": 18
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "claim_evidence",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:026",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 26
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_026.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n三、青年如何践行工匠精神\n青年践行工匠精神，首要在于守初心，锚定方向不迷航！\n初心是工匠精神的根与魂\n作为新时代青年，我们的初心是：\n 认真学好专业知识、练就过硬本领；\u000b牢记青年使命、把个人理想融入国家发展和家乡建设；\u000b无论未来从事何种职业，都能坚守本心、不贪名利、不慕浮华。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 10,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 16
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "discussion",
+        "evidence_grid",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:027",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 27
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_027.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n三、青年如何践行工匠精神\n青年践行工匠精神，关键在于真实干，脚踏实地不浮躁！\n● 课堂上：认真学习每一个知识点，不马虎、不敷衍；\n● 课后：用心完成每一项任务，不拖延、不应付；\n● 实践中：主动尝试、勇于探索，不怕犯错、不惧挫折，在反复打磨中提升能力，在脚踏实地中积累力量。\n让实干成为我们青春最鲜明的底色！\n关键在于真实干",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "cycle_feedback",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 12,
+        "groups": 2,
+        "text_blocks": 2,
+        "element_count": 19
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "cycle_feedback",
+        "discussion",
+        "evidence_grid",
+        "progression"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:028",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 28
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_028.png",
+      "title_candidate": "课后作业",
+      "text_excerpt": "课后作业\n课堂小结\n课堂讲授\n课堂导入\n三、青年如何践行工匠精神\n青年践行工匠精神，最终在于敢担当，扛起责任不退缩！\n工匠精神从来不是独善其身，而是心怀家国、主动担当，是在国家和人民需要的时候挺身而出，在困难和挑战面前勇挑重担，以实际行动诠释新时代青年的硬核本色。\n◈ 对己：锤炼本领\n◈ 报国：奋勇争先",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 12,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 18
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:029",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 29
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_029.png",
+      "title_candidate": "工匠精神从来不是要求我们一蹴而就、完美无缺，而是要求我们在青春的赛道上，守住本心、脚踏实地、扛起责任，不辜负每一段时光，不浪费每一份热爱。愿我们都能以初心为舵、",
+      "text_excerpt": "工匠精神从来不是要求我们一蹴而就、完美无缺，而是要求我们在青春的赛道上，守住本心、脚踏实地、扛起责任，不辜负每一段时光，不浪费每一份热爱。愿我们都能以初心为舵、以实干为帆、以担当为桨，用工匠精神打磨青春，在平凡的岗位上创造不平凡的价值，不负时代、不负祖国、不负自己滚烫的青春年华！\n课 堂 总 结",
+      "page_role": "evidence",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "evidence_grid",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 16,
+        "groups": 5,
+        "text_blocks": 2,
+        "element_count": 26
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:030",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 30
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_030.png",
+      "title_candidate": "课 堂 总 结",
+      "text_excerpt": "课 堂 总 结\n课程内容思维导图\n工匠精神的内涵（当代践行案例）\n什么是工匠精神\n青年如何践行工匠精神\n以打造精品为追求\n1.国家重大领域匠人案例——南仁东\n2.地方一线匠人案例——潘从明（甘肃陇原工匠）\n3.青年践行案例——仲林（95后返乡治沙者）\n1.守初心，锚定方向不迷航！\n2.真实干，脚踏实地不浮躁！\n3..敢担当，扛起责任不退缩！\n用工匠精神打磨青春",
+      "page_role": "explanation",
+      "relation_tags": [
+        "chronological_timeline",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 20,
+        "groups": 3,
+        "text_blocks": 3,
+        "element_count": 26
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "claim_evidence",
+        "explanation",
+        "native_diagram_or_typographic_composition"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:031",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 31
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_031.png",
+      "title_candidate": "1.联系自身，谈谈新时代大学生应当如何创造有意义的人生？",
+      "text_excerpt": "1.联系自身，谈谈新时代大学生应当如何创造有意义的人生？\n课程作业\n课程作业",
+      "page_role": "discussion",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 9,
+        "groups": 2,
+        "text_blocks": 2,
+        "element_count": 17
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:032",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 32
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_032.png",
+      "title_candidate": "拓展阅读",
+      "text_excerpt": "拓展阅读\n1.马克思：《青年在选择职业时的考虑》，《马克思恩格斯全集》第一卷，人民出版社1995年版。 \n2.毛泽东：《纪念白求恩》，《毛泽东选集》第二卷，人民出版社1991年版。 \n3.习近平：《广大青年要不断增强做中国人的志气、骨气、底气》，《论党的青年工作》，中央文献出版社2022年版。\n4.习近平：《在全国脱贫攻坚总结表彰大会上的讲话》，《习近平谈治国理政》第四卷，外文出版社2022年版。\n5.本书编写组：《习近平与大学生朋友们》，中国青年出版社2020年版。\n拓 展 阅 读",
+      "page_role": "summary",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 6,
+        "groups": 2,
+        "text_blocks": 3,
+        "element_count": 15
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "evidence_grid",
+        "summary"
+      ]
+    },
+    {
+      "id": "张超-成就出彩人生，用工匠精神打磨青春:033",
+      "source": {
+        "deck": "张超-成就出彩人生，用工匠精神打磨青春.pptx",
+        "slide": 33
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\张超-成就出彩人生，用工匠精神打磨青春\\page_033.png",
+      "title_candidate": "讲课内容:成就出彩人生——用工匠精神打磨青春",
+      "text_excerpt": "讲课内容:成就出彩人生——用工匠精神打磨青春\n《思想道德与法治》\n恳请各位专家批评指正！",
+      "page_role": "explanation",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 4,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 7
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "explanation",
+        "independent_list"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:001",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 1
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_001.png",
+      "title_candidate": "公正司法",
+      "text_excerpt": "公正司法\n公正司法",
+      "page_role": "cover",
+      "relation_tags": [
+        "cover"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 0,
+        "groups": 0,
+        "text_blocks": 2,
+        "element_count": 4
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "cover",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:002",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 2
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_002.png",
+      "title_candidate": "如果你遇到一个女孩被流氓性骚扰，你会选择见义勇为，还是视若无睹？",
+      "text_excerpt": "如果你遇到一个女孩被流氓性骚扰，你会选择见义勇为，还是视若无睹？\n如果出手会面临三年牢狱之灾，你还会选择挺身而出吗？\n如果你的家人遭受到生命威胁，而奋起反抗有可能被判故意伤害罪，你会如何做？\n这些都是真实的故事，也是电影《第二十条》想要探寻的公平正义。",
+      "page_role": "section",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "hero_evidence",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 6,
+        "groups": 2,
+        "text_blocks": 4,
+        "element_count": 14
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "chronological_timeline",
+        "hero_evidence",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:003",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 3
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_003.png",
+      "title_candidate": "",
+      "text_excerpt": "",
+      "page_role": "explanation",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 0,
+        "groups": 0,
+        "text_blocks": 0,
+        "element_count": 1
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "hero_evidence",
+        "independent_list"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:004",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 4
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_004.png",
+      "title_candidate": "公正司法",
+      "text_excerpt": "公正司法\n公正司法\n公正司法\n第九课 全面依法治国的基本要求\n高中思想政治必修三《政治与法治》",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 6,
+        "native_shapes": 3,
+        "groups": 0,
+        "text_blocks": 5,
+        "element_count": 14
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:005",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 5
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_005.png",
+      "title_candidate": "总议题：如何通过公正司法推进良法善治？",
+      "text_excerpt": "总议题：如何通过公正司法推进良法善治？\n明辨司法之义——解码公正司法的双重内涵\n子议题一\n子议题二\n践行司法之道——探寻公正司法的实践路径",
+      "page_role": "explanation",
+      "relation_tags": [
+        "progression"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 7,
+        "groups": 3,
+        "text_blocks": 5,
+        "element_count": 15
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "progression",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:006",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 6
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_006.png",
+      "title_candidate": "议题一",
+      "text_excerpt": "议题一\n明辨司法之义——解码公正司法的双重内涵",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 1,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 5
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:007",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 7
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_007.png",
+      "title_candidate": "在电影《第二十条》中农民王永强为聋哑女儿治病借高利贷，被村霸刘文经长期欺压且羞辱其妻子郝秀萍。一次刘文经施暴后跑去车里拿凶器要杀人，王永强因守护妻女，捅伤了刘文",
+      "text_excerpt": "在电影《第二十条》中农民王永强为聋哑女儿治病借高利贷，被村霸刘文经长期欺压且羞辱其妻子郝秀萍。一次刘文经施暴后跑去车里拿凶器要杀人，王永强因守护妻女，捅伤了刘文经，刘文经最终不治身亡，被检方以故意伤害罪提起公诉。\n中国有句古语“杀人偿命，天经地义”，那么各位小法官们，你们认为王永强有罪吗？你的理由是什么\n高中思想政治必修三《政治与法治》第九课第三框",
+      "page_role": "section",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 3,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 7
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "hero_evidence",
+        "independent_list",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:008",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 8
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_008.png",
+      "title_candidate": "高中思想政治必修三《政治与法治》第九课第三框",
+      "text_excerpt": "高中思想政治必修三《政治与法治》第九课第三框",
+      "page_role": "section",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 4,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 6
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "hero_evidence",
+        "independent_list",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:009",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 9
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_009.png",
+      "title_candidate": "一 、公正司法的内涵",
+      "text_excerpt": "一 、公正司法的内涵\n1.公正司法的含义\n公平正义\n司法机关进行司法活动\n司法过程\n司法结果\n公正司法，就要在司法活动的过程和结果中坚持和体现公平正义。\n审判过程做到平等和正当（程序要公正），也要求审判结果体现公平和正义（结果要公正）。\n法     院\n审     判\n高中思想政治必修三《政治与法治》第九课第三框",
+      "page_role": "section",
+      "relation_tags": [
+        "causal_chain"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 19,
+        "groups": 13,
+        "text_blocks": 10,
+        "element_count": 42
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "native_diagram_or_typographic_composition",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:010",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 10
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_010.png",
+      "title_candidate": "高中思想政治必修三《政治与法治》第九课第三框",
+      "text_excerpt": "高中思想政治必修三《政治与法治》第九课第三框\n公安依法立案侦查\n移送检察院审查起诉\n法院按期开庭审理，组织控辩双方当庭举证、质证\n全部环节严格遵照民事诉讼、刑事诉讼法定步骤，没有省略任何法定办案手续",
+      "page_role": "section",
+      "relation_tags": [
+        "process_sequence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 7,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 13
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "evidence_grid",
+        "process_sequence",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:011",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 11
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_011.png",
+      "title_candidate": "高中思想政治必修三《政治与法治》第九课第三框",
+      "text_excerpt": "高中思想政治必修三《政治与法治》第九课第三框\n妨碍检察官调查举证，没走访村民核实霸凌情况\n没搜刘文经私藏的凶器\n死者家属千方百计阻碍郝秀萍对于案件的申诉，没让郝秀萍充分行使表述权\n形式程序合规\n实质程序缺失",
+      "page_role": "section",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 7,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 13
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence_grid",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:012",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 12
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_012.png",
+      "title_candidate": "一 、公正司法的内涵",
+      "text_excerpt": "一 、公正司法的内涵\n2. 公正司法的表现（特征）\n（1）司法的程序要公正\n①含义：当事人诉讼地位平等、司法过程依据诉讼法进行。\n②意义：程序公正可以最大化实现结果公正，保护公民的程序权利（监督权、表达权、参与权、知情权），审判结果得到人们认可尊重。\n高中思想政治必修三《政治与法治》第九课第三框",
+      "page_role": "section",
+      "relation_tags": [
+        "causal_chain",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 6,
+        "groups": 0,
+        "text_blocks": 6,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "claim_evidence",
+        "section",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:013",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 13
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_013.png",
+      "title_candidate": "高中思想政治必修三《政治与法治》第九课第三框",
+      "text_excerpt": "高中思想政治必修三《政治与法治》第九课第三框\n《中华人民共和国刑法》的相关规定：第二百四十七条规定，刑讯逼供罪、暴力取证罪是指，司法工作人员对犯罪嫌疑人、被告人实行刑讯逼供或者使用暴力逼取证人证言的，处三年以下有期徒刑或者拘役。如：\n1、以殴打、捆绑、违法使用械具等恶劣手段逼取口供的；\n2、以较长时间冻、饿、晒、烤等手段逼取口供，严重损害犯罪嫌疑人、被告人身体健康的；\n3、刑讯逼供造成犯罪嫌疑人、被告人轻伤、重伤、死亡的；\n4、刑讯逼供，情节严重，导致犯罪嫌疑人、被告人自杀、自残造成重伤、死亡，或者精神失常的；\n5、刑讯逼供,造成错案的；\n6、刑讯逼供3人次以上的；\n7、纵容、授意、指使、强迫他人刑讯逼供，具有上述情形之一的。",
+      "page_role": "section",
+      "relation_tags": [
+        "causal_chain",
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "hero_evidence",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 5,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 9
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "character_or_story_page",
+        "chronological_timeline",
+        "hero_evidence",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:014",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 14
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_014.png",
+      "title_candidate": "1. 实地走访取证：吕玲玲翻山找村民，录下刘文经长期施暴证言；",
+      "text_excerpt": "1. 实地走访取证：吕玲玲翻山找村民，录下刘文经长期施暴证言；\n2. 物证固定：找到刘文经准备伤害王永强的刀具（关键证据）；\n3. 保障特殊群体权利：为郝秀萍配手语翻译，让她完整陈述被性侵经过；\n4. 多方听证会：邀请人大代表、法学专家、村民代表，公开质证辩论；\n5. 引用法条：在事实查清的基础上，韩明精准援引《刑法第二十条》正当防卫法条，撤销故意伤害定罪，改判王永强无罪。",
+      "page_role": "section",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 2,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 5
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "hero_evidence",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:015",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 15
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_015.png",
+      "title_candidate": "一 、公正司法的内涵",
+      "text_excerpt": "一 、公正司法的内涵\n2. 公正司法的表现（特征）\n高中思想政治必修三《政治与法治》第九课第三框\n（2）司法的结果要公正\n①含义：法律适用准确、案件事实清楚、裁判结果合法合理。\n②意义：结果要公正才能有效解决案件纠纷，惩罚违法者，救济受害者，实现法律的公平正义。",
+      "page_role": "section",
+      "relation_tags": [
+        "causal_chain"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 6,
+        "groups": 1,
+        "text_blocks": 6,
+        "element_count": 13
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "section",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:016",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 16
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_016.png",
+      "title_candidate": "知识拓展",
+      "text_excerpt": "知识拓展\n判断：在司法审判中，如果我们可以做到程序公正，就可确保司法结果的公正。\n程序公正 ≠ 结果公正\n知识扩展\n程序公正\n结果\n公正\n相辅相成\n相得益彰\n结果公正与程序公正共同构成司法公正的核心要素\n程序公正是司法公正的重要保障\n结果公正是司法公正的根本目标和最终目的",
+      "page_role": "explanation",
+      "relation_tags": [
+        "causal_chain",
+        "hierarchy",
+        "composition"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 16,
+        "groups": 6,
+        "text_blocks": 9,
+        "element_count": 31
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "composition",
+        "explanation",
+        "hierarchy",
+        "native_diagram_or_typographic_composition"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:017",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 17
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_017.png",
+      "title_candidate": "郝秀萍为丈夫伸冤无门，孤独绝望下选择了跳楼自杀...... ",
+      "text_excerpt": "郝秀萍为丈夫伸冤无门，孤独绝望下选择了跳楼自杀...... \n       一次不公正的审判，其恶果甚至超过十次犯罪。因为犯罪只是污染了水流，而不公正的审判，却是败坏了水源。\n听到吕玲玲的发声，你有何感受？\n高中思想政治必修三《政治与法治》第九课第三框",
+      "page_role": "discussion",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 7,
+        "groups": 2,
+        "text_blocks": 3,
+        "element_count": 13
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "discussion",
+        "hero_evidence",
+        "independent_list"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:018",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 18
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_018.png",
+      "title_candidate": "郝秀萍为丈夫伸冤无门，孤独绝望下选择了跳楼自杀...... ",
+      "text_excerpt": "郝秀萍为丈夫伸冤无门，孤独绝望下选择了跳楼自杀...... \n       一次不公正的审判，其恶果甚至超过十次犯罪。因为犯罪只是污染了水流，而不公正的审判，却是败坏了水源。\n公正司法是维护社会公平正义的\n最后一道防线\n高中思想政治必修三《政治与法治》第九课第三框",
+      "page_role": "section",
+      "relation_tags": [
+        "process_sequence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 4,
+        "groups": 0,
+        "text_blocks": 2,
+        "element_count": 7
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "hero_evidence",
+        "process_sequence",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:019",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 19
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_019.png",
+      "title_candidate": "一 、公正司法的内涵",
+      "text_excerpt": "一 、公正司法的内涵\n2. 公正司法的意义\n高中思想政治必修三《政治与法治》第九课第三框\n公正司法是维护社会公平正义的最后一道防线。",
+      "page_role": "section",
+      "relation_tags": [
+        "process_sequence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 6,
+        "groups": 0,
+        "text_blocks": 4,
+        "element_count": 11
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "hero_evidence",
+        "process_sequence",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:020",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 20
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_020.png",
+      "title_candidate": "《刑法》的第二十条，讲述了正当防卫的内容。该法条被称为“沉睡的法条”，很长一段时间内都未被正式使用过，直到2018年昆山龙哥事件。龙哥砍人被反杀，而对于防卫时反",
+      "text_excerpt": "《刑法》的第二十条，讲述了正当防卫的内容。该法条被称为“沉睡的法条”，很长一段时间内都未被正式使用过，直到2018年昆山龙哥事件。龙哥砍人被反杀，而对于防卫时反杀龙哥的于海明是否构成犯罪，当时在互联网上引起了一场现象级的关注。昆山检法系统在巨大的舆论压力下，最终做出盖棺定论，认定于海明的行为属于正当防卫，不负刑事责任，依法撤销案件。\n   “昆山龙哥案”成为正当防卫第一案，是中国司法进步的里程碑。2020年8月28日，两高一部发布了关于依法适用正当防卫制度的指导意见，纠正此前司法实践中普遍存在的，谁死伤谁有理的错误做法。\n正当防卫第一案",
+      "page_role": "section",
+      "relation_tags": [
+        "chronological_timeline",
+        "hierarchy",
+        "composition"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 5,
+        "groups": 4,
+        "text_blocks": 2,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "composition",
+        "hero_evidence",
+        "hierarchy",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:021",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 21
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_021.png",
+      "title_candidate": "《刑法》的第二十条，讲述了正当防卫的内容。该法条被称为“沉睡的法条”，很长一段时间内都未被正式使用过，直到2018年昆山龙哥事件。龙哥砍人被反杀，而对于防卫时反",
+      "text_excerpt": "《刑法》的第二十条，讲述了正当防卫的内容。该法条被称为“沉睡的法条”，很长一段时间内都未被正式使用过，直到2018年昆山龙哥事件。龙哥砍人被反杀，而对于防卫时反杀龙哥的于海明是否构成犯罪，当时在互联网上引起了一场现象级的关注。昆山检法系统在巨大的舆论压力下，最终做出盖棺定论，认定于海明的行为属于正当防卫，不负刑事责任，依法撤销案件。\n   “昆山龙哥案”成为正当防卫第一案，是中国司法进步的里程碑。2020年8月28日，两高一部发布了关于依法适用正当防卫制度的指导意见，纠正此前司法实践中普遍存在的，谁死伤谁有理的错误做法。\n正当防卫第一案\n法不能向不法让步",
+      "page_role": "section",
+      "relation_tags": [
+        "chronological_timeline",
+        "hierarchy",
+        "composition"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 5,
+        "groups": 4,
+        "text_blocks": 2,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "composition",
+        "hero_evidence",
+        "hierarchy",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:022",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 22
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_022.png",
+      "title_candidate": "既然有刑法的《第二十条》的保护，那么在防卫中，在遇到危险时，我们是不是可以想怎么办就怎么办呢？",
+      "text_excerpt": "既然有刑法的《第二十条》的保护，那么在防卫中，在遇到危险时，我们是不是可以想怎么办就怎么办呢？\n虽然正当防卫条款如今的适用案例越来越多，但在目前的司法实践中，正当防卫有严格的边界。如果你确实超过了必要的防卫限度，超出了必要的防卫范围，那于情于理于法，还是会被追究刑事责任的。这恰恰也是公正司法的温度与力度。既要保护受害者、见义勇为者，也要依法界定边界，不纵容过度报复，兼顾情理与法理。",
+      "page_role": "section",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 4,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 8
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "hero_evidence",
+        "section"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:023",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 23
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_023.png",
+      "title_candidate": "努力让人民群众在每一个司法案件中都能感受到公平正义，决不能让不公正的审判伤害人民群众感情、损害人民群众权益。",
+      "text_excerpt": "努力让人民群众在每一个司法案件中都能感受到公平正义，决不能让不公正的审判伤害人民群众感情、损害人民群众权益。\n——2012年12月4日，在首都各界纪念现行宪法公布施行三十周年大会上的讲话\n习语升华",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 3,
+        "groups": 1,
+        "text_blocks": 3,
+        "element_count": 9
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "discussion",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:024",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 24
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_024.png",
+      "title_candidate": "公正司法",
+      "text_excerpt": "公正司法\n公正司法内涵\n公正司法地位\n含义、意义\n特征（表现）\n程序公正\n结果公正\n课堂小结\n维护社会公平正义的最后一道防线",
+      "page_role": "summary",
+      "relation_tags": [
+        "causal_chain",
+        "process_sequence"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 10,
+        "groups": 2,
+        "text_blocks": 9,
+        "element_count": 21
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "native_diagram_or_typographic_composition",
+        "process_sequence",
+        "summary"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:025",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 25
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_025.png",
+      "title_candidate": "课堂作业",
+      "text_excerpt": "课堂作业\n高中思想政治必修三《政治与法治》第九课第三框\n1.基础层：梳理本课公正司法核心知识点，绘制思维导图；\n2.提高层：搜集一则与公正司法相关的现实案例，如聂树斌案等,并从“程序公正”“结果公正”两个方面进行分析；\n3.拓展层：围绕“迟到的正义还算是正义吗？”撰写一段文字表达个人观点，下节课请同学进行分享。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "causal_chain",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 5,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 8
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "claim_evidence",
+        "discussion",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:026",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 26
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_026.png",
+      "title_candidate": "公正司法",
+      "text_excerpt": "公正司法\n公正司法\n高中思想政治必修三《政治与法治》\n公理之下，正义不朽",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 6,
+        "native_shapes": 2,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 11
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:027",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 27
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_027.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n高中思想政治必修三《政治与法治》",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 2,
+        "groups": 0,
+        "text_blocks": 2,
+        "element_count": 7
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:028",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 28
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_028.png",
+      "title_candidate": "教学亮点",
+      "text_excerpt": "教学亮点\n优化方向\n课前预设\n课堂落实\n改进方向\n教学亮点\n公正司法\n01\n采用情境化教学\n02\n议题主线清晰\n03\n破解认知误区\n04\n注重全面发展",
+      "page_role": "explanation",
+      "relation_tags": [
+        "progression"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 14,
+        "groups": 4,
+        "text_blocks": 11,
+        "element_count": 30
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "hero_evidence",
+        "progression"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:029",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 29
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_029.png",
+      "title_candidate": "教学反思",
+      "text_excerpt": "教学反思\n改进方向\n课前预设\n课堂落实\n教学亮点\n公正司法\n课堂落实\n课前预设\n课堂落实\n针对难以区分两大难点，\n借助案件过程进行解读\n课堂开展\n优点\n开展小组讨论，\n参与热情高\n不足\n案例深度探究较弱，\n思维深度有待加强\n法律条文讲解偏简略，部分学生理解浮于表面",
+      "page_role": "discussion",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 16,
+        "groups": 1,
+        "text_blocks": 18,
+        "element_count": 35
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "discussion",
+        "native_diagram_or_typographic_composition"
+      ]
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:030",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 30
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_030.png",
+      "title_candidate": "改进方向",
+      "text_excerpt": "改进方向\n课前预设\n课堂落实\n教学亮点\n面对烧伤，很多人可能会感到不知所措，不知道如何处理。\n下面，就一起来学习有关烧伤的知识吧～\n公正司法\n课前补充简易法条解读材料\n课中穿插普法短视频\n精准释法\n补充拓展案例与探究题，\n满足不同层次学生的学习需求\n分层拓展\n细化课堂时长分配，\n预留更多时间供学生交流分享\n互动提效\n改进方向",
+      "page_role": "evidence",
+      "relation_tags": [
+        "comparison",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 27,
+        "groups": 0,
+        "text_blocks": 5,
+        "element_count": 36
+      },
+      "design_decision_status": "vision_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "comparison",
+        "evidence",
+        "evidence_grid"
+      ],
+      "vision_annotation": {
+        "status": "ok",
+        "analysis": {
+          "page_role": "教学设计/课程实施方案",
+          "relation_tags": [
+            "causal_chain",
+            "process_sequence",
+            "progression",
+            "hierarchy",
+            "cycle_feedback"
+          ],
+          "visual_archetypes": [
+            "流程图",
+            "分层结构图",
+            "环形图"
+          ],
+          "visual_anchor": "改进方向",
+          "design_decisions": [
+            "顶部标签用不同颜色区分不同部分，蓝色标签对应教学亮点、课前预设、课堂落实，黄色对应改进方向",
+            "中间环形图表示循环和分层",
+            "分层拓展和互动提效用不同颜色区分"
+          ],
+          "evidence_role": "教学亮点、课前预设、课堂落实、改进方向、分层拓展、互动提效这些内容作为教学设计的证据",
+          "material_and_color": "材料是文字内容，颜色上顶部标签蓝色和黄色，中间环形图蓝色，中心蓝色，周围有橙色图标",
+          "do_not_copy": [
+            "不能复制的元素，如具体的内容，但用户说只分析设计决策，所以可能不能复制的决策点"
+          ]
+        },
+        "raw_analysis": {
+          "page_role": "教学设计/课程实施方案",
+          "relation_tags": [
+            "因果",
+            "流程",
+            "递进",
+            "层级",
+            "循环"
+          ],
+          "visual_archetypes": [
+            "流程图",
+            "分层结构图",
+            "环形图"
+          ],
+          "visual_anchor": "改进方向",
+          "design_decisions": [
+            "顶部标签用不同颜色区分不同部分，蓝色标签对应教学亮点、课前预设、课堂落实，黄色对应改进方向",
+            "中间环形图表示循环和分层",
+            "分层拓展和互动提效用不同颜色区分"
+          ],
+          "evidence_role": "教学亮点、课前预设、课堂落实、改进方向、分层拓展、互动提效这些内容作为教学设计的证据",
+          "material_and_color": "材料是文字内容，颜色上顶部标签蓝色和黄色，中间环形图蓝色，中心蓝色，周围有橙色图标",
+          "do_not_copy": "不能复制的元素，如具体的内容，但用户说只分析设计决策，所以可能不能复制的决策点"
+        }
+      }
+    },
+    {
+      "id": "扶悦佳 公正司法pptx:031",
+      "source": {
+        "deck": "扶悦佳 公正司法pptx.pptx",
+        "slide": 31
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\扶悦佳 公正司法pptx\\page_031.png",
+      "title_candidate": "恳请各位评委老师批评指正",
+      "text_excerpt": "恳请各位评委老师批评指正",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 1,
+        "groups": 0,
+        "text_blocks": 1,
+        "element_count": 5
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:001",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 1
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_001.png",
+      "title_candidate": "藏在自然与数学里的密码",
+      "text_excerpt": "藏在自然与数学里的密码\n———斐波那契数列\n汇报人：钟佳怡\n学号：202430501251\n课程：数学智慧与乐趣",
+      "page_role": "cover",
+      "relation_tags": [
+        "cover"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 3,
+        "groups": 2,
+        "text_blocks": 5,
+        "element_count": 13
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "cover",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:002",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 2
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_002.png",
+      "title_candidate": "初始：高考妥妥的把妹王",
+      "text_excerpt": "初始：高考妥妥的把妹王\n作为一个课本上重要的知识点，斐波那契数列总是以压轴出场的形式，打击一大批高中生（包括我）😥 😔 😭",
+      "page_role": "evidence",
+      "relation_tags": [
+        "hierarchy"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 4,
+        "groups": 2,
+        "text_blocks": 2,
+        "element_count": 11
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "evidence",
+        "evidence_grid",
+        "hierarchy"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:003",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 3
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_003.png",
+      "title_candidate": "追溯：斐波那契提出的斐波那契数列",
+      "text_excerpt": "追溯：斐波那契提出的斐波那契数列\n斐波那契数列由意大利数学家莱昂纳多·斐波那契（Leonardo Fibonacci）提出，他在1202年的著作《算盘全书》中，通过“兔子繁殖问题”首次引入了这个数列。\n核心定义：斐波那契数列是指从0和1开始，后续每一项都等于前两项之和的数列，核心公式为：F(0)=0，F(1)=1，F(n)=F(n-1)+F(n-2)（n≥2）\n如完整序列（前15项）：0，1，1，2，3，5，8，13，21，34，55，89，144，233，377\n从第3项起，每一项都是前两项的和，且数列增长速度逐渐加快",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 6,
+        "groups": 3,
+        "text_blocks": 2,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "discussion",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:004",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 4
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_004.png",
+      "title_candidate": "起源：从兔子繁殖问题开始",
+      "text_excerpt": "起源：从兔子繁殖问题开始\n斐波那契数列最初起源于斐波那契对于兔子繁殖的问题的\n思考，所以他还有一个有趣的名字，叫做——兔子数列\n我们不妨假设一对刚出生的兔子（一公一母），从第3个月起每月能生一对新兔子，新兔子长大后也按同样规律繁殖，不考虑兔子死亡，问第n个月共有多少对兔子？\n第1个月：1对（幼兔）\n第2个月：1对（成年兔）\n第3个月：2对（1对成年＋1对幼兔）\n第4个月：3对（2对成年＋1对幼兔）\n第5个月：5对兔子（3对成年＋1对幼兔）\n每月兔子对数恰好构成斐波那契数列F(n)=F(n-1)+F(n-2)（n≥2）",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "hierarchy"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 6,
+        "groups": 2,
+        "text_blocks": 2,
+        "element_count": 11
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "discussion",
+        "hero_evidence",
+        "hierarchy"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:005",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 5
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_005.png",
+      "title_candidate": "探寻：植物中的数字密码",
+      "text_excerpt": "探寻：植物中的数字密码\n蛤蟆草\n金边龙舌兰\n蓝石莲（多肉）\n向日葵\n斐波那契数列在植物中的广泛存在，是自然选择的结果，它帮助植物在生长、繁殖和资源利用上达到了最优状态",
+      "page_role": "evidence",
+      "relation_tags": [
+        "causal_chain"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 3,
+        "groups": 3,
+        "text_blocks": 6,
+        "element_count": 16
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:006",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 6
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_006.png",
+      "title_candidate": "解码：黄金分割比的发掘",
+      "text_excerpt": "解码：黄金分割比的发掘\n黄金比例定义：黄金比例（φ≈1.618）是一个无限不循环小数，当斐波那契数列的项数足够大时，前一项与后一项的比值会无限趋近于黄金比例。\n 示例：3/5=0.6，5/8=0.625，8/13≈0.615，13/21≈0.619，55/89≈0.61798，趋近于1/φ≈0.618。",
+      "page_role": "evidence",
+      "relation_tags": [
+        "cycle_feedback"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 5,
+        "groups": 2,
+        "text_blocks": 2,
+        "element_count": 11
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "cycle_feedback",
+        "evidence",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:007",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 7
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_007.png",
+      "title_candidate": "欣赏：黄金分割之美",
+      "text_excerpt": "欣赏：黄金分割之美\n达芬奇的《蒙娜丽莎》\n鹦鹉螺的外壳\n维米尔《戴珍珠耳环的少女》",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 6,
+        "groups": 2,
+        "text_blocks": 4,
+        "element_count": 15
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:008",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 8
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_008.png",
+      "title_candidate": "结语：数学的奥秘如此之多",
+      "text_excerpt": "结语：数学的奥秘如此之多\n斐波那契数列最初因“兔子繁殖”的数学问题被提出，却在自然界中处处可见：植物花瓣数量、向日葵花盘的螺旋线数，都遵循其递推规律。它与黄金比例（约1.618）深度绑定，该比例是斐波那契数列相邻两项比值的极限。在建筑领域，古希腊帕特农神庙的柱高与柱距、现代建筑的立面分割，常借鉴黄金比例营造和谐感；艺术上，达·芬奇《维特鲁威人》、维米尔《戴珍珠耳环的少女》的构图，都暗含这一比例。这充分体现“数学源于自然，又解释自然”——它从自然现象中抽象出规律，又反过来成为人类创作中追求美感与效率的工具，在建筑、艺术与自然之间搭建起一座理性与感性交融的桥梁。\n它不仅是一串数字，更是解锁自然规律、优化人类设计的“通用密码”",
+      "page_role": "discussion",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 5,
+        "groups": 2,
+        "text_blocks": 3,
+        "element_count": 10
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "discussion",
+        "independent_list",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "数学智慧与乐趣ppt:009",
+      "source": {
+        "deck": "数学智慧与乐趣ppt.pptx",
+        "slide": 9
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\数学智慧与乐趣ppt\\page_009.png",
+      "title_candidate": "汇报结束 感谢聆听！",
+      "text_excerpt": "汇报结束 感谢聆听！\n汇报人：钟佳怡\n学号：202430501251\n课程：数学智慧与乐趣",
+      "page_role": "explanation",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 3,
+        "groups": 2,
+        "text_blocks": 3,
+        "element_count": 9
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "hero_evidence",
+        "independent_list"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:001",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 1
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_001.png",
+      "title_candidate": "“离经叛道”",
+      "text_excerpt": "“离经叛道”\n的斯宾诺莎\n汇报人：钟佳怡\n学院：马克思主义学院\n自由人最少想到死\n他的智慧不是关于死的默念\n，而是关于生的沉思",
+      "page_role": "cover",
+      "relation_tags": [
+        "cover"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 3,
+        "groups": 0,
+        "text_blocks": 5,
+        "element_count": 10
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "cover",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:002",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 2
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_002.png",
+      "title_candidate": "1656年7月27日，阿姆斯特丹犹太教堂内，拉比（犹太教中负责教授律法的学者）举起诅咒之卷：“愿他日夜受诅咒，出入受诅咒，躺下受诅咒，起身受诅咒。”23岁的斯宾",
+      "text_excerpt": "1656年7月27日，阿姆斯特丹犹太教堂内，拉比（犹太教中负责教授律法的学者）举起诅咒之卷：“愿他日夜受诅咒，出入受诅咒，躺下受诅咒，起身受诅咒。”23岁的斯宾诺莎被永远逐出教会，原因是他竟敢宣称“上帝就在自然之中”。这个被宗教裁判所视为“魔鬼代言人”的年轻人，此后在阁楼里磨了21年光学镜片，却在打磨玻璃的沙沙声中，磨出了哲学史上最通透的“上帝之眼”——他的泛神论打破神与人的边界，决定论重塑自由意志的定义，伦理学成为现代人对抗焦虑的精神镜片。\n究竟是“魔鬼代言人”还是“科学捍卫者”",
+      "page_role": "explanation",
+      "relation_tags": [
+        "causal_chain",
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "hero_evidence",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 5,
+        "groups": 1,
+        "text_blocks": 4,
+        "element_count": 11
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "character_or_story_page",
+        "chronological_timeline",
+        "explanation",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:003",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 3
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_003.png",
+      "title_candidate": "一个一点也不爱钱的商人之子",
+      "text_excerpt": "一个一点也不爱钱的商人之子\n斯宾诺莎是出生在荷兰的犹太人，他家世代从商，在犹太人的圈子里很有威望。他父亲是阿姆斯特丹犹太人公会的会长和犹太教会学校的校长，还和妻子俩经营进出口贸易，生活富裕。他们希望儿子能够继承家业，结果没想到儿子搞起了哲学，还因为思想危险被定为异端，革除了教籍，父亲因此和他断绝了关系。\n  父母去世后留下一笔遗产，斯宾诺莎的姐姐想要独吞遗产就把斯宾诺莎告上了法庭。斯宾诺莎据理力争赢得了财产继承权，但是却把财产都给了姐姐，因为他觉得钱对他来说不重要，安贫乐道的生活对他来说已经足够了。",
+      "page_role": "explanation",
+      "relation_tags": [
+        "causal_chain"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 5,
+        "groups": 0,
+        "text_blocks": 4,
+        "element_count": 10
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "explanation",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:004",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 4
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_004.png",
+      "title_candidate": "一个从事磨镜片工作的隐居人士",
+      "text_excerpt": "一个从事磨镜片工作的隐居人士\n斯宾诺莎把上帝看成是具有广延的实体，而不是具有人格的神，提出了“神即自然”，这下惹怒了犹太教会。犹太教会采取了各种手段对付斯宾诺莎，恐吓、收买、开除教籍甚至还派人暗杀。前三种手段斯宾诺莎都没当回事，只是暗杀差点要了他的命，还好他营养不良比较瘦、动作比较敏捷才躲过了要命的一刀，为了避祸他只能躲起来过隐居的生活了。\n    为了维持生计，他找到了一份正当的工作，那就是磨镜片。当斯宾诺莎觉得这份工作很好，因为他可以一边磨镜片一边思考哲学问题，还能养活自己，从此他过上了隐居生活。据说他能囤几大筐土豆宅三个月不出门，这一点恐怕老宅男康德都比不过。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "chronological_timeline",
+        "comparison"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 5,
+        "groups": 0,
+        "text_blocks": 4,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "comparison",
+        "discussion",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:005",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 5
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_005.png",
+      "title_candidate": "一个被爱情所打击的可怜男士",
+      "text_excerpt": "一个被爱情所打击的可怜男士\n据说，斯宾诺莎曾跟随荷兰学者伊恩德学习拉丁文。伊恩德的女儿玛丽有时充当助教，斯宾诺莎爱上了这个姑娘，还向她求婚，结果被拒绝。一个家境更加优越的荷兰学生赢得了玛丽的芳心。斯宾诺莎十分痛心。这是他第一次遇到爱情，也是最后一次，经过这次打击之后，他一心只想追求真理，追求科学，不再对爱情抱有期望，不再留恋俗世的繁华。后来，也有人问他为什么不结婚，他只是淡淡说到“我只想安静地思考”。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "causal_chain",
+        "process_sequence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 5,
+        "groups": 0,
+        "text_blocks": 4,
+        "element_count": 10
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "discussion",
+        "hero_evidence",
+        "process_sequence"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:006",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 6
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_006.png",
+      "title_candidate": "一个单纯可爱、天真浪漫的哲学家",
+      "text_excerpt": "一个单纯可爱、天真浪漫的哲学家\n斯宾诺莎的心灵有时显得过分天真，可以用天真烂漫来形容。\n  在靠磨镜片为生的那段时间，他经常在屋里看蜘蛛结网，他觉得蜘蛛打斗时很好玩，有时能高兴得流出眼泪来。据说他从来不生气，唯一一次生气是因为老板娘把蜘蛛网给扫没了，让他没的玩了。\n  还有一次，当时荷兰和法国正在交战，他觉得战争是愚蠢的，是野心、憎恨和竞争的结果，对此他漠不关心。敌方的统帅要和他讨论哲学，结果他真的就去了，回来差点没被同胞们处死。",
+      "page_role": "discussion",
+      "relation_tags": [
+        "causal_chain"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 5,
+        "groups": 0,
+        "text_blocks": 4,
+        "element_count": 10
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "discussion",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:007",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 7
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_007.png",
+      "title_candidate": "一个打破神学束缚，忠于科学的捍卫者",
+      "text_excerpt": "一个打破神学束缚，忠于科学的捍卫者\n斯宾诺莎过着极其艰苦地生活。但是在1673年，声明远洋的斯宾诺莎有机会受聘为海德堡大学的哲学教授，唯一的条件是禁止他谈论宗教，结果还是被他拒绝了，他不愿放弃宗教哲学批判的自由，他宁可饿死也要讲出自己领悟到的真理。\n  后来法国国王路易十四要送他一大笔钱，条件是要他写一本书献给法国国王，斯宾诺莎当然也委婉地拒绝了。一般来说，精神生活丰富的人对物质享受不会有太多追求，也往往更具独立的人格。如颜回 “一箪食，一瓢饮，在陋巷，人不堪其忧，回也不改其乐”，斯宾诺莎正是这样一个人。",
+      "page_role": "evidence",
+      "relation_tags": [
+        "causal_chain",
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "hero_evidence",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 5,
+        "groups": 0,
+        "text_blocks": 4,
+        "element_count": 11
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "causal_chain",
+        "character_or_story_page",
+        "chronological_timeline",
+        "evidence",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:008",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 8
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_008.png",
+      "title_candidate": "一个成果显著、十分多产的哲学家、伦理学家",
+      "text_excerpt": "一个成果显著、十分多产的哲学家、伦理学家\n斯宾诺莎去世后，友人整理其《遗著集》秘密出版，包含《伦理学》《政治论》《书信集》等。尽管生前遭封杀，其思想终在启蒙运动中绽放光芒，被歌德、黑格尔等誉为哲学家的标杆。正如罗素在《西方哲学史》中的评价：“斯宾诺莎是伟大哲学家当中人格最高尚、性情最温厚可亲的。按才智讲，有些人超越了他，但是在道德方面，他是至高无上的。”",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 5,
+        "groups": 0,
+        "text_blocks": 5,
+        "element_count": 14
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "自然学概论（斯宾诺莎PPT）:009",
+      "source": {
+        "deck": "自然学概论（斯宾诺莎PPT）.pptx",
+        "slide": 9
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\自然学概论（斯宾诺莎PPT）\\page_009.png",
+      "title_candidate": "到底是离经叛道、“魔鬼代言人”？",
+      "text_excerpt": "到底是离经叛道、“魔鬼代言人”？\n还是可爱真诚、\n“科学捍卫者”？\n我想大家的心里早就有了答案\n自由人最少想到死\n他的智慧不是关于死的默念\n，而是关于生的沉思",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 1,
+        "groups": 0,
+        "text_blocks": 3,
+        "element_count": 6
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:001",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 1
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_001.png",
+      "title_candidate": "中华优秀传统文化",
+      "text_excerpt": "中华优秀传统文化\n创造性转化创新性发展\n授课人：钟佳怡\n日期：3月26日",
+      "page_role": "cover",
+      "relation_tags": [
+        "cover"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 6,
+        "native_shapes": 3,
+        "groups": 2,
+        "text_blocks": 4,
+        "element_count": 15
+      },
+      "design_decision_status": "vision_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "cover",
+        "evidence_grid"
+      ],
+      "vision_annotation": {
+        "status": "ok",
+        "analysis": {
+          "page_role": "课程标题页",
+          "relation_tags": [
+            "progression",
+            "claim_evidence"
+          ],
+          "visual_archetypes": [
+            "传统卷轴背景",
+            "古风建筑背景",
+            "花卉装饰"
+          ],
+          "visual_anchor": "标题文字",
+          "design_decisions": [
+            "标题采用古风字体，背景采用传统图案，颜色为暖色调（棕色与米色），排版上标题居中，左右分别标注授课人和日期"
+          ],
+          "evidence_role": "观点证据",
+          "material_and_color": "材料为传统纸张质感，颜色以暖色调为主（棕色与米色）",
+          "do_not_copy": [
+            "不直接复制标题内容，但需注意设计风格"
+          ]
+        },
+        "raw_analysis": {
+          "page_role": "课程标题页",
+          "relation_tags": [
+            "递进",
+            "观点证据"
+          ],
+          "visual_archetypes": [
+            "传统卷轴背景",
+            "古风建筑背景",
+            "花卉装饰"
+          ],
+          "visual_anchor": "标题文字",
+          "design_decisions": "标题采用古风字体，背景采用传统图案，颜色为暖色调（棕色与米色），排版上标题居中，左右分别标注授课人和日期",
+          "evidence_role": "观点证据",
+          "material_and_color": "材料为传统纸张质感，颜色以暖色调为主（棕色与米色）",
+          "do_not_copy": "不直接复制标题内容，但需注意设计风格"
+        }
+      }
+    },
+    {
+      "id": "钟佳怡 202430501251:002",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 2
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_002.png",
+      "title_candidate": "1",
+      "text_excerpt": "1\n2\n3\n4\n说课标教材\n说学情\n说教学方法\n说教学过程\n说教学讲教学思路",
+      "page_role": "explanation",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 5,
+        "groups": 1,
+        "text_blocks": 5,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "hero_evidence",
+        "independent_list"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:003",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 3
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_003.png",
+      "title_candidate": "说课标教材",
+      "text_excerpt": "说课标教材\n说学情\n说教学方法\n说教学过程\n正确认识中华优秀传统文化\n继承和发展中华优秀传统文化\n创造性转化创新性发展\n本课节选自高中思想政治必修四《哲学与文化》第三单元第七课《继承发展中华优秀传统文化》",
+      "page_role": "section",
+      "relation_tags": [
+        "progression"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 8,
+        "groups": 4,
+        "text_blocks": 8,
+        "element_count": 20
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "native_diagram_or_typographic_composition",
+        "progression",
+        "section"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:004",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 4
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_004.png",
+      "title_candidate": "说课标教材",
+      "text_excerpt": "说课标教材\n说学情\n说教学方法\n说教学过程\n· 学生通过前面学习对中华优秀传统文化有了一定的认识，能够从日常文化现象中感受到只有推动中华优秀传统文化创造性转化与创新性发展，才能为人民群众所喜闻乐见\n\n· 但是对如何推动中华优秀传统文化进行创造性转化和创新性发展尚未理解深刻",
+      "page_role": "discussion",
+      "relation_tags": [
+        "progression"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 5,
+        "groups": 1,
+        "text_blocks": 6,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "discussion",
+        "progression",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:005",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 5
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_005.png",
+      "title_candidate": "说课标教材",
+      "text_excerpt": "说课标教材\n说学情\n说教学方法\n说教学过程\n教学目标\n理解中华优秀传统文化创造性转化创新性发展\n能够为如何弘扬中华优秀传统文化建言献策\n在对优秀传统文化的认同中增强文化自信",
+      "page_role": "evidence",
+      "relation_tags": [
+        "progression"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 17,
+        "groups": 1,
+        "text_blocks": 8,
+        "element_count": 29
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "evidence",
+        "evidence_grid",
+        "progression"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:006",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 6
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_006.png",
+      "title_candidate": "说课标教材",
+      "text_excerpt": "说课标教材\n说学情\n说教学方法\n说教学过程\n教学重难点\n· 教学重点：理解中华优秀传统文化创造性转化创新性发展的内涵\n· 教学难点：明晰中华优秀传统创造性转化创新性发展的区别与联系",
+      "page_role": "explanation",
+      "relation_tags": [
+        "comparison",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 6,
+        "groups": 1,
+        "text_blocks": 8,
+        "element_count": 15
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "comparison",
+        "explanation",
+        "progression",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:007",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 7
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_007.png",
+      "title_candidate": "说课标教材",
+      "text_excerpt": "说课标教材\n说学情\n说教学方法\n说教学过程\n教学方法\n问题探究法\n情景教学法\n议题式教学法",
+      "page_role": "discussion",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 10,
+        "groups": 4,
+        "text_blocks": 6,
+        "element_count": 20
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "discussion",
+        "independent_list",
+        "native_diagram_or_typographic_composition"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:008",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 8
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_008.png",
+      "title_candidate": "说课标教材",
+      "text_excerpt": "说课标教材\n说学情\n说教学方法\n说教学过程\n总议题：清明上河图如何“活”起来\n邂逅清明上河图的全新样态\n相遇逆水寒中的清明上河图\n深入清明上河图折射的知识体系\n参与至文化双创的实践之中",
+      "page_role": "explanation",
+      "relation_tags": [
+        "hierarchy"
+      ],
+      "visual_archetypes": [
+        "native_diagram_or_typographic_composition"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 9,
+        "groups": 6,
+        "text_blocks": 10,
+        "element_count": 25
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "hierarchy",
+        "native_diagram_or_typographic_composition"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:009",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 9
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_009.png",
+      "title_candidate": "中华优秀传统文化",
+      "text_excerpt": "中华优秀传统文化\n创造性转化创新性发展\n授课人：钟佳怡\n日期：3月26日",
+      "page_role": "evidence",
+      "relation_tags": [
+        "chronological_timeline",
+        "progression"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 6,
+        "native_shapes": 3,
+        "groups": 2,
+        "text_blocks": 4,
+        "element_count": 15
+      },
+      "design_decision_status": "vision_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "evidence",
+        "evidence_grid",
+        "progression"
+      ],
+      "vision_annotation": {
+        "status": "ok",
+        "analysis": {
+          "page_role": "课程讲义封面页",
+          "relation_tags": [
+            "causal_chain",
+            "independent_list"
+          ],
+          "visual_archetypes": [
+            "传统卷轴、古风背景、历史场景、装饰性元素"
+          ],
+          "visual_anchor": "标题文字",
+          "design_decisions": [
+            "标题采用古风字体，颜色为棕色，背景为古风建筑图案，排版整齐，突出主题"
+          ],
+          "evidence_role": "观点证据",
+          "material_and_color": "材料为传统卷轴风格，颜色为古铜色和米色，背景为古风建筑，颜色温暖",
+          "do_not_copy": [
+            "不能直接复制，因是参考页"
+          ]
+        },
+        "raw_analysis": {
+          "page_role": "课程讲义封面页",
+          "relation_tags": "因果、独立列表",
+          "visual_archetypes": "传统卷轴、古风背景、历史场景、装饰性元素",
+          "visual_anchor": "标题文字",
+          "design_decisions": "标题采用古风字体，颜色为棕色，背景为古风建筑图案，排版整齐，突出主题",
+          "evidence_role": "观点证据",
+          "material_and_color": "材料为传统卷轴风格，颜色为古铜色和米色，背景为古风建筑，颜色温暖",
+          "do_not_copy": "不能直接复制，因是参考页"
+        }
+      }
+    },
+    {
+      "id": "钟佳怡 202430501251:010",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 10
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_010.png",
+      "title_candidate": "清明",
+      "text_excerpt": "清明\n北宋张择端《清明上河图》\n【“邂逅”清明上河图的全新样态】",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 4,
+        "groups": 1,
+        "text_blocks": 3,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:011",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 11
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_011.png",
+      "title_candidate": "【“邂逅”清明上河图的全新样态】",
+      "text_excerpt": "【“邂逅”清明上河图的全新样态】\n北宋张择端《清明上河图》\n· 大家见过动态版的《清明上河图》吗？\n· 大家见过其他版本的《清明上河图》吗？",
+      "page_role": "explanation",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 1,
+        "native_shapes": 2,
+        "groups": 1,
+        "text_blocks": 3,
+        "element_count": 7
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "hero_evidence",
+        "independent_list"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:012",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 12
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_012.png",
+      "title_candidate": "· 通过看到了上述不同的《清明上河图》，请小组讨论一下这些清明上河图的不同与相同之处",
+      "text_excerpt": "· 通过看到了上述不同的《清明上河图》，请小组讨论一下这些清明上河图的不同与相同之处\n【“邂逅”清明上河图的全新样态】",
+      "page_role": "discussion",
+      "relation_tags": [
+        "comparison"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 3,
+        "native_shapes": 61,
+        "groups": 16,
+        "text_blocks": 2,
+        "element_count": 82
+      },
+      "design_decision_status": "vision_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "comparison",
+        "discussion",
+        "evidence_grid"
+      ],
+      "vision_annotation": {
+        "status": "ok",
+        "analysis": {
+          "page_role": "对比分析参考页",
+          "relation_tags": [
+            "comparison",
+            "hierarchy",
+            "claim_evidence"
+          ],
+          "visual_archetypes": [
+            "传统绘画风格",
+            "历史场景复原",
+            "对比展示"
+          ],
+          "visual_anchor": "标题“‘邂逅’清明上河图的全新样态”",
+          "design_decisions": [
+            "三幅图并排展示用于直观对比；标题“邂逅”和“全新样态”强调新视角；使用胶片边框装饰，引导观众关注三幅图"
+          ],
+          "evidence_role": "提供不同版本《清明上河图》的视觉证据",
+          "material_and_color": "手绘风格，材质为纸张，颜色为传统中国风，暖色调",
+          "do_not_copy": [
+            "标题“‘邂逅’清明上河图的全新样态”和三幅图的具体细节不能直接复制"
+          ]
+        },
+        "raw_analysis": {
+          "page_role": "对比分析参考页",
+          "relation_tags": [
+            "对比",
+            "层级",
+            "观点证据"
+          ],
+          "visual_archetypes": [
+            "传统绘画风格",
+            "历史场景复原",
+            "对比展示"
+          ],
+          "visual_anchor": "标题“‘邂逅’清明上河图的全新样态”",
+          "design_decisions": "三幅图并排展示用于直观对比；标题“邂逅”和“全新样态”强调新视角；使用胶片边框装饰，引导观众关注三幅图",
+          "evidence_role": "提供不同版本《清明上河图》的视觉证据",
+          "material_and_color": "手绘风格，材质为纸张，颜色为传统中国风，暖色调",
+          "do_not_copy": "标题“‘邂逅’清明上河图的全新样态”和三幅图的具体细节不能直接复制"
+        }
+      }
+    },
+    {
+      "id": "钟佳怡 202430501251:013",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 13
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_013.png",
+      "title_candidate": "变",
+      "text_excerpt": "变\n画作使用材料与工艺、画作动态与静态的区别、视觉效果不同.........\n不变\n外在的呈现形式\n原本的核心场景与构图、人物与市井风貌、精神内核........\n核心的文化内核\n实现守正和\n创新的\n有机统一\n【“邂逅”清明上河图的全新样态】",
+      "page_role": "explanation",
+      "relation_tags": [
+        "comparison"
+      ],
+      "visual_archetypes": [
+        "illustrated_or_decorative_composition",
+        "native_diagram_or_typographic_composition",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 2221,
+        "groups": 11,
+        "text_blocks": 8,
+        "element_count": 2240
+      },
+      "design_decision_status": "vision_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "comparison",
+        "explanation",
+        "illustrated_or_decorative_composition",
+        "native_diagram_or_typographic_composition"
+      ],
+      "vision_annotation": {
+        "status": "ok",
+        "analysis": {
+          "page_role": "演示设计研究员",
+          "relation_tags": [
+            "comparison",
+            "hierarchy",
+            "causal_chain"
+          ],
+          "visual_archetypes": [
+            "圆形图标区分变与不变",
+            "箭头连接逻辑关系"
+          ],
+          "visual_anchor": "核心的“变”与“不变”板块作为视觉锚点",
+          "design_decisions": [
+            "采用对比式结构划分‘变’与‘不变’两大板块",
+            "通过箭头连接实现逻辑递进关系",
+            "使用金色文字与红色标注突出关键信息",
+            "背景浅米色营造传统水墨质感"
+          ],
+          "evidence_role": "变与不变的内容作为设计证据，证明创新与传承的逻辑关系",
+          "material_and_color": "['背景采用浅米色营造传统质感', '文字采用金色突出核心信息', '红色标注强调关键设计点']",
+          "do_not_copy": [
+            "需结合清明上河图文化背景进行适配，不可直接复制结构"
+          ]
+        },
+        "raw_analysis": {
+          "page_role": "演示设计研究员",
+          "relation_tags": [
+            "对比",
+            "层级",
+            "因果"
+          ],
+          "visual_archetypes": [
+            "圆形图标区分变与不变",
+            "箭头连接逻辑关系"
+          ],
+          "visual_anchor": "核心的“变”与“不变”板块作为视觉锚点",
+          "design_decisions": [
+            "采用对比式结构划分‘变’与‘不变’两大板块",
+            "通过箭头连接实现逻辑递进关系",
+            "使用金色文字与红色标注突出关键信息",
+            "背景浅米色营造传统水墨质感"
+          ],
+          "evidence_role": "变与不变的内容作为设计证据，证明创新与传承的逻辑关系",
+          "material_and_color": [
+            "背景采用浅米色营造传统质感",
+            "文字采用金色突出核心信息",
+            "红色标注强调关键设计点"
+          ],
+          "do_not_copy": "需结合清明上河图文化背景进行适配，不可直接复制结构"
+        }
+      }
+    },
+    {
+      "id": "钟佳怡 202430501251:014",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 14
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_014.png",
+      "title_candidate": "最终实现",
+      "text_excerpt": "最终实现\n把传统文化中具有借鉴意义的内涵和陈旧的表达形式\n进行改造\n符合时代特点和要求的新内涵和新的呈现形式，使之与当代文化相适应、与现代社会相协调\n中华优秀传统文化的创造性转化\n【“邂逅”清明上河图的全新样态】",
+      "page_role": "explanation",
+      "relation_tags": [
+        "independent_list"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 10,
+        "groups": 1,
+        "text_blocks": 6,
+        "element_count": 17
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "independent_list",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:015",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 15
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_015.png",
+      "title_candidate": "【“相遇”逆水寒中的清明上河图】",
+      "text_excerpt": "【“相遇”逆水寒中的清明上河图】\n逆水寒中的清明上河图场景",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 3,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 10
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:016",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 16
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_016.png",
+      "title_candidate": "【“相遇”逆水寒中的清明上河图】",
+      "text_excerpt": "【“相遇”逆水寒中的清明上河图】\n这是武侠游戏《逆水寒》中的“汴京虹桥”场景，它高度还原了北宋名画《清明上河图》里的核心元素：飞架汴河的木桥、往来穿梭的漕船、鳞次栉比的市井商铺、挂着灯笼的中式楼阁，甚至还有撑着油纸伞的行人、叫卖的商贩。\n·  传统《清明上河图》体现了什么理念？\n·《逆水寒》如何丰富了《清明上河图》的时代内涵？",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 3,
+        "groups": 1,
+        "text_blocks": 3,
+        "element_count": 9
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:017",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 17
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_017.png",
+      "title_candidate": "补充",
+      "text_excerpt": "补充\n画外人\n体验者\n社会风貌的记录\n社会治理的体现\n完善\n坊市\n管理\n原来\n如今\n历史切片\n生活温度\n拓展\n历史文物\n补充、完善、拓展\n文化自信的载体\n【“相遇”逆水寒中的清明上河图】",
+      "page_role": "evidence",
+      "relation_tags": [
+        "chronological_timeline"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 9,
+        "groups": 7,
+        "text_blocks": 16,
+        "element_count": 36
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "chronological_timeline",
+        "evidence",
+        "evidence_grid"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:018",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 18
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_018.png",
+      "title_candidate": "最终实现",
+      "text_excerpt": "最终实现\n对中华优秀传统文化的内涵\n进行补充、完善、拓展\n按照当今时代社会生活和社会实践的进步和发展，使之成为适合当今时代实践和社会发展的文化形式\n中华优秀传统文化的创新性发展\n【“相遇”逆水寒中的清明上河图】",
+      "page_role": "explanation",
+      "relation_tags": [
+        "progression"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 10,
+        "groups": 1,
+        "text_blocks": 6,
+        "element_count": 17
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "progression",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:019",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 19
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_019.png",
+      "title_candidate": "【“深入”清明上河图折射的知识体系】",
+      "text_excerpt": "【“深入”清明上河图折射的知识体系】",
+      "page_role": "explanation",
+      "relation_tags": [
+        "hierarchy"
+      ],
+      "visual_archetypes": [
+        "text_led_explanation"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 0,
+        "native_shapes": 10,
+        "groups": 1,
+        "text_blocks": 1,
+        "element_count": 13
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "explanation",
+        "hierarchy",
+        "text_led_explanation"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:020",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 20
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_020.png",
+      "title_candidate": "“每一个文明都延续着一个国家和民族的精神血脉，既需要薪火相传、代代守护、更需要与时俱进、用于创新”",
+      "text_excerpt": "“每一个文明都延续着一个国家和民族的精神血脉，既需要薪火相传、代代守护、更需要与时俱进、用于创新”\n——习近平",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "hero_evidence",
+        "character_or_story_page"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 2,
+        "native_shapes": 4,
+        "groups": 1,
+        "text_blocks": 2,
+        "element_count": 9
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "character_or_story_page",
+        "claim_evidence",
+        "evidence",
+        "hero_evidence"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:021",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 21
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_021.png",
+      "title_candidate": "【“参与”文化双创的实践之中】",
+      "text_excerpt": "【“参与”文化双创的实践之中】\n· 普通层：做好课堂笔记，完成课后习题并订正\n· 拓展层：思考一下生活中蕴含的中华传统文化创造性转化创新性发展的案例\n· 提高层：参考《千里江山图》，思考一下舞台剧《只此青绿》是如何实现中华优秀传统文化“双创”的",
+      "page_role": "discussion",
+      "relation_tags": [
+        "progression",
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 4,
+        "native_shapes": 3,
+        "groups": 1,
+        "text_blocks": 4,
+        "element_count": 12
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "discussion",
+        "evidence_grid",
+        "progression"
+      ]
+    },
+    {
+      "id": "钟佳怡 202430501251:022",
+      "source": {
+        "deck": "钟佳怡 202430501251.pptx",
+        "slide": 22
+      },
+      "image": "skills\\8.ppt学习.aesthetic.skill\\references\\pages\\钟佳怡 202430501251\\page_022.png",
+      "title_candidate": "让文化在新时代“活”出新风采",
+      "text_excerpt": "让文化在新时代“活”出新风采",
+      "page_role": "evidence",
+      "relation_tags": [
+        "claim_evidence"
+      ],
+      "visual_archetypes": [
+        "evidence_grid"
+      ],
+      "visual_evidence": {
+        "pictures_or_media": 6,
+        "native_shapes": 1,
+        "groups": 2,
+        "text_blocks": 2,
+        "element_count": 11
+      },
+      "design_decision_status": "heuristic_candidate",
+      "review_required": true,
+      "retrieval_terms": [
+        "claim_evidence",
+        "evidence",
+        "evidence_grid"
+      ]
+    }
+  ],
+  "ingest_errors": [
+    "第四讲 自由主义与国际政治(1).pptx: PackageNotFoundError: Package not found at 'ppt\\第四讲 自由主义与国际政治(1).pptx'"
+  ],
+  "vision": {
+    "requested": true,
+    "attempted": 6,
+    "succeeded": 6,
+    "model": "qwen3-vl:2b"
+  }
+}

@@ -1,0 +1,15 @@
+校验文件 · 技能包 v2.5
+======================
+
+用途：证明自更新真的把新版本文件落到了本地。
+看到本文件 = 本机技能包已到 2.5。
+
+本版修的四件事：
+  1) 中文 Windows 默认 GBK 控制台下第 0 步崩溃（UnicodeEncodeError）→ 已修，实测 exit 0
+  2) fonttool resolve 默认给出七款外的字 → 改为只认七款（FontGroup）
+  3) 族名 华康魏碑W / 华康行楷体W5 → 华康魏碑W7(P) / 华康行楷体 W5（9 个文件）
+  4) ppt-image-sourcing 里停用的 ppt-master 脚本路径 → 改为 template_build + render_pages 管线
+
+版本      : 2.5
+生成时间  : 2026-11-29 10:13:26
+校验口令  : TOKEN = V25-C49A31087388C23F

@@ -1,0 +1,20 @@
+# 构建产物与临时目录，不进 git
+_build/
+_runs/
+
+# 发行包里只存 zip，解包目录不入库（解压即可还原）
+release/ppt-skills-pack/
+
+# Python 缓存
+*.pyc
+__pycache__/
+
+# 编辑器 / 系统杂物
+*.swp
+*.tmp
+Thumbs.db
+desktop.ini
+
+# 本机运行态（自更新标记、本地回执等），不入库
+debug/00-自更新.json
+debug/la/

@@ -1,0 +1,9 @@
+# 只进 git 仓库，不进生产/发行版（研发工具与训练数据）
+#
+# install_skill.py 与 build_skills_pack.py 都读这个文件并跳过列出的名字。
+# ⚠ bench_raw.json 不在此列：它是 score.py 的运行时依赖（标杆归一基准）。
+active.py
+dataset.py
+labels.jsonl
+model.json
+.dev-only

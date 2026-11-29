@@ -1,0 +1,63 @@
+{
+  "deck": "（临时构建目录，未随包分发）AI 产出的网页工程.pptx",
+  "slide_count": 9,
+  "rendered_pages": [
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_001.png",
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_002.png",
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_003.png",
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_004.png",
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_005.png",
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_006.png",
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_007.png",
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_008.png",
+    "aesthetic_audits\\AI 产出的网页工程\\pages\\page_009.png"
+  ],
+  "verdict": "NEEDS_REWORK",
+  "high_count": 0,
+  "medium_count": 6,
+  "findings": [
+    {
+      "code": "REPEATED_VISUAL_EVIDENCE",
+      "severity": "medium",
+      "slide": 6,
+      "message": "与第 2 页使用了相同或几乎相同的图片，却未能从文件结构判断其是否承担新的讲解任务。",
+      "action": "换成新的视觉证据；若必须复用，改为局部放大并增加明确的标注、引用或对照关系。"
+    },
+    {
+      "code": "REPEATED_VISUAL_EVIDENCE",
+      "severity": "medium",
+      "slide": 7,
+      "message": "与第 5 页使用了相同或几乎相同的图片，却未能从文件结构判断其是否承担新的讲解任务。",
+      "action": "换成新的视觉证据；若必须复用，改为局部放大并增加明确的标注、引用或对照关系。"
+    },
+    {
+      "code": "REPEATED_VISUAL_EVIDENCE",
+      "severity": "medium",
+      "slide": 7,
+      "message": "与第 5 页使用了相同或几乎相同的图片，却未能从文件结构判断其是否承担新的讲解任务。",
+      "action": "换成新的视觉证据；若必须复用，改为局部放大并增加明确的标注、引用或对照关系。"
+    },
+    {
+      "code": "REPEATED_VISUAL_EVIDENCE",
+      "severity": "medium",
+      "slide": 7,
+      "message": "与第 5 页使用了相同或几乎相同的图片，却未能从文件结构判断其是否承担新的讲解任务。",
+      "action": "换成新的视觉证据；若必须复用，改为局部放大并增加明确的标注、引用或对照关系。"
+    },
+    {
+      "code": "REPEATED_VISUAL_EVIDENCE",
+      "severity": "medium",
+      "slide": 7,
+      "message": "与第 5 页使用了相同或几乎相同的图片，却未能从文件结构判断其是否承担新的讲解任务。",
+      "action": "换成新的视觉证据；若必须复用，改为局部放大并增加明确的标注、引用或对照关系。"
+    },
+    {
+      "code": "REPEATED_VISUAL_EVIDENCE",
+      "severity": "medium",
+      "slide": 9,
+      "message": "与第 1 页使用了相同或几乎相同的图片，却未能从文件结构判断其是否承担新的讲解任务。",
+      "action": "换成新的视觉证据；若必须复用，改为局部放大并增加明确的标注、引用或对照关系。"
+    }
+  ],
+  "vision_model": "not_configured"
+}

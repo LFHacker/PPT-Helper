@@ -1,0 +1,18 @@
+# ppt-pipeline 运行时依赖（2026-11-29 起随包分发）
+#
+# 装：python -m pip install -r "<包>\skills\ppt-pipeline\assets\requirements.txt"
+#
+# 四个必需 —— 缺任何一个，对应的门禁会在运行时失败，所以 envcheck 会拦：
+#   python-pptx   19 个脚本用它读写 pptx
+#   Pillow        8 个脚本（渲染 / 拼联系表 / 像素判据）
+#   numpy         ai_smell.py 的像素去 AI 味
+#   python-docx   contentgate.py 读 .docx 材料（缺了照搬率会失效 → 内容门禁白跑）
+python-pptx>=0.6.21
+Pillow>=9.0
+numpy>=1.24
+python-docx>=1.1
+
+# 可选 —— 缺了会自动降级，不拦门禁：
+#   fonttools   fonttool.py 解析 TTF name 表的兜底（缺了走标准库）
+#   lxml        fontembed.py flatten 转图（装 python-pptx 通常已带上）
+#   PyYAML      目前没有脚本使用，仅保底

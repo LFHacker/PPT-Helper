@@ -1,0 +1,10 @@
+{
+  "_说明": "技能包功能开关。改这里即可，不用改代码；也支持环境变量覆盖。",
+  "ppt_master": {
+    "enabled": true,
+    "env_override": "PPT_PM（=0/off 关闭，=1/on 开启）",
+    "note": "默认启用：可用 §6.11 的 B 路线（SVG 重建）。要停用把 enabled 改 false。"
+  },
+  "require_pwsh7": true,
+  "font_install_on_setup": false
+}

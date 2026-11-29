@@ -1,0 +1,30 @@
+{
+  "source": "B-朋友做的-价值判断和价值选择.pptx",
+  "pages": 22,
+  "full_bleed_pages": 5,
+  "full_bleed_ratio": 0.227,
+  "hero_pages": 4,
+  "text_only_pages": 13,
+  "decor_median": 2.0,
+  "content_chars_median": 130.0,
+  "content_chars_range": [
+    21,
+    319
+  ],
+  "font_ladder": [
+    115,
+    66,
+    36,
+    32,
+    28,
+    26,
+    24,
+    22,
+    20,
+    18,
+    16,
+    14
+  ],
+  "font_gap_median": 1.12,
+  "min_body_font_px": 14
+}

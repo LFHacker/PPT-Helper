@@ -1,0 +1,2364 @@
+{
+  "_note": "从参考稿拆出的版面配方。坐标归一化 0~1；无模板时按此填槽，不许自由发挥。",
+  "source": "new\\inputs\\B-朋友做的-价值判断和价值选择.pptx",
+  "slides": 22,
+  "recipes": [
+    {
+      "id": "R01",
+      "source_slide": 1,
+      "role": "cover",
+      "structure": "full-bleed",
+      "slots": [
+        {
+          "kind": "image",
+          "bbox": [
+            0.0,
+            0.001,
+            1.0,
+            0.999
+          ],
+          "area": 0.999
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.022,
+            0.039,
+            0.955,
+            0.932
+          ],
+          "area": 0.89
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.372,
+            0.0,
+            0.628,
+            1.0
+          ],
+          "area": 0.628
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.413,
+            0.0,
+            0.587,
+            1.0
+          ],
+          "area": 0.587
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.246,
+            0.0,
+            0.508,
+            1.0
+          ],
+          "area": 0.508
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.217,
+            0.659,
+            0.168
+          ],
+          "area": 0.111
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.081,
+            0.462,
+            0.546,
+            0.076
+          ],
+          "area": 0.041
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.038,
+            0.904,
+            0.375,
+            0.059
+          ],
+          "area": 0.022
+        }
+      ],
+      "palette": [
+        "#F6FAFD"
+      ],
+      "decor": 1,
+      "chars": 0,
+      "fonts": []
+    },
+    {
+      "id": "R02",
+      "source_slide": 2,
+      "role": "section",
+      "structure": "full-bleed",
+      "slots": [
+        {
+          "kind": "image",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.26,
+            1.0,
+            0.429
+          ],
+          "area": 0.429
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.121,
+            0.37,
+            0.858,
+            0.161
+          ],
+          "area": 0.138,
+          "font_px": 66,
+          "chars": 10,
+          "align": ""
+        }
+      ],
+      "palette": [],
+      "decor": 0,
+      "chars": 10,
+      "fonts": [
+        66
+      ]
+    },
+    {
+      "id": "R03",
+      "source_slide": 3,
+      "role": "content",
+      "structure": "hero-left",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.029,
+            0.234,
+            0.443,
+            0.638
+          ],
+          "area": 0.283
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 10,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.496,
+            0.297,
+            0.475,
+            0.148
+          ],
+          "area": 0.07,
+          "font_px": 20,
+          "chars": 40,
+          "align": "left (1)"
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.727,
+            0.696,
+            0.229,
+            0.176
+          ],
+          "area": 0.04
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.487,
+            0.475,
+            0.229,
+            0.176
+          ],
+          "area": 0.04
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.727,
+            0.475,
+            0.229,
+            0.176
+          ],
+          "area": 0.04
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.487,
+            0.697,
+            0.229,
+            0.176
+          ],
+          "area": 0.04
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10",
+        "#A5734D"
+      ],
+      "decor": 2,
+      "chars": 114,
+      "fonts": [
+        32,
+        20,
+        18
+      ]
+    },
+    {
+      "id": "R04",
+      "source_slide": 4,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.014,
+            0.029,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 15,
+          "align": "left (1)"
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.385,
+            0.649,
+            0.289,
+            0.259
+          ],
+          "area": 0.075
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.054,
+            0.21,
+            0.192,
+            0.235
+          ],
+          "area": 0.045
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.393,
+            0.21,
+            0.192,
+            0.235
+          ],
+          "area": 0.045
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.732,
+            0.209,
+            0.192,
+            0.235
+          ],
+          "area": 0.045
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.13,
+            0.65,
+            0.168,
+            0.257
+          ],
+          "area": 0.043
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.759,
+            0.65,
+            0.165,
+            0.257
+          ],
+          "area": 0.042
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 18,
+      "chars": 122,
+      "fonts": [
+        32,
+        16
+      ]
+    },
+    {
+      "id": "R05",
+      "source_slide": 5,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 15,
+          "align": "left (1)"
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.344,
+            0.18,
+            0.608,
+            0.148
+          ],
+          "area": 0.09
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.344,
+            0.693,
+            0.608,
+            0.148
+          ],
+          "area": 0.09
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.344,
+            0.443,
+            0.608,
+            0.134
+          ],
+          "area": 0.081
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.046,
+            0.433,
+            0.25,
+            0.111
+          ],
+          "area": 0.028,
+          "font_px": 24,
+          "chars": 9,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.655,
+            0.912,
+            0.345,
+            0.054
+          ],
+          "area": 0.019,
+          "font_px": 0,
+          "chars": 16,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 2,
+      "chars": 40,
+      "fonts": [
+        32,
+        24
+      ]
+    },
+    {
+      "id": "R06",
+      "source_slide": 6,
+      "role": "section",
+      "structure": "hero-right",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.482,
+            0.208,
+            0.462,
+            0.665
+          ],
+          "area": 0.307
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.045,
+            0.21,
+            0.423,
+            0.683
+          ],
+          "area": 0.289
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 15,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.655,
+            0.912,
+            0.345,
+            0.054
+          ],
+          "area": 0.019,
+          "font_px": 0,
+          "chars": 16,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 2,
+      "chars": 31,
+      "fonts": [
+        32
+      ]
+    },
+    {
+      "id": "R07",
+      "source_slide": 7,
+      "role": "section",
+      "structure": "full-bleed",
+      "slots": [
+        {
+          "kind": "image",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.26,
+            1.0,
+            0.429
+          ],
+          "area": 0.429
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.121,
+            0.37,
+            0.858,
+            0.161
+          ],
+          "area": 0.138,
+          "font_px": 66,
+          "chars": 10,
+          "align": ""
+        }
+      ],
+      "palette": [],
+      "decor": 0,
+      "chars": 10,
+      "fonts": [
+        66
+      ]
+    },
+    {
+      "id": "R08",
+      "source_slide": 8,
+      "role": "content",
+      "structure": "hero-right",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.014,
+            0.187,
+            0.968,
+            0.343
+          ],
+          "area": 0.332
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.013,
+            0.554,
+            0.968,
+            0.343
+          ],
+          "area": 0.332
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.542,
+            0.195,
+            0.43,
+            0.327
+          ],
+          "area": 0.141
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.037,
+            0.222,
+            0.481,
+            0.283
+          ],
+          "area": 0.136,
+          "font_px": 20,
+          "chars": 74,
+          "align": "justify (4)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.558,
+            0.573,
+            0.399,
+            0.28
+          ],
+          "area": 0.112,
+          "font_px": 22,
+          "chars": 54,
+          "align": ""
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 16,
+          "align": "left (1)"
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.036,
+            0.565,
+            0.29,
+            0.32
+          ],
+          "area": 0.093
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10",
+        "#D58A51"
+      ],
+      "decor": 1,
+      "chars": 160,
+      "fonts": [
+        32,
+        22,
+        20
+      ]
+    },
+    {
+      "id": "R09",
+      "source_slide": 9,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 21,
+          "align": "left (1)"
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.344,
+            0.18,
+            0.608,
+            0.148
+          ],
+          "area": 0.09
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.344,
+            0.434,
+            0.608,
+            0.148
+          ],
+          "area": 0.09
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.344,
+            0.693,
+            0.608,
+            0.148
+          ],
+          "area": 0.09
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.046,
+            0.433,
+            0.25,
+            0.111
+          ],
+          "area": 0.028,
+          "font_px": 24,
+          "chars": 9,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.655,
+            0.912,
+            0.345,
+            0.054
+          ],
+          "area": 0.019,
+          "font_px": 0,
+          "chars": 16,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 2,
+      "chars": 46,
+      "fonts": [
+        32,
+        24
+      ]
+    },
+    {
+      "id": "R10",
+      "source_slide": 10,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 12,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.531,
+            0.169,
+            0.416,
+            0.22
+          ],
+          "area": 0.092,
+          "font_px": 14,
+          "chars": 66,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.053,
+            0.796,
+            0.896,
+            0.092
+          ],
+          "area": 0.082,
+          "font_px": 24,
+          "chars": 34,
+          "align": "center (2)"
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.053,
+            0.198,
+            0.427,
+            0.177
+          ],
+          "area": 0.076
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.522,
+            0.197,
+            0.427,
+            0.175
+          ],
+          "area": 0.075
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.053,
+            0.41,
+            0.427,
+            0.162
+          ],
+          "area": 0.069
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.053,
+            0.609,
+            0.427,
+            0.162
+          ],
+          "area": 0.069
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 5,
+      "chars": 319,
+      "fonts": [
+        32,
+        24,
+        16,
+        14
+      ]
+    },
+    {
+      "id": "R11",
+      "source_slide": 11,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.044,
+            0.227,
+            0.908,
+            0.656
+          ],
+          "area": 0.596
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.139,
+            0.415,
+            0.745,
+            0.274
+          ],
+          "area": 0.204,
+          "font_px": 20,
+          "chars": 97,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 24,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.195,
+            0.27,
+            0.677,
+            0.111
+          ],
+          "area": 0.075,
+          "font_px": 28,
+          "chars": 11,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.655,
+            0.912,
+            0.345,
+            0.054
+          ],
+          "area": 0.019,
+          "font_px": 0,
+          "chars": 16,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 4,
+      "chars": 148,
+      "fonts": [
+        32,
+        28,
+        20
+      ]
+    },
+    {
+      "id": "R12",
+      "source_slide": 12,
+      "role": "section",
+      "structure": "full-bleed",
+      "slots": [
+        {
+          "kind": "image",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.26,
+            1.0,
+            0.429
+          ],
+          "area": 0.429
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.121,
+            0.37,
+            0.858,
+            0.161
+          ],
+          "area": 0.138,
+          "font_px": 66,
+          "chars": 10,
+          "align": ""
+        }
+      ],
+      "palette": [],
+      "decor": 0,
+      "chars": 10,
+      "fonts": [
+        66
+      ]
+    },
+    {
+      "id": "R13",
+      "source_slide": 13,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.376,
+            0.497,
+            0.579,
+            0.298
+          ],
+          "area": 0.173
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.401,
+            0.173,
+            0.534,
+            0.321
+          ],
+          "area": 0.171,
+          "font_px": 24,
+          "chars": 80,
+          "align": "left (1)"
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.376,
+            0.189,
+            0.579,
+            0.291
+          ],
+          "area": 0.168
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.394,
+            0.5,
+            0.541,
+            0.271
+          ],
+          "area": 0.147,
+          "font_px": 24,
+          "chars": 77,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.12,
+            0.404,
+            0.786,
+            0.137
+          ],
+          "area": 0.108,
+          "font_px": 28,
+          "chars": 24,
+          "align": ""
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 5,
+          "align": "left (1)"
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.049,
+            0.184,
+            0.304,
+            0.3
+          ],
+          "area": 0.091
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 1,
+      "chars": 235,
+      "fonts": [
+        32,
+        28,
+        24,
+        20
+      ]
+    },
+    {
+      "id": "R14",
+      "source_slide": 14,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.047,
+            0.185,
+            0.905,
+            0.719
+          ],
+          "area": 0.651
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.12,
+            0.184,
+            0.336,
+            0.717
+          ],
+          "area": 0.241
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.567,
+            0.184,
+            0.312,
+            0.717
+          ],
+          "area": 0.224
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 5,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.655,
+            0.912,
+            0.345,
+            0.054
+          ],
+          "area": 0.019,
+          "font_px": 0,
+          "chars": 16,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 1,
+      "chars": 21,
+      "fonts": [
+        32
+      ]
+    },
+    {
+      "id": "R15",
+      "source_slide": 15,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.047,
+            0.177,
+            0.916,
+            0.727
+          ],
+          "area": 0.666
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.354,
+            0.217,
+            0.591,
+            0.173
+          ],
+          "area": 0.102,
+          "font_px": 22,
+          "chars": 45,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.355,
+            0.671,
+            0.591,
+            0.173
+          ],
+          "area": 0.102,
+          "font_px": 22,
+          "chars": 32,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 5,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.061,
+            0.394,
+            0.25,
+            0.194
+          ],
+          "area": 0.049,
+          "font_px": 24,
+          "chars": 15,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.655,
+            0.912,
+            0.345,
+            0.054
+          ],
+          "area": 0.019,
+          "font_px": 0,
+          "chars": 16,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 2,
+      "chars": 113,
+      "fonts": [
+        32,
+        24,
+        22
+      ]
+    },
+    {
+      "id": "R16",
+      "source_slide": 16,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.047,
+            0.177,
+            0.916,
+            0.727
+          ],
+          "area": 0.666
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.067,
+            0.281,
+            0.277,
+            0.397
+          ],
+          "area": 0.11
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.366,
+            0.281,
+            0.277,
+            0.397
+          ],
+          "area": 0.11
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.665,
+            0.281,
+            0.277,
+            0.396
+          ],
+          "area": 0.11
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 23,
+          "align": "left (1)"
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.07,
+            0.403,
+            0.272,
+            0.266
+          ],
+          "area": 0.072
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.668,
+            0.411,
+            0.272,
+            0.257
+          ],
+          "area": 0.07
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 15,
+      "chars": 39,
+      "fonts": [
+        32
+      ]
+    },
+    {
+      "id": "R17",
+      "source_slide": 17,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.047,
+            0.17,
+            0.917,
+            0.741
+          ],
+          "area": 0.679
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 4,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.293,
+            0.187,
+            0.458,
+            0.175
+          ],
+          "area": 0.08,
+          "font_px": 24,
+          "chars": 6,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.358,
+            0.7,
+            0.642,
+            0.072
+          ],
+          "area": 0.046,
+          "font_px": 26,
+          "chars": 26,
+          "align": ""
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.36,
+            0.809,
+            0.64,
+            0.072
+          ],
+          "area": 0.046,
+          "font_px": 26,
+          "chars": 26,
+          "align": ""
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.346,
+            0.413,
+            0.57,
+            0.072
+          ],
+          "area": 0.041,
+          "font_px": 26,
+          "chars": 29,
+          "align": ""
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.346,
+            0.533,
+            0.57,
+            0.072
+          ],
+          "area": 0.041,
+          "font_px": 26,
+          "chars": 22,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 12,
+      "chars": 138,
+      "fonts": [
+        32,
+        28,
+        26,
+        24
+      ]
+    },
+    {
+      "id": "R18",
+      "source_slide": 18,
+      "role": "section",
+      "structure": "hero-left",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.036,
+            0.184,
+            0.93,
+            0.71
+          ],
+          "area": 0.66
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.055,
+            0.2,
+            0.321,
+            0.679
+          ],
+          "area": 0.218
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.389,
+            0.674,
+            0.556,
+            0.202
+          ],
+          "area": 0.112
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.389,
+            0.209,
+            0.556,
+            0.195
+          ],
+          "area": 0.108
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.389,
+            0.441,
+            0.556,
+            0.195
+          ],
+          "area": 0.108
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.125,
+            0.058,
+            0.875,
+            0.111
+          ],
+          "area": 0.097,
+          "font_px": 32,
+          "chars": 9,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.655,
+            0.912,
+            0.345,
+            0.054
+          ],
+          "area": 0.019,
+          "font_px": 0,
+          "chars": 16,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 1,
+      "chars": 25,
+      "fonts": [
+        32
+      ]
+    },
+    {
+      "id": "R19",
+      "source_slide": 19,
+      "role": "section",
+      "structure": "full-bleed",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "image",
+          "bbox": [
+            0.016,
+            0.016,
+            0.964,
+            0.955
+          ],
+          "area": 0.921
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.255,
+            1.0,
+            0.449
+          ],
+          "area": 0.449
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.291,
+            0.345,
+            0.434,
+            0.271
+          ],
+          "area": 0.118,
+          "font_px": 115,
+          "chars": 3,
+          "align": "distribute (5)"
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10",
+        "#D58A51"
+      ],
+      "decor": 0,
+      "chars": 3,
+      "fonts": [
+        115
+      ]
+    },
+    {
+      "id": "R20",
+      "source_slide": 20,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.036,
+            0.177,
+            0.929,
+            0.766
+          ],
+          "area": 0.712
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.067,
+            0.407,
+            0.855,
+            0.168
+          ],
+          "area": 0.144,
+          "font_px": 20,
+          "chars": 80,
+          "align": ""
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.045,
+            0.78,
+            0.912,
+            0.134
+          ],
+          "area": 0.122,
+          "font_px": 24,
+          "chars": 67,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.045,
+            0.63,
+            0.912,
+            0.124
+          ],
+          "area": 0.113,
+          "font_px": 20,
+          "chars": 64,
+          "align": "left (1)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.082,
+            0.185,
+            0.855,
+            0.129
+          ],
+          "area": 0.11,
+          "font_px": 28,
+          "chars": 33,
+          "align": ""
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.267,
+            0.285,
+            0.684,
+            0.072
+          ],
+          "area": 0.049,
+          "font_px": 20,
+          "chars": 34,
+          "align": ""
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.122,
+            0.072,
+            0.443,
+            0.094
+          ],
+          "area": 0.042,
+          "font_px": 36,
+          "chars": 11,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 4,
+      "chars": 289,
+      "fonts": [
+        36,
+        28,
+        24,
+        20
+      ]
+    },
+    {
+      "id": "R21",
+      "source_slide": 21,
+      "role": "content",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.036,
+            0.177,
+            0.929,
+            0.766
+          ],
+          "area": 0.712
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.071,
+            0.563,
+            0.83,
+            0.281
+          ],
+          "area": 0.233,
+          "font_px": 28,
+          "chars": 93,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.077,
+            0.238,
+            0.823,
+            0.281
+          ],
+          "area": 0.231,
+          "font_px": 28,
+          "chars": 85,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.127,
+            0.071,
+            0.475,
+            0.094
+          ],
+          "area": 0.045,
+          "font_px": 36,
+          "chars": 10,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 1,
+      "chars": 188,
+      "fonts": [
+        36,
+        28
+      ]
+    },
+    {
+      "id": "R22",
+      "source_slide": 22,
+      "role": "ending",
+      "structure": "text-only",
+      "slots": [
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "area": 1.0
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.0,
+            0.002,
+            1.0,
+            0.998
+          ],
+          "area": 0.998
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.016,
+            0.028,
+            0.964,
+            0.943
+          ],
+          "area": 0.909
+        },
+        {
+          "kind": "block",
+          "bbox": [
+            0.036,
+            0.177,
+            0.929,
+            0.766
+          ],
+          "area": 0.712
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.087,
+            0.244,
+            0.327,
+            0.285
+          ],
+          "area": 0.093,
+          "font_px": 24,
+          "chars": 45,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.087,
+            0.584,
+            0.327,
+            0.285
+          ],
+          "area": 0.093,
+          "font_px": 24,
+          "chars": 42,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.573,
+            0.585,
+            0.313,
+            0.284
+          ],
+          "area": 0.089,
+          "font_px": 24,
+          "chars": 44,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.573,
+            0.244,
+            0.307,
+            0.279
+          ],
+          "area": 0.086,
+          "font_px": 24,
+          "chars": 47,
+          "align": "center (2)"
+        },
+        {
+          "kind": "text",
+          "bbox": [
+            0.122,
+            0.072,
+            0.443,
+            0.094
+          ],
+          "area": 0.042,
+          "font_px": 36,
+          "chars": 11,
+          "align": ""
+        }
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#C65F10"
+      ],
+      "decor": 3,
+      "chars": 189,
+      "fonts": [
+        36,
+        24
+      ]
+    }
+  ]
+}

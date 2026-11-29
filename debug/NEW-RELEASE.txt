@@ -1,0 +1,36 @@
+v3.1：修一个"会假绿"的坑 —— 新机缺依赖时，内容门禁原来会装作通过了。
+
+问题出在哪
+
+contentgate 读 .docx 材料的代码是 except Exception: continue
+（"单个文件失败不影响整体"）。新机没装 python-docx 时，
+.docx 读不出来 → 材料变空 → 照搬率不计算 → 只打一行提示 →
+门禁照样 exit 0，你会以为材料读过了。
+
+而 envcheck 当时只查 pptx / PIL / yaml 三样，
+numpy 和 python-docx 都没查（yaml 反而没有任何脚本在用）。
+所以它会报"依赖齐全"，下一步就崩。
+
+这次的改动
+
+1) envcheck 的"Python 依赖"改成查真正用到的四个：
+   python-pptx / Pillow / numpy / python-docx。
+   缺了直接点名，并给出装齐的那条命令。
+
+2) 包里新增 assets/requirements.txt —— 新机一条命令装齐：
+   python -m pip install -r assets/requirements.txt
+
+3) contentgate 不再静默：材料读不出来就 exit 2，
+   点名是哪个文件、缺哪个包，并写明"内容门禁不予通过"。
+   材料读不全 = 照搬率失效 = 这道门禁白跑，所以必须拦。
+
+4) 顺手修了三处开发树布局的问题（不影响已安装用户）：
+   从开发目录跑 start.py 不再报"找不到技能包根目录"（现在 exit 3 离线）；
+   rework 的图片关在开发目录下不再 exit 127；
+   imageplan.py 补回了 SKILL.md 一直写着、但实际不存在的
+   --exempt / --exempt-reason 两个参数。
+
+已经装了 3.0 的话
+
+不用做别的，客户端自更新会拉到 3.1。
+更新后若 envcheck 报缺依赖，照它给的那条 pip 命令装上即可。

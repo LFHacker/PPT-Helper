@@ -1,0 +1,383 @@
+{
+  "pages": [
+    {
+      "page_id": 1,
+      "page_goal": "建立'课标是总纲领'的开场仪式感，让标题成为第一主视觉。",
+      "core_message": "今天系统拆解《普通高中思想政治课程标准》这本高中三年的总纲领。",
+      "relation": "independent_list",
+      "visual_form": "有节奏的短列表",
+      "reading_direction": "top_to_bottom",
+      "nodes": [
+        {"id": "t1", "label": "读懂高中思政课的总纲领", "role": "item", "importance": "primary"},
+        {"id": "t2", "label": "《普通高中思想政治课程标准》核心精讲", "role": "item", "importance": "support"},
+        {"id": "t3", "label": "高中思想政治·课标解读专题讲座", "role": "item", "importance": "context"}
+      ],
+      "visual_anchor": "翻开的书页与金色航线（原创绘制），寓意'纲领即航海图'。",
+      "style_intent": "深红渐变压场，楷体大标题带浅金高光与克制投影，印章'立德树人'点睛。",
+      "anti_patterns": ["标题做成普通文本框", "身份信息与标题争夺舞台"]
+    },
+    {
+      "page_id": 2,
+      "page_goal": "给出本课的行进路线，让学生知道五个站点。",
+      "core_message": "本课沿'定位→素养→结构→方式→成长'五个站点走完课标全貌。",
+      "relation": "process_sequence",
+      "visual_form": "阶段路径",
+      "reading_direction": "left_to_right",
+      "nodes": [
+        {"id": "s1", "label": "课程定位", "role": "stage", "importance": "support"},
+        {"id": "s2", "label": "四大核心素养", "role": "stage", "importance": "primary"},
+        {"id": "s3", "label": "课程结构", "role": "stage", "importance": "support"},
+        {"id": "s4", "label": "学习方式变革", "role": "stage", "importance": "support"},
+        {"id": "s5", "label": "考试与成长", "role": "stage", "importance": "primary"}
+      ],
+      "edges": [
+        {"from": "s1", "to": "s2", "label": "明确性质"},
+        {"from": "s2", "to": "s3", "label": "落到实处"},
+        {"from": "s3", "to": "s4", "label": "决定学法"},
+        {"from": "s4", "to": "s5", "label": "指向出口"}
+      ],
+      "visual_anchor": "罗盘与一条从左到右的金色航线，五个站点依次点亮。",
+      "style_intent": "纸米白底，航线用金色虚线，站点用红色圆章编号，地图感。",
+      "anti_patterns": ["五个站点做成五张等大卡片而没有路径", "罗盘只作装饰不参与构图"]
+    },
+    {
+      "page_id": 3,
+      "page_goal": "回答'高中思政课是一门什么样的课程'，确立承上启下的定位。",
+      "core_message": "高中思政以立德树人为根本任务，衔接初中、承接高校，是活动型实践性课程。",
+      "relation": "progression",
+      "visual_form": "成长路径",
+      "reading_direction": "left_to_right",
+      "progression_metric": "德育进阶：学段衔接、层层加深",
+      "nodes": [
+        {"id": "g1", "label": "初中《道德与法治》", "role": "stage", "importance": "context"},
+        {"id": "g2", "label": "高中思想政治", "role": "stage", "importance": "primary"},
+        {"id": "g3", "label": "高校思想政治理论课", "role": "stage", "importance": "support"}
+      ],
+      "edges": [
+        {"from": "g1", "to": "g2", "label": "衔接"},
+        {"from": "g2", "to": "g3", "label": "承接"}
+      ],
+      "visual_anchor": "承上启下的三段衔接链，高中段以最大体量居中并标注根本任务。",
+      "style_intent": "纸米白底，高中段红色高亮，上下批注'立德树人'与'综合性·活动型·实践性'。",
+      "anti_patterns": ["三段并列无主次", "只堆属性词而不见衔接关系"]
+    },
+    {
+      "page_id": 4,
+      "page_goal": "总起四大核心素养，确立全课最重头的框架。",
+      "core_message": "政治认同、科学精神、法治意识、公共参与构成思政学科核心素养，缺一不可。",
+      "relation": "composition",
+      "visual_form": "中心辐射",
+      "reading_direction": "radial",
+      "center_node": "c0",
+      "nodes": [
+        {"id": "c0", "label": "思想政治学科核心素养", "role": "center", "importance": "primary"},
+        {"id": "c1", "label": "政治认同", "role": "child", "importance": "primary"},
+        {"id": "c2", "label": "科学精神", "role": "child", "importance": "primary"},
+        {"id": "c3", "label": "法治意识", "role": "child", "importance": "primary"},
+        {"id": "c4", "label": "公共参与", "role": "child", "importance": "primary"}
+      ],
+      "edges": [
+        {"from": "c0", "to": "c1", "label": "灵魂与根基"},
+        {"from": "c0", "to": "c2", "label": "核心能力"},
+        {"from": "c0", "to": "c3", "label": "必备素养"},
+        {"from": "c0", "to": "c4", "label": "实践体现"}
+      ],
+      "visual_anchor": "深红底上金色圆心向四角辐射，四条连接线各带一句定位批注。",
+      "style_intent": "深红压场页，金色辐射线与圆环，四素养名用楷体大字。",
+      "anti_patterns": ["四个素养做成四张相同卡片", "中心与分支无连接线"]
+    },
+    {
+      "page_id": 5,
+      "page_goal": "讲透政治认同：它是什么、靠什么培养、最终明白什么。",
+      "core_message": "政治认同是基于理性认知的坚定信仰，必修一全书为其筑基。",
+      "relation": "claim_evidence",
+      "visual_form": "中心论点加证据注释",
+      "reading_direction": "annotated",
+      "center_node": "p1",
+      "nodes": [
+        {"id": "p1", "label": "政治认同：思政学科的灵魂与根基", "role": "claim", "importance": "primary"},
+        {"id": "e1", "label": "人类社会发展规律", "role": "evidence", "importance": "support"},
+        {"id": "e2", "label": "从空想到科学、从理论到实践", "role": "evidence", "importance": "support"},
+        {"id": "e3", "label": "站起来·富起来·强起来", "role": "evidence", "importance": "support"},
+        {"id": "e4", "label": "新时代伟大成就", "role": "evidence", "importance": "support"}
+      ],
+      "edges": [
+        {"from": "e1", "to": "p1", "label": "历史脉络"},
+        {"from": "e2", "to": "p1", "label": "理论飞跃"},
+        {"from": "e3", "to": "p1", "label": "实践飞跃"},
+        {"from": "e4", "to": "p1", "label": "现实成就"}
+      ],
+      "evidence": [
+        {"label": "必修一《中国特色社会主义》全书脉络", "how_it_supports": "梳理历史与现实，认同由理性认知得出，非被动灌输"},
+        {"label": "三个'为什么'", "how_it_supports": "明白党为什么能、马克思主义为什么行、中国特色社会主义为什么好"}
+      ],
+      "visual_anchor": "底部一条历史脉络证据带向上汇聚到'三问'金句结论。",
+      "style_intent": "纸米白底，红色脉络带，结论区用深红底白字'三问'压住全页。",
+      "anti_patterns": ["证据与结论只是上下排版而无汇聚关系", "三问缩成小字"]
+    },
+    {
+      "page_id": 6,
+      "page_goal": "讲透科学精神：思政课培养理性辩证，反对盲从偏激。",
+      "core_message": "科学精神要求用全面、联系、发展的眼光看问题，抵制错误思潮。",
+      "relation": "comparison",
+      "visual_form": "镜像双栏",
+      "reading_direction": "left_right",
+      "comparison_axes": ["思维方式", "看问题眼光", "对社会热点"],
+      "nodes": [
+        {"id": "l1", "label": "科学精神：理性·客观·辩证", "role": "comparison_subject", "importance": "primary"},
+        {"id": "r1", "label": "错误倾向：偏激·盲从·片面", "role": "comparison_subject", "importance": "support"}
+      ],
+      "visual_anchor": "左右镜像对照：藏蓝理性一侧与灰冷片面一侧，共享中间'怎么看问题'轴。",
+      "style_intent": "纸米白底，藏蓝为科学精神一侧的理性温度，灰蓝为对立面，中央共享轴。",
+      "anti_patterns": ["两列只是换了颜色的相同列表", "没有共享比较轴"]
+    },
+    {
+      "page_id": 7,
+      "page_goal": "讲透法治意识：从理念到行为再到价值的层级养成。",
+      "core_message": "法治意识从宪法至上理念出发，落到尊法学法守法用法的行为养成。",
+      "relation": "hierarchy",
+      "visual_form": "嵌套框架",
+      "reading_direction": "inside_out",
+      "nodes": [
+        {"id": "h0", "label": "法治意识", "role": "parent", "importance": "primary"},
+        {"id": "h1", "label": "理念：宪法法律至上", "role": "child", "importance": "primary"},
+        {"id": "h2", "label": "行为：尊法学法守法用法", "role": "child", "importance": "support"},
+        {"id": "h3", "label": "实践：依法行权履行义务", "role": "child", "importance": "support"},
+        {"id": "h4", "label": "价值：维护社会法治秩序", "role": "child", "importance": "support"}
+      ],
+      "edges": [
+        {"from": "h0", "to": "h1", "label": "核心"},
+        {"from": "h1", "to": "h2", "label": "养成"},
+        {"from": "h2", "to": "h3", "label": "落实"},
+        {"from": "h3", "to": "h4", "label": "指向"}
+      ],
+      "visual_anchor": "金色天平主视觉居左，右侧四层由内向外展开的嵌套层级。",
+      "style_intent": "纸米白底，天平用金色绘制，层级用红色由深到浅的嵌套框。",
+      "anti_patterns": ["四层做成四个无关文本框", "天平与层级互不相干"]
+    },
+    {
+      "page_id": 8,
+      "page_goal": "讲透公共参与：从课堂走向社会的有序参与路径。",
+      "core_message": "公共参与是主动有序参与公共事务、践行'国家发展、青年有责'的能力。",
+      "relation": "process_sequence",
+      "visual_form": "阶段路径",
+      "reading_direction": "left_to_right",
+      "nodes": [
+        {"id": "q1", "label": "关注社会热点", "role": "step", "importance": "support"},
+        {"id": "q2", "label": "参与公共事务", "role": "step", "importance": "primary"},
+        {"id": "q3", "label": "投身服务实践", "role": "step", "importance": "support"},
+        {"id": "q4", "label": "担当时代责任", "role": "step", "importance": "primary"}
+      ],
+      "edges": [
+        {"from": "q1", "to": "q2", "label": "走出课堂"},
+        {"from": "q2", "to": "q3", "label": "走向社会"},
+        {"from": "q3", "to": "q4", "label": "化为担当"}
+      ],
+      "visual_anchor": "一条上升的路径与旗帜，民主决策、民主监督、基层自治作沿途批注。",
+      "style_intent": "纸米白底，暖红路径带上升感，终点旗帜呼应青年担当。",
+      "anti_patterns": ["四步做成一排等大卡片", "路径没有方向与上升感"]
+    },
+    {
+      "page_id": 9,
+      "page_goal": "总览课程结构：三层课程体系各管什么。",
+      "core_message": "高中思政课程分必修、选择性必修、选修三层，层层递进、各有侧重。",
+      "relation": "hierarchy",
+      "visual_form": "金字塔",
+      "reading_direction": "top_to_bottom",
+      "nodes": [
+        {"id": "k0", "label": "高中思政课程体系", "role": "parent", "importance": "primary"},
+        {"id": "k1", "label": "必修课程：四模块·全体修习", "role": "child", "importance": "primary"},
+        {"id": "k2", "label": "选择性必修：三模块·选考深化", "role": "child", "importance": "support"},
+        {"id": "k3", "label": "选修课程：拓展·个性化发展", "role": "child", "importance": "context"}
+      ],
+      "edges": [
+        {"from": "k0", "to": "k1", "label": "基础"},
+        {"from": "k0", "to": "k2", "label": "深化"},
+        {"from": "k0", "to": "k3", "label": "拓展"}
+      ],
+      "visual_anchor": "三层金字塔：底层必修最宽（学考高考基础），向上收窄标注每层定位。",
+      "style_intent": "纸米白底，金字塔用红色由深到浅分层，右侧批注各层与考试的关系。",
+      "anti_patterns": ["三层做成三个等宽色带", "看不出基础与拓展的宽度差"]
+    },
+    {
+      "page_id": 10,
+      "page_goal": "讲清四本必修各承担什么素养筑基任务。",
+      "core_message": "四本必修是四大核心素养的基础载体，也是学考与高考的核心基础。",
+      "relation": "composition",
+      "visual_form": "拼合结构",
+      "reading_direction": "left_to_right",
+      "center_node": "b0",
+      "nodes": [
+        {"id": "b0", "label": "核心素养的基础载体", "role": "center", "importance": "primary"},
+        {"id": "b1", "label": "必修一 中国特色社会主义", "role": "child", "importance": "primary"},
+        {"id": "b2", "label": "必修二 经济与社会", "role": "child", "importance": "primary"},
+        {"id": "b3", "label": "必修三 政治与法治", "role": "child", "importance": "primary"},
+        {"id": "b4", "label": "必修四 哲学与文化", "role": "child", "importance": "primary"}
+      ],
+      "edges": [
+        {"from": "b1", "to": "b0", "label": "筑牢政治认同"},
+        {"from": "b2", "to": "b0", "label": "理解发展与共富"},
+        {"from": "b3", "to": "b0", "label": "塑造法治思维"},
+        {"from": "b4", "to": "b0", "label": "坚定文化自信"}
+      ],
+      "visual_anchor": "四根书形柱石共同支撑顶部横梁（基础载体），每柱一句任务批注。",
+      "style_intent": "暖纸底，四根红色书柱有高低重量差，横梁金色压顶。",
+      "anti_patterns": ["四本书做成四张相同卡片", "柱石与横梁无支撑关系"]
+    },
+    {
+      "page_id": 11,
+      "page_goal": "讲清选择性必修与选修如何在必修之上深化拓展。",
+      "core_message": "从必修到选择性必修再到选修，学习由基础走向深化与个性化拓展。",
+      "relation": "progression",
+      "visual_form": "阶梯图",
+      "reading_direction": "bottom_to_top",
+      "progression_metric": "学习深度：基础→深化→拓展",
+      "nodes": [
+        {"id": "d1", "label": "必修：夯实共同基础", "role": "stage", "importance": "support"},
+        {"id": "d2", "label": "选择性必修：三模块深化", "role": "stage", "importance": "primary"},
+        {"id": "d3", "label": "选修：个性化拓展", "role": "stage", "importance": "context"}
+      ],
+      "edges": [
+        {"from": "d1", "to": "d2", "label": "选考深化"},
+        {"from": "d2", "to": "d3", "label": "兴趣拓展"}
+      ],
+      "visual_anchor": "上升三级台阶，中段最大，标注国际政治经济、法律与生活、逻辑与思维。",
+      "style_intent": "纸米白底，台阶红色递进加深，三个选择性必修模块作台阶立面批注。",
+      "anti_patterns": ["三级做成普通时间轴", "模块名与层级脱节"]
+    },
+    {
+      "page_id": 12,
+      "page_goal": "确立素养导向：新课标与传统学法的关键区别。",
+      "core_message": "新课标摒弃知识本位，坚持素养导向、实践育人，课堂变成活动型课程。",
+      "relation": "comparison",
+      "visual_form": "镜像双栏",
+      "reading_direction": "left_right",
+      "comparison_axes": ["学习重心", "课堂形态", "学与用关系"],
+      "nodes": [
+        {"id": "m1", "label": "传统学法：死记·刷题·知识本位", "role": "comparison_subject", "importance": "support"},
+        {"id": "m2", "label": "新课标：素养导向·实践育人", "role": "comparison_subject", "importance": "primary"}
+      ],
+      "visual_anchor": "左灰右红镜像对照，底部三个'相结合'作为新课标一侧的落地原则。",
+      "style_intent": "纸米白底，左栏冷灰、右栏暖红，中央断裂线强调范式转变。",
+      "anti_patterns": ["两栏只是文字罗列", "看不出新旧对立与转向"]
+    },
+    {
+      "page_id": 13,
+      "page_goal": "用两个真实探究案例证明活动型课程如何发生。",
+      "core_message": "在探究中理解、在实践中感悟：真实案例让民主与市场从概念变体验。",
+      "relation": "claim_evidence",
+      "visual_form": "证据卡与索引线",
+      "reading_direction": "annotated",
+      "center_node": "a0",
+      "nodes": [
+        {"id": "a0", "label": "活动型课程：在探究中理解", "role": "claim", "importance": "primary"},
+        {"id": "a1", "label": "案例：社区换届·民意征集·政策听证", "role": "evidence", "importance": "primary"},
+        {"id": "a2", "label": "案例：调研小微企业·分析物价调控", "role": "evidence", "importance": "primary"}
+      ],
+      "edges": [
+        {"from": "a1", "to": "a0", "label": "读懂全过程人民民主"},
+        {"from": "a2", "to": "a0", "label": "体会两只手结合"}
+      ],
+      "evidence": [
+        {"label": "社区换届、民意征集、政策听证", "how_it_supports": "真实案例支撑'民主的真实性、广泛性、管用性'"},
+        {"label": "本地小微企业调研、物价调控案例", "how_it_supports": "体会市场调节与宏观调控的有机结合"}
+      ],
+      "visual_anchor": "两张档案式证据卡，索引线连向顶部结论带，卡上有'议题'红签。",
+      "style_intent": "档案纸色底，证据卡带轻微投影与题签，像从课堂档案袋取出。",
+      "anti_patterns": ["案例缩成两行小字", "证据卡与结论无索引关系"]
+    },
+    {
+      "page_id": 14,
+      "page_goal": "确立时政融合原则：思政课必须接通时代现实。",
+      "core_message": "课本理论与时代热点结合，才能真正学以致用。",
+      "relation": "composition",
+      "visual_form": "系统地图",
+      "reading_direction": "radial",
+      "center_node": "w0",
+      "nodes": [
+        {"id": "w0", "label": "课本理论 × 时代现实", "role": "center", "importance": "primary"},
+        {"id": "w1", "label": "中国式现代化", "role": "child", "importance": "support"},
+        {"id": "w2", "label": "高质量发展", "role": "child", "importance": "support"},
+        {"id": "w3", "label": "乡村振兴", "role": "child", "importance": "support"},
+        {"id": "w4", "label": "科技创新", "role": "child", "importance": "support"},
+        {"id": "w5", "label": "生态文明", "role": "child", "importance": "support"},
+        {"id": "w6", "label": "大国担当", "role": "child", "importance": "support"}
+      ],
+      "edges": [
+        {"from": "w0", "to": "w1", "label": "融入课堂"},
+        {"from": "w0", "to": "w2", "label": "融入课堂"},
+        {"from": "w0", "to": "w3", "label": "融入课堂"},
+        {"from": "w0", "to": "w4", "label": "融入课堂"},
+        {"from": "w0", "to": "w5", "label": "融入课堂"},
+        {"from": "w0", "to": "w6", "label": "融入课堂"}
+      ],
+      "visual_anchor": "藏蓝夜底上金色浪潮托起中心，六个时代热词如星点环绕。",
+      "style_intent": "藏蓝深色页，金色波纹与热词，时代感与深沉感。",
+      "anti_patterns": ["热词做成浅色卡片网格", "深色页只剩文字没有浪潮母题"]
+    },
+    {
+      "page_id": 15,
+      "page_goal": "明确高中三年思政学习的四项核心任务。",
+      "core_message": "筑牢思想、锤炼思维、强化法治、践行担当，成长为时代新人。",
+      "relation": "progression",
+      "visual_form": "成长路径",
+      "reading_direction": "left_to_right",
+      "progression_metric": "青年成长：由信念到担当逐层成型",
+      "nodes": [
+        {"id": "y1", "label": "筑牢思想根基", "role": "stage", "importance": "primary"},
+        {"id": "y2", "label": "提升核心能力", "role": "stage", "importance": "support"},
+        {"id": "y3", "label": "强化法治观念", "role": "stage", "importance": "support"},
+        {"id": "y4", "label": "践行责任担当", "role": "stage", "importance": "primary"}
+      ],
+      "edges": [
+        {"from": "y1", "to": "y2", "label": "以信念促思辨"},
+        {"from": "y2", "to": "y3", "label": "以思辨立规矩"},
+        {"from": "y3", "to": "y4", "label": "以规矩化行动"}
+      ],
+      "visual_anchor": "四级上升台阶通向'有理想·有本领·有担当'的终点旗。",
+      "style_intent": "纸米白底，台阶红色递进，每级一句任务批注，终点金色。",
+      "anti_patterns": ["四项任务做成无递进的并列清单", "终点状态缺失"]
+    },
+    {
+      "page_id": 16,
+      "page_goal": "说清课标如何指挥新高考，倒逼学习重心转变。",
+      "core_message": "新高考对标四大素养考情境与思辨，学习必须从死记转向理解与应用。",
+      "relation": "causal_chain",
+      "visual_form": "定向箭头链",
+      "reading_direction": "left_to_right",
+      "nodes": [
+        {"id": "x1", "label": "课标对标四大核心素养", "role": "cause", "importance": "support"},
+        {"id": "x2", "label": "考查转向情境·思辨·应用", "role": "effect", "importance": "primary"},
+        {"id": "x3", "label": "学习重心必须转变", "role": "effect", "importance": "primary"}
+      ],
+      "edges": [
+        {"from": "x1", "to": "x2", "label": "指挥命题"},
+        {"from": "x2", "to": "x3", "label": "倒逼转变"}
+      ],
+      "visual_anchor": "三段定向箭头链，末端放大'理解核心逻辑·掌握思维方法·践行价值理念'。",
+      "style_intent": "纸米白底，红色箭头链加粗指向，终点结论用深红底白字。",
+      "anti_patterns": ["三段无方向的并列", "从死记到理解的转变不醒目"]
+    },
+    {
+      "page_id": 17,
+      "page_goal": "收束全课：把课标精神化为学生的人格与行动。",
+      "core_message": "把知识内化为素养、外化为人格，成长为担当民族复兴大任的时代新人。",
+      "relation": "progression",
+      "visual_form": "成长路径",
+      "reading_direction": "bottom_to_top",
+      "progression_metric": "素养内化：由学懂到成长为新人",
+      "nodes": [
+        {"id": "z1", "label": "内化：知识化为素养", "role": "stage", "importance": "support"},
+        {"id": "z2", "label": "外化：素养化为人格", "role": "stage", "importance": "support"},
+        {"id": "z3", "label": "成长：时代新人", "role": "stage", "importance": "primary"}
+      ],
+      "edges": [
+        {"from": "z1", "to": "z2", "label": "悟透初心"},
+        {"from": "z2", "to": "z3", "label": "担当大任"}
+      ],
+      "visual_anchor": "深红底上金色上升阶梯与印章'时代新人'，金句'不负韶华、不负时代、不负人民'。",
+      "style_intent": "深红压场呼应封面，金句楷体大字居中，印章收束。",
+      "anti_patterns": ["结尾只剩'谢谢聆听'", "与封面气质断裂"]
+    }
+  ]
+}

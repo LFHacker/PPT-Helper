@@ -1,0 +1,24 @@
+{
+  "_note": "内容密度的唯一真源。contentgate.py 读它；技能包 3-密度预算.md 与它保持一致，不在别处另定阈值。",
+  "slide_text_chars": {
+    "min": 40,
+    "ideal_min": 60,
+    "ideal_max": 140,
+    "max": 180,
+    "note": "上屏总字数（不含标题/页脚）。下限同样是规则：本项目第三轮裸奔测试证明「只给上限」会让输出漂向近乎全白。"
+  },
+  "title_chars": { "max": 20 },
+  "bullets_per_slide": { "min": 2, "max": 5, "hard_max": 7 },
+  "bullet_chars": { "ideal_max": 24, "hard_max": 32 },
+  "notes_ratio": {
+    "min": 1.5,
+    "note": "口播稿字数 ≥ 上屏字数 × 1.5。上屏是概括，口播是展开；比例过低说明该讲的话被写上了屏。"
+  },
+  "copy_paste": {
+    "shingle": 12,
+    "warn": 0.45,
+    "error": 0.70,
+    "min_block_chars": 40,
+    "note": "把上屏文字切成 12 字滑窗，看多少能在材料原文里原样找到。真概括通常 0.1~0.3，整段复制接近 1.0。"
+  }
+}

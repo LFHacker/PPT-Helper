@@ -1,0 +1,66 @@
+校验文件 · 技能包 v3.1
+======================
+
+本次更新：**修一个"会假绿"的坑 —— 新机缺依赖时，内容门禁原来会装作通过了**
+
+看到本文件 = 本机技能包已经从旧版本自动更新到 v3.1。
+
+  版本      : 3.1
+  生成时间  : 2026-11-29 18:10:00
+  校验口令  : TOKEN = V31-8C4E2B6D9F1357A0
+
+────────────────────────────────────────
+问题：门禁说"齐全"，下一步就崩
+────────────────────────────────────────
+
+contentgate 读 .docx 材料的代码是 `except Exception: continue`
+（"单个文件失败不影响整体"）。新机没装 python-docx 时：
+  .docx 读不出来 → 材料变空 → 照搬率不计算 → 只打一行提示
+  → **门禁照样 exit 0**
+
+而 envcheck 当时只查 pptx / PIL / yaml 三样：
+  · numpy 没查   → ai_smell pixels 运行时 ModuleNotFoundError
+  · python-docx 没查 → 就是上面那个静默跳过
+  · yaml 反而**没有任何脚本 import** —— 查了个没人用的，漏了两个必用的
+
+实测（2026-11-29）：只装 pptx/PIL/yaml 的环境里，
+envcheck 报「✓ Python 依赖 pptx/PIL/yaml 齐全」，紧接着
+`ai_smell pixels` 崩在 numpy、`contentgate` 用真实 .docx 当材料却 exit 0。
+
+────────────────────────────────────────
+本版改了四处
+────────────────────────────────────────
+
+1) envcheck 的「Python 依赖」改为查真正用到的四个：
+   python-pptx / Pillow / numpy / python-docx
+   缺了直接点名，并给出装齐的那条命令。
+
+2) 新增 assets/requirements.txt（随包分发）：
+   python -m pip install -r assets/requirements.txt
+   可选依赖（fonttools / lxml / PyYAML）缺了自动降级，不拦门禁。
+
+3) contentgate 不再静默：
+   材料读不出来 → exit 2，点名哪个文件、缺哪个包，
+   并写明「内容门禁不予通过」（材料读不全 = 照搬率失效 = 门禁白跑）。
+
+4) 三处开发树布局问题（不影响已安装用户）：
+   · selfupdate.find_root() 认开发树布局了（以前从开发目录跑 start.py 报
+     "找不到技能包根目录"，exit 1；现在正常 exit 3 离线）
+   · 同一个函数也认开发树的版本号（以前读成 0.0.0）
+   · rework 找兄弟技能多了点号平铺路径（以前开发目录下 image 关永远 exit 127）
+   · imageplan.py 补回 SKILL.md 一直写着、实际不存在的
+     --exempt / --exempt-reason
+
+────────────────────────────────────────
+怎么自己验一遍
+────────────────────────────────────────
+
+  python "…\assets\envcheck.py" --project <某个已存在的目录> --offline
+    → 「Python 依赖」应当点名四项，缺哪项就报哪项
+
+  python -m pip install -r "…\assets\requirements.txt"
+    → 装齐后再跑 envcheck，该项转 ✓
+
+  拿一个 .docx 当材料跑 contentgate：
+    python "…\assets\contentgate.py" check --blueprint <蓝图> --source <材料目录>
+    → 读不进去时必须 exit 2 并点名，**不许静默 exit 0**
