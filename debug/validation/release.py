@@ -123,6 +123,15 @@ def sync_release() -> None:
     if dst.is_dir():
         shutil.rmtree(dst)
     shutil.copytree(PACK, dst)
+    # 快照必须是"线上那一份"的纯拷贝：运行残留一律清掉
+    # （2026-11-29 实测：在这目录里跑过脚本，混进了 00-自更新.json 与两个 .pyc，
+    #   文件数 383 → 386，看起来像多发了东西）
+    for junk in dst.rglob("__pycache__"):
+        shutil.rmtree(junk, ignore_errors=True)
+    for name in ("00-自更新.json", "_deploy.json"):
+        f = dst / name
+        if f.is_file():
+            f.unlink()
 
 
 def main(argv=None) -> int:
