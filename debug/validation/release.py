@@ -40,6 +40,8 @@ ZIP = BUILD / "ppt-skills-pack_latest.zip"
 PACK = BUILD / "ppt-skills-pack"
 RELEASE = PARENT / "release"                           # 发行版落点（与线上同源）
 NOTES_FILE = ROOT / "NEW-RELEASE.txt"
+# 线上清单，用来核对"公告是不是忘了换成这次的"
+LIVE_MANIFEST = "https://ppt-helper.l-f-cloud.online/ppt-helper/version.json"
 
 HOST = "191.40.45.140"
 KEY = Path.home() / ".ssh" / "order_ecs"
@@ -70,11 +72,22 @@ def pack_version() -> str:
 def read_notes() -> str:
     if not NOTES_FILE.is_file():
         sys.exit(f"缺更新公告原文：{NOTES_FILE}\n"
-                 f"（里面写本次更新给用户看的全文；弹窗显示的就是这段）")
+                 f"  更新公告由**用户本人撰写**（2026-11-29 用户明确要求），AI 不代笔、不改写。\n"
+                 f"  请让用户给出这次的公告原文，再发版。")
     text = NOTES_FILE.read_text(encoding="utf-8").strip()
     if not text:
         sys.exit(f"{NOTES_FILE} 是空的")
     return text
+
+
+def live_notes() -> str:
+    """线上那份公告正文（拿不到就返回空串，当作"无法比对"）。"""
+    import urllib.request
+    try:
+        with urllib.request.urlopen(LIVE_MANIFEST, timeout=12) as resp:  # noqa: S310
+            return str((json.loads(resp.read().decode("utf-8")).get("notes") or "")).strip()
+    except Exception:  # noqa: BLE001
+        return ""
 
 
 def check_meta() -> tuple[str, str]:
@@ -150,11 +163,19 @@ def main(argv=None) -> int:
     size_mb = round(ZIP.stat().st_size / 1048576, 2)
     files = len([p for p in PACK.rglob("*") if p.is_file()]) if PACK.is_dir() else 0
 
+    # 公告由用户本人写（2026-11-29 用户要求）：内容与线上一致 = 忘了换这次的。
+    stale_notes = False
+    live = live_notes()
+    if live and live.strip() == notes.strip():
+        stale_notes = True
+        print("\n⛔ 公告内容和线上那份**一模一样** —— 你是不是没写这次的？")
+        print("   更新公告由用户本人撰写，AI 不代笔、不沿用上一次。")
+
     print("\n── 2/4 产物")
     print(f"   版本      : {ver}")
     print(f"   包体      : {size_mb} MB / {files} 个文件")
     print(f"   sha256    : {digest}")
-    print(f"   公告字数  : {len(notes)}")
+    print(f"   公告字数  : {len(notes)}" + ("  ⚠ 与线上相同" if stale_notes else ""))
     print(f"   check_file: {check_file or '（无）'}")
 
     print("\n── 3/4 计划")
@@ -165,6 +186,11 @@ def main(argv=None) -> int:
         print("\n── 4/4 未上传：这是 dry-run")
         print("   要发版请确认后加 --push（用户同意发版时才会用）")
         return 0
+
+    if stale_notes:
+        print("\n✗ 拒绝上传：公告内容与线上完全一致。", file=sys.stderr)
+        print("  请让用户改好 NEW-RELEASE.txt（写这次的更新内容）后再 --push。", file=sys.stderr)
+        return 1
 
     print("\n── 4/4 上传")
     manifest = {
