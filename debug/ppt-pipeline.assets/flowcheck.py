@@ -57,6 +57,16 @@ REQUIRED_CONTEXT = {
 # 二者至少给一个：时控或目标页数
 REQUIRED_EITHER = ("duration_min", "pages_target")
 
+# 每条需求/假设"从哪来的"——v3.2 起必填。用户口径：
+# 不必为了凑数而提问、有必要才问；但没问就定了的，必须交代依据。
+SOURCE_KINDS = {
+    "user": "用户明确说过（原话）",
+    "delegation": "派单方/上级会话下发的任务书",
+    "material": "用户材料里写着的",
+    "default": "行业默认（低风险，标「按默认走，可改」）",
+    "inferred": "据上下文推断（必须在 note 写清怎么推的）",
+}
+
 
 class FlowError(RuntimeError):
     """可预期失败：打印原因并非 0 退出。"""
@@ -181,6 +191,40 @@ def gate_requirement(spec: dict) -> tuple[list[str], list[str]]:
     for a in spec.get("assumptions", []) or []:
         if not a.get("confirmed"):
             errors.append(f"假设未经用户批准不许当事实用：{a.get('id')} {a.get('text')}")
+
+    # ---- 来源与依据（v3.2）----
+    # 用户口径（2026-11-29）：**不必为了凑数而提问**，有必要/关系重大时才问；
+    # 但"没问就定了"的，必须交代它是从哪来的 —— 否则就是凭空拍板。
+    # 不强制"必须有一条阻塞问题"，只强制"每条都得说清来源"。
+    src_stat: dict[str, int] = {}
+    missing_src: list[str] = []
+    for kind, items in (("需求", spec.get("requirements") or []),
+                        ("假设", spec.get("assumptions") or [])):
+        for it in items:
+            src = str(it.get("source") or "").strip().lower()
+            iid = it.get("id") or "?"
+            if not src:
+                missing_src.append(f"{kind} {iid}")
+                continue
+            if src not in SOURCE_KINDS:
+                errors.append(f"来源写法不认：{kind} {iid} 的 source=「{src}」，"
+                              f"只能是 {'/'.join(SOURCE_KINDS)}")
+                continue
+            src_stat[src] = src_stat.get(src, 0) + 1
+            # 推断/默认 = 没问就定了：必须写依据（按什么默认、怎么推的）
+            if src in ("default", "inferred") and not str(it.get("note") or "").strip():
+                errors.append(f"没问就定了，但没写依据：{kind} {iid}"
+                              f"（source={src}，请补 note：「按什么默认/据什么推的，可改」）")
+
+    if missing_src:
+        warnings.append(f"{len(missing_src)} 条没有标注来源（source）："
+                        f"{'、'.join(missing_src[:6])}"
+                        f"{' 等' if len(missing_src) > 6 else ''} —— 旧格式不拦，"
+                        f"但交代不清来源就等于凭空拍板")
+    if src_stat and not src_stat.get("user"):
+        detail = "、".join(f"{k}×{v}" for k, v in sorted(src_stat.items()))
+        warnings.append(f"本次需求 **0 条来自最终用户**（{detail}）—— 不算错，"
+                        f"但确认单必须写清「确认人是谁」，交付时也要告知用户哪些是替他定的")
 
     if not spec.get("requirements"):
         warnings.append("requirements 为空：确认单里连一条编号要求都没有，容易漏需求")

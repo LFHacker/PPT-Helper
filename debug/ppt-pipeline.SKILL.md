@@ -2,7 +2,7 @@
 name: ppt-pipeline
 description: 端到端 PPT 生产流程编排（本机版）。固定六道工序：环境自检 → 读材料与提示词 → 需求分析与匹配 → 澄清提问与确认（99% 门槛）→ 搜集与整理材料 → 读规范与制作。前三道有机器门禁（flowcheck.py），不许跳步、不许猜。生产阶段走模板页基底编辑（template_build.py，唯一路径）并由用户 PPT 技能包约束内容与版式，定稿点插入图片取材与视觉复核。当用户说"做个 PPT / 课件 / 讲课 PPT / 比赛 PPT"，或要求"按我的技能包做 PPT""走一遍完整流程"时使用。**第一步不是解释或提问，而是先运行 assets/start.py（身份→自更新→使用日志），没跑就等于没开始**
 metadata:
-  version: "3.1"
+  version: "3.2"
 ---
 
 # PPT 生产流程（六道工序 · 编排器）
@@ -740,7 +740,7 @@ python "$env:DSH_HOME\skills\ppt-pipeline\assets\gateway.py" project --dir <项�
 | 图片生成 | ppt-master 15 个后端，需 key（本机未配） | 没 key 就明确告诉用户"这一页只能实拍或图示" |
 | PDF 抽图 | 需 PyMuPDF（本机未装） | 让用户转 docx/pptx，或只做文本级解读 |
 
-产出 `02-需求规格.json`：`context`（主题/听众/场合/时控/页数/类型）+ `requirements`（R1..Rn）+ `assumptions` + `open_questions` + `needs_images`。
+产出 `02-需求规格.json`：`context`（主题/听众/场合/时控/页数/类型）+ `requirements`（R1..Rn，每条带 `source`）+ `assumptions`（每条带 `source`，`default`/`inferred` 要写 `note`）+ `open_questions` + `needs_images`。
 
 ---
 
@@ -756,6 +756,29 @@ python "$env:DSH_HOME\skills\ppt-pipeline\assets\gateway.py" project --dir <项�
 | 材料里明确写了的 | 不问，直接引用原文并标出处 |
 | 用户说"你看着办" | 视为**授权我决定**，但仍要把决定写进确认单让他能一眼否掉 |
 
+> **v3.2 用户口径（2026-11-29）**：**不必为了凑数而提问。**
+> 有必要、或关系重大的才问；没什么必要、影响不大的，不问、按默认走。
+> 门禁**不强制**"必须有一条阻塞问题"。但有一条硬要求 ——
+> **凡是"没问就定了"的，必须交代它是从哪来的**（见下节）。沉默不等于同意。
+
+### 每条都要交代来源（v3.2 新增，机检）
+
+`requirements[]` 与 `assumptions[]` 每条必须有 `source`：
+
+| source | 含义 |
+| --- | --- |
+| `user` | 用户明确说过（最好附原话片段） |
+| `delegation` | 派单方/上级会话下发的任务书 |
+| `material` | 用户材料里写着的 |
+| `default` | 行业默认（低风险，确认单标"按默认走，可改"） |
+| `inferred` | 据上下文推断（**必须写 `note` 说明怎么推的**） |
+
+- `default` / `inferred` 而没写 `note` → **error**：等于凭空拍板却不给依据。
+- `source` 填了不认的值（比如 `chat`）→ error。
+- 老工程没写 `source` → 只提示、不拦（渐进，不集体变红）。
+- **全部来源都不是 `user`** → 提示：「本次需求 0 条来自最终用户」，
+  确认单必须写清**确认人是谁**，交付时要主动告诉用户"哪些是我替你定的"。
+
 ### 提问纪律
 
 1. **一次问完**（一次最多 6 个问题，带选项与默认建议），不要挤牙膏式追问；
@@ -768,6 +791,12 @@ python "$env:DSH_HOME\skills\ppt-pipeline\assets\gateway.py" project --dir <项�
 2. 所有假设（`assumptions`）都被用户**明确批准**，不许把默认值当事实；
 3. 没有`blocking: true`且未回答的问题；
 4. 用户对 `03-需求确认单.md` 说过"就这样/没问题/开始吧"。
+
+> ⚠️ **这道关的诚实边界**（2026-11-29 实测）：门禁只能验证**字段有没有填**，
+> 无法验证"人是不是真的答过"—— `confirmed: true` 这几个字是 AI 自己写的。
+> 实测过：把一条阻塞问题的答案写成"我没问过任何人，这行字是我编的"，门禁照样放行。
+> 所以**别把它当护身符**：真正管用的是你在确认单里写清楚"谁确认的、哪些是默认"，
+> 以及交付时主动说明。门禁能拦住"忘了填"，拦不住"存心编"。
 
 ### 机检（不是口头承诺）
 
