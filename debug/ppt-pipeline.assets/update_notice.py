@@ -277,9 +277,24 @@ def show_pyqt6(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
 
     col = QVBoxLayout()
     col.setSpacing(7)
+    # 标题行：「ppt-helper」在左，「更新公告」右侧留等宽占位 —— 保证四个大字仍是正中
+    trow = QHBoxLayout()
+    trow.setContentsMargins(0, 0, 0, 0)
+    trow.setSpacing(10)
+    SIDE = 96
+    brand = QLabel("ppt-helper")
+    brand.setObjectName("brand")
+    brand.setFixedWidth(SIDE)
+    brand.setContentsMargins(0, 0, 0, 3)
+    brand.setAlignment(Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignBottom)
     title = QLabel("更新公告")
     title.setObjectName("title")
     title.setAlignment(Qt.AlignmentFlag.AlignHCenter)
+    spacer_r = QWidget()
+    spacer_r.setFixedWidth(SIDE)
+    trow.addWidget(brand)
+    trow.addWidget(title, 1)
+    trow.addWidget(spacer_r)
 
     meta_new = QLabel(f"发现新版本：v{to_v}　　更新时间：{ts}")
     meta_new.setObjectName("metaNew")
@@ -289,7 +304,7 @@ def show_pyqt6(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
     meta_old.setObjectName("metaOld")
     meta_old.setAlignment(Qt.AlignmentFlag.AlignLeft)
 
-    col.addWidget(title)
+    col.addLayout(trow)
     col.addWidget(meta_new)
     col.addWidget(meta_old)
 
@@ -320,6 +335,17 @@ def show_pyqt6(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
 
     browser = QTextBrowser()
     browser.setObjectName("notes")
+    # 显式写调色板：QSS 的 background 对 QTextBrowser 的 viewport 未必生效，
+    # 某些 Qt/主题组合下会退回白底（用户实测见过一次"深色界面里正文框是白的"）。
+    # 这里再钉一次 Base/Text，QSS 万一失效也不会白。
+    from PyQt6.QtGui import QColor, QPalette  # noqa: PLC0415
+    _pal = browser.palette()
+    _pal.setColor(QPalette.ColorRole.Base, QColor(BG_FIELD))
+    _pal.setColor(QPalette.ColorRole.Window, QColor(BG_FIELD))
+    _pal.setColor(QPalette.ColorRole.Text, QColor(TXT_BODY))
+    browser.setPalette(_pal)
+    browser.viewport().setAutoFillBackground(True)
+    browser.viewport().setPalette(_pal)
     browser.setOpenExternalLinks(False)
     browser.setPlainText(notes_text(ctx))
     # 行高：165% 行距、段距归零 —— 否则每个换行都会变成一个带段距的段落，整段被拉散
@@ -371,6 +397,16 @@ def show_pyqt6(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
     fl.addWidget(btn_ok)
     root_lay.addWidget(foot)
 
+    # —— 底部注释（v3.3）：告诉用户这窗口是谁弹的、为什么弹，别让人懵逼
+    foot_note = QLabel("该弹窗为 ppt-helper 技能包更新公告")
+    foot_note.setObjectName("footNote")
+    foot_note.setAlignment(Qt.AlignmentFlag.AlignHCenter)
+    note_box = QWidget()
+    nl = QVBoxLayout(note_box)
+    nl.setContentsMargins(30, 0, 30, 14)
+    nl.addWidget(foot_note)
+    root_lay.addWidget(note_box)
+
     card.setStyleSheet(f"""
         QFrame#card {{
             background: {BG_CARD};
@@ -389,6 +425,11 @@ def show_pyqt6(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
                         stop:0.75 {NEON_ORANGE}, stop:1 {NEON_RED});
         }}
         QLabel#title {{ color: {NEON_GREEN}; font-size: 26px; font-weight: 700; }}
+        QLabel#brand {{
+            color: {NEON_CYAN}; font-size: 13px; font-weight: 700;
+            letter-spacing: 1px;
+        }}
+        QLabel#footNote {{ color: {TXT_DIM}; font-size: 11px; }}
         QLabel#metaNew {{ color: {NEON_YELLOW}; font-size: 12.5px; }}
         QLabel#metaOld {{ color: {NEON_ORANGE}; font-size: 12.5px; }}
         QPushButton#close {{
@@ -443,11 +484,14 @@ def show_pyqt6(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
     scr = QGuiApplication.primaryScreen()
     avail = scr.availableGeometry() if scr else None
     w = 880
-    h = 660
+    # 高度跟着公告长度走：短公告不要给一个空荡荡的大框（v3.3）
+    _nt = notes_text(ctx)
+    _est = _nt.count("\n") + 1 + len(_nt) // 34      # 行数估算（含折行）
+    h = 470 if _est <= 7 else (570 if _est <= 15 else 700)
     x = y = 0
     if avail is not None:
         w = min(w, max(640, avail.width() - 120))
-        h = min(h, max(480, avail.height() - 140))
+        h = min(h, max(440, avail.height() - 140))
         x = avail.x() + (avail.width() - w) // 2
         y = avail.y() + max(20, (avail.height() - h) // 3)
     win.setGeometry(x, y, w, h)
@@ -484,7 +528,19 @@ def show_pyqt6(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
     # 位置再钉一次：Windows 在首次 show 时可能自己摆位置，
     # 这里延后一帧把几何写死（曾出现整窗落在屏幕外 = 等于没弹）。
     def _pin() -> None:
-        win.setGeometry(x, y, w, h)
+        g = QGuiApplication.primaryScreen()
+        g = g.availableGeometry() if g else None
+        ww = win.width() or w
+        hh = win.height() or h
+        if g is not None:
+            # 每次都按"当前屏幕 + 当前窗口尺寸"重算，并夹紧 —— 谁动过都跑不出去
+            xx = g.x() + (g.width() - ww) // 2
+            yy = g.y() + max(16, (g.height() - hh) // 3)
+            xx = min(max(xx, g.x()), g.x() + max(0, g.width() - ww))
+            yy = min(max(yy, g.y()), g.y() + max(0, g.height() - hh))
+        else:
+            xx, yy = x, y
+        win.setGeometry(xx, yy, ww, hh)
         win.raise_()
         win.activateWindow()
     QTimer.singleShot(0, _pin)
@@ -561,6 +617,9 @@ def show_tkwin(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
 
     result = {"how": "close"}
     root = tk.Tk()
+    # 先藏起来建控件：tk 是"边建边画"，直接可见会在头几十毫秒里
+    # 用默认白底渲染一遍（用户见过那一帧，以为配色丢了）。建好再 deiconify。
+    root.withdraw()
     root.title(f"ppt-pipeline 技能包更新 · v{ctx.get('version') or '?'}")
     root.configure(bg=BG_CARD)
     root.minsize(720, 520)
@@ -638,6 +697,10 @@ def show_tkwin(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
                  width=118, height=38, radius=11, font_family=fam,
                  outline=NEON_CYAN).pack(side="right", padx=(0, 10))
 
+    # 底部注释（v3.3）：这窗口是谁弹的、为什么弹
+    tk.Label(root, text="该弹窗为 ppt-helper 技能包更新公告", bg=BG_CARD, fg=TXT_DIM,
+             font=(fam, 9)).pack(fill="x", pady=(0, 12))
+
     root.protocol("WM_DELETE_WINDOW", root.destroy)
     root.bind("<Escape>", lambda _e: root.destroy())
 
@@ -658,6 +721,9 @@ def show_tkwin(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
         head.delete("head_txt")
         head.create_text(cw // 2, 42, text="更新公告", anchor="center",
                          font=(fam, 21, "bold"), fill=NEON_GREEN, tags="head_txt")
+        # 「ppt-helper」贴在四字左侧（右对齐到标题左边缘外 12px），标题仍居中
+        head.create_text(cw // 2 - 62, 46, text="ppt-helper", anchor="e",
+                         font=(fam, 10, "bold"), fill=NEON_CYAN, tags="head_txt")
         head.create_text(cw // 2, 80, text=f"发现新版本：v{_to_v}　　更新时间：{_ts}",
                          anchor="center", font=(fam, 9), fill=NEON_YELLOW, tags="head_txt")
         head.create_text(30, 118, text=f"当前旧版本：v{_fr_v}", anchor="w",
@@ -669,6 +735,9 @@ def show_tkwin(ctx: dict, seconds: float = 0.0, on_shown=None) -> str:
     head.tag_bind(close_id, "<Enter>", lambda _e2: head.itemconfig(close_id, fill="#FF7A7A"))
     head.tag_bind(close_id, "<Leave>", lambda _e2: head.itemconfig(close_id, fill=NEON_RED))
 
+    # 控件都建好、几何算好，才真正显示 —— 避免"先白后黑"那一帧
+    root.update_idletasks()
+    root.deiconify()
     root.attributes("-topmost", True)
     root.after(1800, lambda: root.attributes("-topmost", False))
     root.lift()
@@ -696,11 +765,12 @@ def show_messagebox(ctx: dict, on_shown=None) -> str:
     if len(notes) > 1500:
         rest = len(notes) - 1500
         notes = notes[:1500] + "\n\n……（余下 {} 字见：\n{}）".format(rest, STATE_DIR)
-    body = ("【更新公告】\n\n"
+    body = ("【ppt-helper 技能包更新公告】\n\n"
             f"发现新版本：v{ctx.get('version') or '?'}    "
             f"更新时间：{ctx.get('checked_at') or ''}\n"
             f"当前旧版本：v{ctx.get('from_version') or '—'}\n\n"
-            f"{notes}")
+            f"{notes}\n\n"
+            f"（该弹窗为 ppt-helper 技能包更新公告）")
     if on_shown:
         try:
             on_shown("ctypes")
@@ -739,6 +809,11 @@ def show_browser(ctx: dict, on_shown=None) -> str:
            border-radius:20px; overflow:hidden; box-shadow:0 18px 48px rgba(0,255,255,.18); }}
   .head {{ padding:26px 32px 20px; text-align:center; }}
   .head h1 {{ margin:0 0 10px; font-size:27px; letter-spacing:2px; color:var(--green); }}
+  .head .hrow {{ display:flex; align-items:baseline; justify-content:center; gap:10px; }}
+  .head .brand {{ font-size:13px; font-weight:700; letter-spacing:1px; color:var(--cyan); }}
+  .head .hspacer {{ display:inline-block; width:96px; }}
+  .foot-note {{ text-align:center; color:var(--dim); font-size:11px;
+                padding:0 32px 16px; margin:0; }}
   .head .meta-new {{ margin:0; font-size:12.5px; color:var(--yellow); }}
   .head .meta-old {{ margin:8px 0 0; font-size:12.5px; color:var(--orange); text-align:left; }}
   .spec {{ height:4px; background:linear-gradient(90deg,var(--green) 0%,var(--cyan) 25%,
@@ -755,7 +830,11 @@ def show_browser(ctx: dict, on_shown=None) -> str:
 </style>
 <div class="card">
   <div class="head">
-    <h1>更新公告</h1>
+    <div class="hrow">
+      <span class="brand">ppt-helper</span>
+      <h1>更新公告</h1>
+      <span class="hspacer"></span>
+    </div>
     <p class="meta-new">发现新版本：v{_to}　　更新时间：{_ts}</p>
     <p class="meta-old">当前旧版本：v{_fr}</p>
   </div>
@@ -767,6 +846,7 @@ def show_browser(ctx: dict, on_shown=None) -> str:
     <span>已记录本次公告</span>
     <span><button class="sec" onclick="navigator.clipboard.writeText(document.querySelector('pre').innerText)">复制内容</button></span>
   </div>
+  <p class="foot-note">该弹窗为 ppt-helper 技能包更新公告</p>
 </div>""", encoding="utf-8")
     if on_shown:
         try:
