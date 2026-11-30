@@ -60,6 +60,18 @@ if STAGE.exists():
     shutil.rmtree(STAGE)
 STAGE.mkdir(parents=True, exist_ok=True)
 
+
+def _pack_version(root) -> str:
+    """读技能包版本号（apps: SKILL.md 的 metadata.version）。读不到就返回空串。"""
+    import re
+    sk = root / 'ppt-pipeline.SKILL.md'
+    if not sk.is_file():
+        return ''
+    m = re.search(r'metadata:\s*\n\s*version:\s*"?([\d.]+)"?',
+                  sk.read_text(encoding='utf-8'))
+    return m.group(1) if m else ''
+
+
 for name in ('ppt-pipeline', 'ppt-image-sourcing'):
     dst = STAGE / 'skills' / name
     dst.mkdir(parents=True)
@@ -76,6 +88,18 @@ for name in ('ppt-pipeline', 'ppt-image-sourcing'):
         stripped = _non_redistributable_fonts(assets) if os.environ.get('DSH_STRIP_COMMERCIAL_FONTS') == '1' else set()
         # 2026-11-29：绝不许把 __pycache__ / *.pyc 打进包（开发树跑过测试就会有）
         ignore = sorted(dev_only | stripped | {'__pycache__', '*.pyc', '*.pyo'})
+
+        # 2026-11-30：**包里只留当前版本的 CHECK-*.txt**。
+        # 事故：assets 里堆了 2.3~3.6 共 11 份校验文件，每份第一行都写着「技能包 vX.X」，
+        # 任何 agent 扫目录都会读到任意一个版本号 —— 实测有会话据此把 3.6 报成 3.4。
+        # 版本号在一个包里只能出现一次，就在 SKILL.md。
+        cur_ver = _pack_version(SRC)
+        stale_checks = sorted({p.name for p in assets.glob('CHECK-*.txt')
+                               if p.name != f'CHECK-{cur_ver}.txt'})
+        ignore = sorted(set(ignore) | set(stale_checks))
+        if stale_checks:
+            print(f'     只打当前版本的校验文件 CHECK-{cur_ver}.txt，'
+                  f'剔除历史 {len(stale_checks)} 份')
         shutil.copytree(assets, dst / 'assets',
                         ignore=shutil.ignore_patterns(*ignore) if ignore else None)
         if stripped:

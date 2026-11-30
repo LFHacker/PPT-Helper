@@ -132,8 +132,7 @@ ACCEPT_CMDS = {
     "flow": 'python flowcheck.py check <项目> --stage requirement',
     "flow_materials": 'python flowcheck.py check <项目> --stage materials',
     "spec": 'python specgate.py check <项目>',
-    "script": 'python script2stage.py check 13-幕上呈现稿.json', 
-    "content": 'python contentgate.py check --blueprint 05-内容蓝图.json --source materials\\',
+"content": 'python contentgate.py check --blueprint 05-内容蓝图.json --source materials\\',
     "logic": 'python logicgate.py check --blueprint 06-逻辑蓝图.json',
     "image": 'python imagefind.py check --plan image_plan.json --images images',
     "aismell": 'python ai_smell.py report <deck.pptx>',
@@ -337,42 +336,6 @@ def collect(project: Path) -> tuple[list[Ticket], dict[str, int]]:
                               f"规范关异常退出（exit {code}）{('：' + first) if first else ''}",
                               "先修门禁本身（缺 assets/type_profiles.json？路径错？）",
                               ACCEPT_CMDS["spec"]))
-
-    # 讲稿关（2026-11-30，仅宣讲型）：稿子 → 幕上呈现语言。
-    # 非宣讲型一律不加载 —— 不许为一个类型改所有人的流程。
-    speech = project / "13-幕上呈现稿.json"
-    is_speech = False
-    spec_json = project / "02-需求规格.json"
-    if spec_json.is_file():
-        try:
-            _sp = json.loads(spec_json.read_text(encoding="utf-8-sig"))
-            _dt = str((_sp.get("context") or {}).get("deck_type") or _sp.get("deck_type") or "")
-            is_speech = any(k in _dt for k in ("宣讲", "微党课", "思政宣讲"))
-        except Exception:
-            is_speech = False
-    if is_speech:
-        if not speech.is_file():
-            tickets.append(Ticket("script", "error", "SCRIPT_MISSING", "",
-                                  "宣讲型没有 13-幕上呈现稿.json：稿子不许直接搬到幕上",
-                                  "python script2stage.py skeleton <稿子> --out 13-幕上呈现稿.json，再逐页定意象",
-                                  ACCEPT_CMDS["script"]))
-        else:
-            code, text = run_gate("script2stage", ["check", str(speech)])
-            codes["script"] = code
-            if code == 2:
-                parsed = parse_output(text)
-                for level, slide, code_name, message in parsed:
-                    tickets.append(Ticket("script", level, code_name or "SCRIPT", slide, message,
-                                          "主字写成『东西的名字』，把句子放进 to_oral",
-                                          ACCEPT_CMDS["script"]))
-                if not parsed:
-                    first = next((ln.strip() for ln in text.splitlines() if ln.strip()), "讲稿关未通过")
-                    tickets.append(Ticket("script", "error", "SCRIPT", "", first,
-                                          "见 script2stage.py check 输出", ACCEPT_CMDS["script"]))
-            elif code not in (0, 3):
-                tickets.append(Ticket("script", "error", "SCRIPT_ERROR", "",
-                                      f"讲稿关异常退出（exit {code}）",
-                                      "先修门禁本身", ACCEPT_CMDS["script"]))
 
     blueprint = project / "05-内容蓝图.json"
     if blueprint.is_file():

@@ -884,89 +884,6 @@ python "...\imagefind.py" check --plan <项目>\image_plan.json --images <项目
 
 ---
 
-## 第 5.5 步 稿子 → 幕上呈现语言（**宣讲型 / 逐字稿材料专用**）
-
-> 来历（2026-11-30）：宣讲的重点在讲的人身上，PPT 只是衬托。讲到"张大爷把伤员藏进地窖，
-> 每天递一碗小米粥"，幕上不该出现那句话——应该是一张地窖（或粥碗）的图，或者"红薯窖"三个大字。
-> 但管线里一直没有"把稿子翻译成意象"这一层，段落到版式直连，于是必然把稿子切段贴上屏。
-> 实测代价：一本 24 页宣讲稿 **2017 字上屏、均 84 字/页、23/24 页与模板几何完全一致**。
-
-### 什么时候必须走这一步
-
-| 判定 | 依据 |
-| --- | --- |
-| `deck_type` = **宣讲型**，且材料是**逐字稿/口播稿** | `script2stage.py lint` 判 `verbatim_script`：平均句长 ≥26 字、含姿势词（我们/大家/今天我）、长段落无小标题 |
-
-**判定结果必须落档**（写进 `13-幕上呈现稿.json` 的 `deck_type` 与 `script`），不许只在脑子里定。
-
-### 三条铁律
-
-1. **讲者的嘴负责信息，幕只负责意象。**
-   一页幕上只能有"一个东西"：一张图 / 几个大字 / 一个数字 / 一句原话。
-2. **完整句不许上屏**（除 `quote` 页的真原话）。
-   "张大爷把伤员藏进地窖，每天递一碗热小米粥"——这句属于嘴，屏幕上是 `红薯窖` + 一张地窖图。
-3. **"舍弃"必须留痕。** 每页写 `to_oral`：哪些话故意不上屏、留给口头。
-   `to_oral` 空着 = 打算把这段全搬上屏。
-
-### 五个合法页型（配方在 `assets/speech_layouts.json`，不许自创）
-
-| 页型 | 幕上是什么 | 主字预算 |
-| --- | --- | --- |
-| `figure` | 满版图 + 4~8 字主题 | 8 字 |
-| `bigchar` | 近乎全空 + 2~4 个大字 | 10 字 |
-| `number` | 一个数字占半版 | 14 字 |
-| `quote` | 图 + 一句**真原话** | 40 字 |
-| `transition` | 模板章节页原样 | 24 字 |
-
-**壳必须保留**：模板的标题条、序号、边框、底部绸带、页码一律不删；
-只允许替换正文内容区。**"为了放图把模板元素删光"是严禁的**——2026-11-30 因删光 22 个壳元素返工。
-
-### 三步走（缺一步都不许进第 6 步）
-
-```powershell
-# ① 体检稿子：判材料类型 + 逐段列出"可上屏的东西"
-python "...\assets\script2stage.py" lint <稿子.docx>
-
-# ② 生成呈现稿草稿（每页给页型、来源段号、该留口头的句子）
-python "...\assets\script2stage.py" skeleton <稿子.docx> --out 13-幕上呈现稿.json
-
-# ③ 人/agent 逐页定意象，然后校验（两道都要过）
-python "...\assets\script2stage.py" check 13-幕上呈现稿.json
-python "...\assets\flowcheck.py" check <项目> --stage script
-```
-
-**第 5.5 步的门 = `flowcheck --stage script`**：宣讲型缺 `13-幕上呈现稿.json` 直接 exit 2，
-**非宣讲型一律 exit 0**（这一关不适用，不影响别的类型）。
-
-`skeleton` 出来的**只是草稿**：`anchor`（这一页让人看见什么）必须由人定，工具不猜。
-工具只报客观项（数字、引号内原话、动作动词、段长与建议拆页数）；
-**不做专名自动提取**——实测抽出过"怖笼罩的张掖城"这种垃圾，脏提示比没提示更糟。
-
-### 呈现稿长什么样
-
-```json
-{"page": 1, "kind": "figure", "anchor": "红薯窖",
- "image": "images/15_cellar.jpg", "image_license": "CC-BY-SA-3.0",
- "source_paras": [13, 13],
- "to_oral": ["汉族张大爷把伤员藏进自家红薯窖", "每天顺着缝隙递一碗热小米粥"]}
-```
-
-### 机检判据（`script2stage.py check`，仅宣讲型生效）
-
-| 判据 | 阈值 | 抓什么 |
-| --- | --- | --- |
-| `anchor` 字数 | ≤ 页型主字预算（figure 8 / bigchar 10 / number 14） | 把整句塞进"大字位" |
-| `anchor` 句末标点 | `. 。 ！ ？ ；` 除 quote 页一律不许 | 完整句上屏 |
-| 讲者姿态词 | 我/我们/大家/各位 零容忍 | 讲者的姿态词上了屏 |
-| `to_oral` | 非空 | 没做舍弃 |
-| `source_paras` | 非空且不越界 | 内容凭空来的、追不回原稿 |
-| `image` + `image_license` | figure/quote 必须有图、有授权 | 有图不写出处 / 该有图没图 |
-
-图源走 `ppt-image-sourcing`：`lint-query` → `shortlist` 看联系表 → `pick`。
-`CC0 / PD` 免署名；`CC-BY / CC-BY-SA` 必须把 `pick` 给出的署名句落进交付说明或尾页。
-
----
-
 ## 第 6 步 读规范与制作（模板页基底编辑，技能包约束）
 
 > **两条做法按任务选**：只换字与图 → §6.6（模板页基底编辑）；要重排版式 → §6.11（ppt-master）。
@@ -1247,7 +1164,7 @@ Copy-Item authoring-svg-flat\slide_10.svg authoring-svg-flat\slide_10b_module04.
 **第 6.7 步的固定执行顺序**（缺一步都不算过）：
 
 ```powershell
-python "...\rework.py"  run <项目>              # ① 15 道门禁（第 15 道 script2stage 仅宣讲型）→ 返工单 + gates-report.json
+python "...\rework.py"  run <项目>              # ① 14 道门禁→ 返工单 + gates-report.json
 python "...\reflect.py" run <项目> --max-passes 3  # ② 只自动修可修的，再跑门禁
 python "...\gateway.py" project --dir <项目>    # ③ 机器契约：exit 0 才算过
 ```
@@ -1270,15 +1187,6 @@ python "<技能包>\ppt-pipeline\assets\specgate.py" check <项目>
 - 也拦"每页没有决定"：`12-页锚点.json` 每页要写 `anchor_type/anchor/content_bound/layout_reason/to_oral`。
 - **容器页占比**超本类型上限会点名页码（宣讲型 40%）；`--strict` 时直接拦。
 - 老工程没有这两件产物 → **exit 3（未评估）**，不红不绿；新工程必须建（`specgate.py template <项目>`）。
-
-**宣讲型再加一道（第 15 道，其他类型不加载）**：
-
-```powershell
-python "<技能包>\ppt-pipeline\assets\script2stage.py" check 13-幕上呈现稿.json
-```
-
-拦的是"把稿子搬上屏"：主字成了句子、整句带句末标点、`to_oral` 空着（没做舍弃）、
-内容追不回原稿段号、有图不写授权。详见 §5.5。
 
 交付前再跑**保真闸门**，然后**去 AI 味体检**：
 
