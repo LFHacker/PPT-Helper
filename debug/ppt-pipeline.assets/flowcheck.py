@@ -404,11 +404,67 @@ def gate_delivery(root: Path, spec: dict) -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
+STAGE_FILE = "13-幕上呈现稿.json"
+DECLARATIVE_TYPES = ("宣讲型", "宣讲", "微党课", "思政宣讲")
+
+
+def _is_speech(spec: dict) -> bool:
+    """这个项目是不是宣讲型（决定要不要走第 5.5 步）。
+
+    只在宣讲型返回 True —— 别的类型连这个文件都不该要求，
+    否则就是"为了一个类型改所有人的流程"。
+    """
+    raw = str((spec.get("context") or {}).get("deck_type") or spec.get("deck_type") or "")
+    return any(k in raw for k in DECLARATIVE_TYPES)
+
+
+def gate_script(root: Path, spec: dict) -> tuple[list[str], list[str]]:
+    """讲稿关（第 5.5 步）：宣讲型/逐字稿必须先出幕上呈现稿，才许进第 6 步制作。"""
+    errors: list[str] = []
+    warnings: list[str] = []
+    if not _is_speech(spec):
+        return errors, warnings          # 非宣讲型：这一关不适用，不拦
+    path = root / STAGE_FILE
+    if not path.is_file():
+        errors.append(f"宣讲型缺 {STAGE_FILE}：稿子不许直接搬到幕上，"
+                      f"先跑 script2stage.py skeleton 再逐页定意象（见 §5.5）")
+        return errors, warnings
+    # 文件在 → 交给 script2stage 自己判（同一套判据，不在这里重写一遍）
+    gate = Path(__file__).resolve().parent / "script2stage.py"
+    if not gate.is_file():
+        warnings.append("找不到 script2stage.py，讲稿关未真正执行")
+        return errors, warnings
+    import subprocess
+    proc = subprocess.run([sys.executable, str(gate), "check", str(path),
+                           "--script", str(next(iter(_script_candidates(spec, root)), ""))],
+                          capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if proc.returncode == 2:
+        for line in (proc.stdout or "").splitlines():
+            if line.strip().startswith("✗"):
+                errors.append(line.strip().lstrip("✗ ").strip())
+    elif proc.returncode not in (0, 3):
+        warnings.append(f"script2stage 异常退出（{proc.returncode}），讲稿关未真正执行")
+    return errors, warnings
+
+
+def _script_candidates(spec: dict, root: Path):
+    """原稿路径：优先 spec 里记的，其次项目 materials/ 下的第一份文档。"""
+    for key in ("script", "source_script"):
+        v = spec.get(key)
+        if v and Path(str(v)).is_file():
+            yield str(v)
+    for pat in ("*.docx", "*.md", "*.txt"):
+        for f in sorted((root / "materials").glob(pat)):
+            yield str(f)
+            return
+
+
 STAGES = {
     "env": ("环境关", lambda root, spec: gate_env(root)),
     "requirement": ("需求关", lambda root, spec: gate_requirement(spec)),
     "materials": ("材料关", lambda root, spec: gate_materials(root, spec)),
     "delivery": ("交付关", lambda root, spec: gate_delivery(root, spec)),
+    "script": ("讲稿关", lambda root, spec: gate_script(root, spec)),
 }
 
 
