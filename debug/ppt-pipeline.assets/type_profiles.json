@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "note": [
+    "类型档案：把'按类型分档'从口头约定变成可读的数据。",
+    "原则（AGENTS.md §3）：数值阈值必须来自标杆实测。没有实测的类型，chars_per_page 写 null ——",
+    "门禁只做'提示未测'，不许我拍脑袋编一个区间。",
+    "container_max 是政策值（2026-11-30 用户口述：宣讲稿那本 25 页里 17 页是容器），标 policy，等标杆校准。"
+  ],
+  "types": {
+    "宣讲型": {
+      "aliases": ["宣讲", "微党课", "思政宣讲", "主题宣讲", "理论宣讲", "红色故事"],
+      "audience": "听众在听人说话，要被打动；不是来读文档的",
+      "chars_per_page": null,
+      "chars_per_page_src": "无标杆实测（本类型尚无标杆稿，未测）",
+      "anchor_whitelist": ["number", "quote", "keyword", "scene", "contrast", "flow"],
+      "container_max": 0.40,
+      "container_max_src": "policy（用户口述 8/25 匹配，容器占 68%）",
+      "design_level": "L1",
+      "design_level_note": "允许改框（压矮/放大/留白），不允许改模板母版与配色",
+      "forbid": ["四卡并列铺满一页", "单页正文超过 2 行", "把讲稿整句搬上屏"],
+      "tell": "观众抬头看的是'一个东西'，不是'一段话'"
+    },
+    "讲课比赛型": {
+      "aliases": ["讲课比赛", "赛课", "优质课", "说课", "公开课评比"],
+      "audience": "评委在看知识覆盖、结构完整、教学逻辑",
+      "chars_per_page": null,
+      "chars_per_page_src": "标杆 B 实测正文中位 130 字/页（22 页），区间未标定，故只对照不判",
+      "benchmark_chars_median": 130,
+      "benchmark_src": "B-朋友做的-价值判断和价值选择.pptx",
+      "anchor_whitelist": ["number", "quote", "keyword", "scene", "contrast", "flow", "data", "structure"],
+      "container_max": 0.50,
+      "container_max_src": "policy",
+      "design_level": "L1",
+      "forbid": ["同一套版超过 2 次"],
+      "tell": "评委能顺着页面复述你的教学环节"
+    },
+    "答辩型": {
+      "aliases": ["答辩", "开题", "中期", "结题", "毕业答辩", "预答辩"],
+      "audience": "评委在查论证链与方法可信度",
+      "chars_per_page": null,
+      "chars_per_page_src": "无标杆实测",
+      "anchor_whitelist": ["data", "contrast", "flow", "number", "quote", "keyword", "structure"],
+      "container_max": 0.50,
+      "container_max_src": "policy",
+      "design_level": "L1",
+      "forbid": ["只有结论没有证据", "图表无坐标/单位"],
+      "tell": "每个结论都能指到一页证据"
+    },
+    "课堂作业·汇报型": {
+      "aliases": ["课堂作业", "小组作业", "课程汇报", "读书报告", "汇报"],
+      "audience": "老师在看工作量与理解深度",
+      "chars_per_page": null,
+      "chars_per_page_src": "无标杆实测",
+      "anchor_whitelist": ["keyword", "data", "contrast", "flow", "number", "quote", "structure"],
+      "container_max": 0.55,
+      "container_max_src": "policy",
+      "design_level": "L2",
+      "forbid": ["大段摘抄原文"],
+      "tell": "能把'我们做了什么'讲成一条线"
+    },
+    "讲课型（纯授课）": {
+      "aliases": ["讲课", "授课", "上课", "知识点讲解"],
+      "audience": "学生在跟着思路走，要看得懂",
+      "chars_per_page": null,
+      "chars_per_page_src": "无标杆实测",
+      "anchor_whitelist": ["keyword", "flow", "number", "contrast", "data", "scene", "structure"],
+      "container_max": 0.50,
+      "container_max_src": "policy",
+      "design_level": "L2",
+      "forbid": ["一页塞三个以上零散知识点"],
+      "tell": "一页只推进一步，学生跟得上"
+    },
+    "通用（未指定类型）": {
+      "aliases": ["通用", "未指定", "其他", "培训"],
+      "audience": "不确定；先按最保守的做",
+      "chars_per_page": null,
+      "chars_per_page_src": "无标杆实测",
+      "anchor_whitelist": ["number", "quote", "keyword", "scene", "contrast", "flow", "data", "structure"],
+      "container_max": 0.55,
+      "container_max_src": "policy",
+      "design_level": "L1",
+      "forbid": [],
+      "tell": "类型没定，等于判据没定；先把类型定下来"
+    }
+  },
+  "anchor_types": {
+    "number": "一个数字（52 岁 / 200 余人 / 半年）",
+    "quote": "一段原话",
+    "keyword": "一组关键词（不是句子）",
+    "scene": "一个场面/物件",
+    "contrast": "一组对照（前门/后院、1937/今天）",
+    "flow": "一条顺序（接回→藏匿→疗伤→换装→送行）",
+    "data": "一张表/一组可比数据",
+    "structure": "纯容器：目录/章节/清单，本身不承载内容关系"
+  }
+}

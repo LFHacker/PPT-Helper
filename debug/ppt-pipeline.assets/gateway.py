@@ -9,7 +9,7 @@
 用法：
     python gateway.py rules                      # 规则与退出码自述
     python gateway.py check --deck a.pptx        # 单文件过 5 道"看成品"的门禁
-    python gateway.py project --dir work7        # 整个项目过 13 道门禁（等同 rework）
+    python gateway.py project --dir work7        # 整个项目过 14 道门禁（等同 rework）
 
 面向 MCP：把它当一个 stdio 工具，输入参数、输出上面的 JSON、按退出码分支即可。
 """
@@ -102,7 +102,7 @@ def cmd_rules(args) -> int:
         "schema_version": "1.0",
         "exit_codes": {"0": "通过", "2": "发现问题", "3": "未能评估", "1": "用法/内部错误"},
         "deck_gates": [{k: g[k] for k in ("id", "what")} for g in DECK_GATES],
-        "project_gates": "项目级用 rework.py run <dir>（13 道，含流程/内容/逻辑/图片/视觉/字体方案）",
+        "project_gates": "项目级用 rework.py run <dir>（14 道，含规范/流程/内容/逻辑/图片/视觉/字体方案）",
     }
     print(json.dumps(payload, ensure_ascii=False, indent=2))
     return EXIT_OK

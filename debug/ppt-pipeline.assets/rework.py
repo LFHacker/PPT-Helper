@@ -131,6 +131,7 @@ FIX_HINTS: dict[str, str] = {
 ACCEPT_CMDS = {
     "flow": 'python flowcheck.py check <项目> --stage requirement',
     "flow_materials": 'python flowcheck.py check <项目> --stage materials',
+    "spec": 'python specgate.py check <项目>',
     "content": 'python contentgate.py check --blueprint 05-内容蓝图.json --source materials\\',
     "logic": 'python logicgate.py check --blueprint 06-逻辑蓝图.json',
     "image": 'python imagefind.py check --plan image_plan.json --images images',
@@ -305,6 +306,36 @@ def collect(project: Path) -> tuple[list[Ticket], dict[str, int]]:
         for level, slide, code_name, message in parse_output(text):
             tickets.append(Ticket("flow", level, code_name, slide, message,
                                   fix_for(code_name, message), ACCEPT_CMDS["flow"]))
+
+    # 规范关（2026-11-30）：类型落档 / 引用能对回原文 / 每页锚点与版式理由。
+    # exit 3 = 未评估（老工程），给一条 warn 而不是沉默 —— 「少声明就没有要求」
+    # 是这个项目栽过的坑（A4 配图底线），沉默等于放行。
+    code, text = run_gate("specgate", ["check", str(project)])
+    codes["spec"] = code
+    if code == 3:
+        tickets.append(Ticket("spec", "warn", "SPEC_MISSING", "",
+                              "规范关未做（未评估 ≠ 通过）：没有 11-规范引用.json / 12-页锚点.json",
+                              "python specgate.py template <项目> → 填引用与每页锚点",
+                              ACCEPT_CMDS["spec"]))
+    elif code == 2:
+        parsed = parse_output(text)
+        for level, slide, code_name, message in parsed:
+            # level 由行首（✗ / ·）决定：提示不能被升级成必修
+            tickets.append(Ticket("spec", level, code_name or "SPEC", slide, message,
+                                  "类型落档 / 引用对回原文行号 / 每页写清锚点与版式理由",
+                                  ACCEPT_CMDS["spec"]))
+        if not parsed:
+            first = next((ln.strip() for ln in text.splitlines() if ln.strip()), "规范关未通过")
+            tickets.append(Ticket("spec", "error", "SPEC", "", first,
+                                  "见 specgate.py check 的输出", ACCEPT_CMDS["spec"]))
+    elif code not in (0, 3):
+        # 异常退出（缺 type_profiles、路径错…）：绝不能静默 ——
+        # 「没跑」和「通过」必须分得开，否则安装版会假装全绿。
+        first = next((ln.strip() for ln in text.splitlines() if ln.strip()), "")
+        tickets.append(Ticket("spec", "error", "SPEC_ERROR", "",
+                              f"规范关异常退出（exit {code}）{('：' + first) if first else ''}",
+                              "先修门禁本身（缺 assets/type_profiles.json？路径错？）",
+                              ACCEPT_CMDS["spec"]))
 
     blueprint = project / "05-内容蓝图.json"
     if blueprint.is_file():
