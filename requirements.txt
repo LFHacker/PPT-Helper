@@ -1,0 +1,24 @@
+# ===== 核心依赖 =====
+# PPT 解析、蓝图构建、Skill 骨架生成（build_pptx.py）与页面图处理
+python-pptx==1.0.2
+Pillow==12.3.0
+
+# ===== 网页桥接（模式二）=====
+# 网页制作完成后由 Playwright 驱动 Chromium + 内置 dom-to-pptx 导出原生 PPTX
+playwright==1.62.0
+# 安装后还需下载浏览器内核：python -m playwright install chromium
+
+# ===== 可选：Windows 平台能力 =====
+# 通过 WPS/PowerPoint COM 导出每页 PNG（供美学 Skill 的多模态参考与交付审阅）
+pywin32==312
+
+# ===== 可选：设计文档再生成（仅 docs/generate_project_plan.py 使用）=====
+# 该脚本用 python-docx 重新生成 docs/项目方案.docx；只有维护设计文档时才需要。
+# 注意：仓库根目录曾存在同名 docx/ 文件夹，会**遮蔽**这个包（import docx 命中
+# 本地目录而非已安装的库）——该文件夹已并入 docs/，此坑已消除。
+python-docx>=1.1,<2
+
+# 说明：
+#   - PyYAML 曾在列但全仓库零引用，已移除（2026-02 清理）；
+#   - playwright 未安装时，模式二会给出明确的安装提示，其余模式不受影响；
+#   - pywin32 未安装时，页面截图环节会降级并提示，不影响 Skill/网页产物生成。

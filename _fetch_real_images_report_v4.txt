@@ -1,0 +1,102 @@
+==== lanzhou_airport ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/gS4EOiSZfJ
+          航班停靠兰州中川机场T3航站楼
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/5jHCFqc80V
+          T3落客区域交警指挥交通
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/OPsyBm2Qqn
+          旅客在T3候机区域行走
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/GM0FrAVm2P
+          T3候机区域一角
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/nqyk8apsME
+          T3航站楼外观
+  [OK ] 06.jpg <- https://aka.doubaocdn.com/s/g4vw6p0hUs
+          T3航站楼外新塔台
+  [OK ] 07.jpg <- https://aka.doubaocdn.com/s/KFqNB0IyqX
+          T3航站楼
+==== c919 ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/vlRz7BUY2A
+          2015 C919总装下线
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/FwmtHb7IzG
+          2017 C919首飞滑行
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/15UnLoakQg
+          2022 C919 B-001J浦东起飞
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/spCcqdUIIz
+          2023 C919商业首航
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/9BEgUgbGgl
+          C919香港水门礼
+  [OK ] 06.jpg <- https://aka.doubaocdn.com/s/oRgg6HVyU6
+          2017 C919浦东首飞
+==== bridge ====
+  [FAIL] 01.jpg <- https://himg2.huanqiucdn.cn/attachment2010/2017/1231/20171231084815767.jpg
+          港珠澳大桥88辆大巴开过
+  [FAIL] 02.jpg <- https://himg2.huanqiucdn.cn/attachment2010/2017/1231/20171231084815598.jpg
+          晨光中港珠澳大桥中国结桥塔
+  [FAIL] 03.jpg <- https://himg2.huanqiucdn.cn/attachment2010/2017/1231/20171231084815175.jpg
+          日出时分的港珠澳大桥
+  [FAIL] 04.jpg <- https://himg2.huanqiucdn.cn/attachment2010/2017/1231/20171231084815328.jpg
+          晚霞中的港珠澳大桥
+  [FAIL] 05.jpg <- https://himg2.huanqiucdn.cn/attachment2010/2017/1231/20171231084815220.jpg
+          傍晚华灯初上的港珠澳大桥
+==== harbor ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/FeckxqOrVl
+          洋山港一二期航拍
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/LUV7gaEScN
+          洋山四期自动化码头航拍
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/hJpDUlj9nf
+          洋山四期无人机
+==== highspeed ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/KmUg2pQI9T
+          2017复兴号G124次首发
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/gFdz7XVtAS
+          京沪高铁G1次列车泰山山麓
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/HsFBRW2FiN
+          沪苏湖高铁元荡湖段
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/CH0Ew1wuaJ
+          复兴号行驶在东土村大桥
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/rUgGyJkb7S
+          京津城际动车组杨村特大桥
+  [OK ] 06.jpg <- https://aka.doubaocdn.com/s/Wb1Iy2MhaR
+          复兴号从北京永定门城楼前驶过
+  [OK ] 07.jpg <- https://aka.doubaocdn.com/s/yUN8g0yJwh
+          动车组驶过北京永定门城楼
+  [FAIL] 08.jpg <- https://img.huanqiucdn.cn/dp/api/files/imageDir/ebc2d970a6a0c59da2d841a7ed221803.png
+          复兴号行驶在西藏桑日县
+==== green ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/XMwHXUqlyk
+          新疆光伏板+羊群
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/oPT7U4ineK
+          河北赞皇风光互补电站
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/1rnIur12o4
+          内蒙古辉腾梁风电场
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/2My49Vuazb
+          新疆三塘湖风电场
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/7vbPWC0oIi
+          新疆若羌400万千瓦光伏项目
+  [FAIL] 06.jpg <- https://aka.doubaocdn.com/s/3V8Ia6TqMz
+          贵州金元仙水窝农业光伏电站
+  [OK ] 07.jpg <- https://aka.doubaocdn.com/s/ZKfuARcUVd
+          三峡枢纽工程
+  [OK ] 08.jpg <- https://aka.doubaocdn.com/s/JgHGTeTXIg
+          安徽五河风电场
+==== train_freight ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/0RoQdnXUEk
+          中欧班列X8151次等待发车
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/Npdgv9xKb0
+          中欧班列集装箱装卸
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/Gvrkru2TQU
+          重庆中欧班列发车
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/aXVlQOnRVG
+          中欧班列(成渝)发车
+==== space ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/bE6hZVMC64
+          1970长征一号发射东方红一号
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/ovdwE5gVIe
+          2007嫦娥一号发射
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/fZ1m2mEP0r
+          翟志刚出舱挥动国旗
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/kDaJAEXXVV
+          神舟23号太空会师全家福
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/fpQPgYysMz
+          神舟23号航天员出舱
+  [OK ] 06.jpg <- https://aka.doubaocdn.com/s/SCQnQvaWfj
+          神舟20号航天员陈冬舱内工作

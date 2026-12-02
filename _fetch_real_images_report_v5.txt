@@ -1,0 +1,106 @@
+==== quality ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/uY7Dgp0awK
+          陆家嘴夜景 新华社 任珑 摄
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/G5mjhefs3b
+          2022年11月上海陆家嘴夜景 新华社 王翔 摄
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/cu2GuNp9hx
+          华灯初上上海夜景 王正坤 摄
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/UMbqCs1hZY
+          陆家嘴夜景鸟瞰 新华社 丁汀 摄
+  [FAIL] 05.jpg <- https://aka.doubaocdn.com/s/OF73L2frOa
+          华灯初上上海夜景 王正坤 摄
+  [OK ] 06.jpg <- https://aka.doubaocdn.com/s/6OpgoQlDvC
+          陆家嘴夜景 新华社 任珑 摄
+  [FAIL] 07.jpg <- https://aka.doubaocdn.com/s/8jvIoxBtpL
+          陆家嘴摩天大楼 王翔 摄
+==== bridge ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/9xtMFw310H
+          车辆在港珠澳大桥上驶过（无人机）
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/pVuIfEbVF2
+          港珠澳大桥入口（无人机）
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/1iGpnNluwi
+          客船驶过港珠澳大桥九洲航道桥
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/qCzIsS9NrQ
+          车辆准备通过港珠澳大桥珠海公路口岸
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/x8m6Wb1iFv
+          港珠澳大桥珠海公路口岸 远处澳门
+==== share ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/vk4VuRLHXM
+          北大荒普阳农场种植户驾驶农机收割 张涛 摄
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/S9aQaamHch
+          北大荒收割作业（无人机）
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/UBKeOP6vwv
+          湖南隆回农民驾驶收割机抢收中稻（无人机）
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/3iaEWKbRZG
+          浙江湖州东林镇连片稻田航拍 徐昱 摄
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/CIr1eSSchr
+          浙江湖州收割机将稻谷装车（无人机）
+  [OK ] 06.jpg <- https://aka.doubaocdn.com/s/Vpn6CES0jM
+          湖南祁东农机收割稻谷（无人机）
+  [OK ] 07.jpg <- https://aka.doubaocdn.com/s/lfIY4gYXsj
+          山西运城联合收割机收割小麦 薛俊 摄
+==== case ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/LXsYwZxfZg
+          香港培侨中学学生通过视频连线互动交流 王申 摄
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/4ClqglaT26
+          人大附中教师高维阳讲解国家安全课 王申 摄
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/hvwYynhxu0
+          学生踊跃举手回答问题 王申 摄
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/tjw1mP1IQS
+          学生在课堂阅读学习手册 王申 摄
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/l6liNUHZc9
+          学生在数学节上互动交流 新华社发
+  [OK ] 06.jpg <- https://aka.doubaocdn.com/s/vUA6YUlmH2
+          深圳学生在超市学习智慧采购 新华社发
+  [OK ] 07.jpg <- https://aka.doubaocdn.com/s/pFfI2CmVET
+          同学们手拿学习任务单计算 新华社发
+==== classroom ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/0qD4gfb6YT
+          广西南宁滨湖路小学师生共读 陆波岸 摄
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/AGwIIOCIiD
+          湖南永州新田一中学生在校园书店阅读 刘贵雄 摄
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/8EUzcusFDH
+          贵州玉屏印山民族小学学生校园书吧阅读 胡攀学 摄
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/TmlYS9qLZU
+          重庆南城巴川学校学生课间阅读 陈诚 摄
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/nM79F1CRzh
+          石家庄新华路小学图书室学生阅读 贾敏杰 摄
+==== vision ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/trSXvbxAjQ
+          哈工大师生观礼2026年元旦升旗仪式
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/yalGPIROpp
+          哈工大师生观礼天安门升旗仪式合影 杨思琪 摄
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/vHpUpS34Kk
+          2025年元旦天安门广场升旗仪式 鞠焕宗 摄
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/F5PgAdfrLf
+          2025年元旦天安门升旗仪式 鞠焕宗 摄
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/miSxOgSEUD
+          升旗仪式结束后观众欢呼 张晨霖 摄
+  [OK ] 06.jpg <- https://aka.doubaocdn.com/s/kVBgYHmViv
+          天安门广场跨年升旗人群
+  [OK ] 07.jpg <- https://aka.doubaocdn.com/s/2UaR6BBOhm
+          升旗仪式现场观众举手机拍摄
+  [OK ] 08.jpg <- https://aka.doubaocdn.com/s/fRbTU3bPYG
+          天安门广场观众挥舞国旗
+==== homework ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/02BpxuUAPK
+          小朋友在贵州省图书馆内读书 陶亮 摄
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/qpLFpUoAkR
+          读者在枣庄城市书店内阅读 洪晓东 摄
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/iIWqoDkHgA
+          读者在上海钟书阁书店内阅读 王冈 摄
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/sOUQM9yvmh
+          重庆南城巴川学校学生课间阅读 陈诚 摄
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/2801K4bTyk
+          读者走进南京锦创书城享受阅读 杜懿 摄
+==== teacher ====
+  [OK ] 01.jpg <- https://aka.doubaocdn.com/s/voWVhegVT3
+          广西何海香老师给学生上课 陆波岸 摄
+  [OK ] 02.jpg <- https://aka.doubaocdn.com/s/LETqC9s5Iy
+          劳国奁老师批改作业 陆波岸 摄
+  [OK ] 03.jpg <- https://aka.doubaocdn.com/s/UEnpN6AzXQ
+          滕永社老师给学生上课 陆波岸 摄
+  [OK ] 04.jpg <- https://aka.doubaocdn.com/s/1rJ0uxcwe1
+          蓝巧春老师辅导学生功课 陆波岸 摄
+  [OK ] 05.jpg <- https://aka.doubaocdn.com/s/HsZzDe28p1
+          谢其鹤老师辅导学生功课 陆波岸 摄

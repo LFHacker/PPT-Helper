@@ -1,0 +1,55 @@
+{
+  "features": [
+    "shapes_per_slide",
+    "skeleton_jaccard",
+    "font_levels",
+    "font_gap_median",
+    "min_body_px",
+    "decor_median",
+    "full_bleed_ratio",
+    "blank_pct",
+    "hue_consistency",
+    "design_errors"
+  ],
+  "weights": [
+    0.3436,
+    -0.9007,
+    -0.0347,
+    0.1827,
+    0.1365,
+    -0.7381,
+    0.0042,
+    -0.0114,
+    1.0088,
+    -1.0884
+  ],
+  "medians": {
+    "shapes_per_slide": 13.0,
+    "skeleton_jaccard": 0.217,
+    "font_levels": 3.0,
+    "font_gap_median": 1.33,
+    "min_body_px": 14.0,
+    "decor_median": 2.0,
+    "full_bleed_ratio": 0.227,
+    "blank_pct": 54.6,
+    "hue_consistency": 95.8,
+    "design_errors": 0.0
+  },
+  "scale": [
+    2.921,
+    0.1183,
+    1.1331,
+    0.5497,
+    3.0712,
+    1.499,
+    0.138,
+    11.1153,
+    10.0977,
+    7.1181
+  ],
+  "bench_name": "B-朋友做的-价值判断和价值选择.pptx",
+  "bench_strength": -0.0701,
+  "n_pairs": 29,
+  "l2": 0.05,
+  "note": "Bradley-Terry 权重 + 训练池的 median/scale；score.py --model 用它对标杆算胜率"
+}

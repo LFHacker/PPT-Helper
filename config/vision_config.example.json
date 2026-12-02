@@ -1,0 +1,5 @@
+{
+  "base_url": "https://your-openai-compatible-endpoint/v1",
+  "api_key": "",
+  "model": "your-vision-model"
+}

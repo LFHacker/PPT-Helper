@@ -1,0 +1,11 @@
+# 产物与缓存：一律不入库（源码才是新项目的资产）
+out/
+*.pptx
+*.pdf
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+*.log

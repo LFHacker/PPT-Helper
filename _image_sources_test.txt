@@ -1,0 +1,7 @@
+测试时间: 2026-09-01 12:36:42.989926
+[FAIL] pixabay      https://pixabay.com/ -> HTTPError: HTTP Error 403: Forbidden
+[FAIL] unsplash     https://unsplash.com/ -> HTTPError: HTTP Error 401: Unauthorized
+[FAIL] pexels       https://www.pexels.com/ -> HTTPError: HTTP Error 403: Forbidden
+[OK ] bing-cn      https://cn.bing.com/images/search?q=%E9%AB%98%E9%93%81 -> HTTP 200
+[OK ] baidu        https://image.baidu.com/ -> HTTP 200
+[FAIL] wikimedia    https://commons.wikimedia.org/ -> URLError: <urlopen error _ssl.c:989: The handshake operation timed out>

@@ -1,0 +1,34 @@
+{
+  "_note": "逻辑层的唯一真源：关系词表、关系→图形映射、各项上限。logicgate.py 读它；技能包与它保持一致。",
+  "relations": {
+    "open": "开场主张：全篇要证明什么（只允许第 1 页与章节页）",
+    "evidence": "证据：用一个事实/数据/案例支撑前面某条主张（必须 ref）",
+    "deepen": "递进：同一主张往深或往细推一层（必须 ref）",
+    "cause": "因果：因为 A 所以 B（必须 ref）",
+    "contrast": "对比：两个对象/方案的差异（必须 ref）",
+    "turn": "转折：推翻或修正前面的说法（必须 ref）",
+    "parallel": "并列：同级要点，不分先后",
+    "example": "举例：给一个具体例子（必须 ref）",
+    "conclude": "收束：回应开场的承诺（只允许最后 3 页）"
+  },
+  "anchor_relations": ["evidence", "deepen", "cause", "contrast", "turn", "example"],
+  "structures": {
+    "cause": { "visuals": ["arrow-chain", "flow", "tree"], "desc": "因果链" },
+    "compare": { "visuals": ["two-column", "table", "balance"], "desc": "对比" },
+    "time": { "visuals": ["timeline", "milestone"], "desc": "时间线" },
+    "hierarchy": { "visuals": ["pyramid", "tree", "nested"], "desc": "层级" },
+    "cycle": { "visuals": ["cycle-ring"], "desc": "循环" },
+    "composition": { "visuals": ["pie", "stack", "matrix"], "desc": "构成" },
+    "progression": { "visuals": ["stair", "funnel", "progress"], "desc": "递进" },
+    "evidence": { "visuals": ["data-card", "quote", "photo-caption"], "desc": "证据" },
+    "list": { "visuals": ["bullet-list", "cards"], "desc": "无关系时的列表" }
+  },
+  "limits": {
+    "pov_chars": 40,
+    "consecutive_parallel": 3,
+    "list_ratio_warn": 0.5,
+    "decoration_per_page": 2,
+    "min_relation_kinds": 3,
+    "conclude_last_pages": 3
+  }
+}

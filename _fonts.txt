@@ -1,0 +1,79 @@
+### fz_kaiti_gbk.ttf
+   nameID=1 plat=1 lang=0x0000  FZKai-Z03
+   nameID=4 plat=1 lang=0x0000  FZKai-Z03
+   nameID=6 plat=1 lang=0x0000  FZKTK--GBK1-0
+   nameID=1 plat=3 lang=0x0409  FZKai-Z03
+   nameID=4 plat=3 lang=0x0409  FZKai-Z03
+   nameID=6 plat=3 lang=0x0409  FZKTK--GBK1-0
+   nameID=1 plat=3 lang=0x0804  方正楷体_GBK
+   nameID=4 plat=3 lang=0x0804  方正楷体_GBK
+   nameID=6 plat=3 lang=0x0804  FZKTK--GBK1-0
+### fz_weibei_gbk.ttf
+   nameID=1 plat=1 lang=0x0000  FZBeiWeiKaiShu-S19
+   nameID=4 plat=1 lang=0x0000  FZBeiWeiKaiShu-S19
+   nameID=6 plat=1 lang=0x0000  FZBWKSK--GBK1-0
+   nameID=1 plat=1 lang=0x0021  方正北魏楷书_GBK
+   nameID=4 plat=1 lang=0x0021  方正北魏楷书_GBK
+   nameID=6 plat=1 lang=0x0021  FZBWKSK--GBK1-0
+   nameID=1 plat=3 lang=0x0409  FZBeiWeiKaiShu-S19
+   nameID=4 plat=3 lang=0x0409  FZBeiWeiKaiShu-S19
+   nameID=6 plat=3 lang=0x0409  FZBWKSK--GBK1-0
+   nameID=1 plat=3 lang=0x0804  方正北魏楷书_GBK
+   nameID=4 plat=3 lang=0x0804  方正北魏楷书_GBK
+   nameID=6 plat=3 lang=0x0804  FZBWKSK--GBK1-0
+### df_weibei_w.ttf
+   nameID=1 plat=1 lang=0x0000  DFPWeiBeiW7-GB
+   nameID=4 plat=1 lang=0x0000  DFPWeiBeiW7-GB
+   nameID=6 plat=1 lang=0x0000  DFPWeiBeiW7
+   nameID=1 plat=1 lang=0x0021  华康魏碑W7(P)
+   nameID=4 plat=1 lang=0x0021  华康魏碑W7(P)
+   nameID=6 plat=1 lang=0x0021  DFPWeiBeiW7
+   nameID=1 plat=3 lang=0x0409  DFPWeiBeiW7-GB
+   nameID=4 plat=3 lang=0x0409  DFPWeiBeiW7-GB
+   nameID=6 plat=3 lang=0x0409  DFPWeiBeiW7
+   nameID=1 plat=3 lang=0x0804  华康魏碑W7(P)
+   nameID=4 plat=3 lang=0x0804  华康魏碑W7(P)
+   nameID=6 plat=3 lang=0x0804  DFPWeiBeiW7
+### df_xingkai_w5.ttf
+   nameID=1 plat=1 lang=0x0000  DFXingKai SC2 W5
+   nameID=4 plat=1 lang=0x0000  DFXingKai SC2 W5
+   nameID=6 plat=1 lang=0x0000  DFXingKaiSC2-W5
+   nameID=1 plat=1 lang=0x0021  华康行楷体 W5
+   nameID=4 plat=1 lang=0x0021  华康行楷体 W5
+   nameID=6 plat=1 lang=0x0021  DFXingKaiSC2-W5
+   nameID=1 plat=3 lang=0x0409  DFXingKai SC2 W5
+   nameID=4 plat=3 lang=0x0409  DFXingKai SC2 W5
+   nameID=6 plat=3 lang=0x0409  DFXingKaiSC2-W5
+   nameID=1 plat=3 lang=0x0804  华康行楷体 W5
+   nameID=4 plat=3 lang=0x0804  华康行楷体 W5
+   nameID=6 plat=3 lang=0x0804  DFXingKaiSC2-W5
+### st_xinwei.ttf
+   nameID=1 plat=1 lang=0x0000  STXinwei
+   nameID=4 plat=1 lang=0x0000  STXinwei
+   nameID=6 plat=1 lang=0x0000  STXinwei
+   nameID=1 plat=3 lang=0x0409  STXinwei
+   nameID=4 plat=3 lang=0x0409  STXinwei
+   nameID=6 plat=3 lang=0x0409  STXinwei
+   nameID=1 plat=3 lang=0x0804  华文新魏
+   nameID=4 plat=3 lang=0x0804  华文新魏
+   nameID=6 plat=3 lang=0x0804  ＳＴＸｉｎｗｅｉ
+### st_xingkai.ttf
+   nameID=1 plat=1 lang=0x0000  STXingkai
+   nameID=4 plat=1 lang=0x0000  STXingkai
+   nameID=6 plat=1 lang=0x0000  STXingkai
+   nameID=1 plat=3 lang=0x0409  STXingkai
+   nameID=4 plat=3 lang=0x0409  STXingkai
+   nameID=6 plat=3 lang=0x0409  STXingkai
+   nameID=1 plat=3 lang=0x0804  华文行楷
+   nameID=4 plat=3 lang=0x0804  华文行楷
+   nameID=6 plat=3 lang=0x0804  ＳＴＸｉｎｇｋａｉ
+### simfang.ttf
+   nameID=1 plat=1 lang=0x0000  FangSong
+   nameID=4 plat=1 lang=0x0000  FangSong
+   nameID=6 plat=1 lang=0x0000  FangSong
+   nameID=1 plat=3 lang=0x0409  FangSong
+   nameID=4 plat=3 lang=0x0409  FangSong
+   nameID=6 plat=3 lang=0x0409  FangSong
+   nameID=1 plat=3 lang=0x0804  仿宋
+   nameID=4 plat=3 lang=0x0804  仿宋
+   nameID=6 plat=3 lang=0x0804  仿宋

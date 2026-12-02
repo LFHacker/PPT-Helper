@@ -46,7 +46,9 @@ debug/_build/
 new/out/
 new/inputs/
 new/.venv/
+.venv/
 projects/
+project/
 work*/
 skills/
 docs/skills/
@@ -57,6 +59,7 @@ console/
 legacy/
 dataset/
 training/
+continuous_training/
 imagelab/
 out/
 cmp*/
@@ -69,6 +72,15 @@ _intake/
 _tpl/
 _tpl_new/
 _srv/
+_archive/
+web_output/
+.tmp_v2/
+.mail_attach/
+.idea/
+new/fonts/
+
+# 学生作品的解析产物（含真实姓名与作品图）
+ppt-parser/
 
 # 根目录成品与素材（单文件常超 100 MB）
 /*.pptx

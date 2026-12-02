@@ -1,0 +1,72 @@
+==== lanzhou_airport | 关键词: 兰州中川国际机场 航站楼 | 候选 29 条 ====
+  01.jpg <- http://5b0988e595225.cdn.sohucs.com/images/20200303/fed206c9157843fc87509a550452ae33.jpeg
+  02.jpg <- https://res.klook.com/image/upload/fl_lossy.progressive,q_60/Mobile/City/jt7ohxjuwawusrzop1xe.jpg
+  03.jpg <- http://e0.ifengimg.com/01/2019/0131/255E48B543CADD54D3CFEDA9155DE486FAADCE9F_size1104_w1080_h599.png
+  04.jpg <- https://n.sinaimg.cn/sinacn14/310/w1600h1110/20180819/fcd9-hhxaafy5846466.jpg
+  06.jpg <- https://pic2.zhimg.com/v2-4efa2846ebc3575d728393a9dc69644d_r.jpg
+  07.jpg <- https://materials.cdn.bcebos.com/images/12785062/89aae19f2db89e87bc0651e4d3da7ea4.jpeg
+==== quality | 关键词: 中国 现代化 城市 天际线 | 候选 31 条 ====
+  01.jpg <- https://www.cnis.ac.cn/zt/sjbzr/sjbzrhd/202410/W020241012346021638477.jpg
+  03.jpg <- https://pic1.zhimg.com/v2-7f7a558b41c6f90e71c7309cb22185ab_r.jpg
+  04.jpg <- http://pic.616pic.com/ys_bnew_img/00/08/32/3IX95knMYs.jpg
+  05.jpg <- http://wenhui.whb.cn/u/cms/www/202305/05182234qu4y.jpg
+  06.jpg <- https://boot-img.xuexi.cn/image/1005/process/ad5e0fa2a0584f0e9d71851f7af5ba77.jpg
+  07.jpg <- http://wenhui.whb.cn/u/cms/www/202201/02112601b8va.png
+==== innovation | 关键词: 科技创新 中国 科技园 | 候选 16 条 ====
+  01.jpg <- https://pic.nximg.cn/file/20191025/25787646_153939362085_2.jpg
+  02.jpg <- https://pic.nximg.cn/file/20201118/8536011_140342705081_2.jpg
+  03.jpg <- https://pic.nximg.cn/file/20230209/29871437_153747177108_2.jpg
+  04.jpg <- https://pic.nximg.cn/20090703/1072520_082158014_2.jpg
+  05.jpg <- https://pic.nximg.cn/file/20220625/28385999_134547975102_2.jpg
+  06.jpg <- https://pic.nximg.cn/file/20211215/32497173_105246166103_2.jpg
+==== coordination | 关键词: 京津冀 城市群 区域协调发展 | 候选 1 条 ====
+  01.jpg <- https://c-ssl.dtstatic.com/uploads/blog/202206/30/20220630130027_437c4.thumb.1000_0.jpg
+==== green | 关键词: 绿水青山 中国 生态 | 候选 13 条 ====
+  01.jpg <- http://pic.616pic.com/ys_bnew_img/00/19/82/LJ6nrlGCjN.jpg
+  02.jpg <- https://pic.nximg.cn/file/20230519/34708118_135431304107_2.jpg
+  03.jpg <- https://preview.qiantucdn.com/58pic/70/78/02/75R58PICKtrc8n5bSqktw_origin_PIC2018.jpg!w1024_new_small_1
+  04.jpg <- https://pic.nximg.cn/20120221/9083982_154047928000_2.jpg
+  05.jpg <- http://news.cjn.cn/zjjjdpd/yw_20048/202209/W020220914696272453102.jpg
+  07.jpg <- https://pic.nximg.cn/file/20230519/34708118_135427755100_2.jpg
+==== open | 关键词: 中国 港口 集装箱 码头 | 候选 31 条 ====
+  01.jpg <- https://www.cnis.ac.cn/zt/sjbzr/sjbzrhd/202410/W020241012346021638477.jpg
+  03.jpg <- https://pic1.zhimg.com/v2-7f7a558b41c6f90e71c7309cb22185ab_r.jpg
+  04.jpg <- http://pic.616pic.com/ys_bnew_img/00/08/32/3IX95knMYs.jpg
+  05.jpg <- http://wenhui.whb.cn/u/cms/www/202305/05182234qu4y.jpg
+  06.jpg <- https://boot-img.xuexi.cn/image/1005/process/ad5e0fa2a0584f0e9d71851f7af5ba77.jpg
+  07.jpg <- http://wenhui.whb.cn/u/cms/www/202201/02112601b8va.png
+==== share | 关键词: 中国 人民 幸福 民生 | 候选 31 条 ====
+  01.jpg <- https://www.cnis.ac.cn/zt/sjbzr/sjbzrhd/202410/W020241012346021638477.jpg
+  03.jpg <- https://pic1.zhimg.com/v2-7f7a558b41c6f90e71c7309cb22185ab_r.jpg
+  04.jpg <- http://pic.616pic.com/ys_bnew_img/00/08/32/3IX95knMYs.jpg
+  05.jpg <- http://wenhui.whb.cn/u/cms/www/202305/05182234qu4y.jpg
+  06.jpg <- https://boot-img.xuexi.cn/image/1005/process/ad5e0fa2a0584f0e9d71851f7af5ba77.jpg
+  07.jpg <- http://wenhui.whb.cn/u/cms/www/202201/02112601b8va.png
+==== case | 关键词: 学生 小组合作 讨论 课堂 | 候选 14 条 ====
+  01.jpg <- https://img-s.msn.cn/tenant/amp/entityid/AA2bi0RZ.img?w=630&amp;h=473&amp;m=6
+  02.jpg <- https://www.weibomn.com/images/image/20231108/f35ebfa0cf59a0ff3de0dff5f77a4b5e.jpg
+  03.jpg <- https://n.sinaimg.cn/spider20260831/200/w1080h720/20260831/19a9-d9c069ebaaf5504123cc88495169cd94.jpg
+  05.jpg <- https://img2.utuku.imgcdc.com/650x0/news/20260826/e9baae57-3064-4f3e-84ed-76aee5e1fc0c.jpg
+  06.jpg <- https://www.yuwenmi.com/uploads/00/d0a1d1a7c9fa05_5fbf7f1a6ffca.jpg
+  07.jpg <- https://www.aiyangedu.com/uploads/00/l/d1a7c9fa5_2.jpg
+==== classroom | 关键词: 学生 课堂 汇报 演讲 | 候选 14 条 ====
+  01.jpg <- https://img-s.msn.cn/tenant/amp/entityid/AA2bi0RZ.img?w=630&amp;h=473&amp;m=6
+  02.jpg <- https://www.weibomn.com/images/image/20231108/f35ebfa0cf59a0ff3de0dff5f77a4b5e.jpg
+  03.jpg <- https://n.sinaimg.cn/spider20260831/200/w1080h720/20260831/19a9-d9c069ebaaf5504123cc88495169cd94.jpg
+  05.jpg <- https://img2.utuku.imgcdc.com/650x0/news/20260826/e9baae57-3064-4f3e-84ed-76aee5e1fc0c.jpg
+  06.jpg <- https://www.yuwenmi.com/uploads/00/d0a1d1a7c9fa05_5fbf7f1a6ffca.jpg
+  07.jpg <- https://www.aiyangedu.com/uploads/00/l/d1a7c9fa5_2.jpg
+==== vision | 关键词: 中国青年 奋斗 梦想 | 候选 31 条 ====
+  01.jpg <- https://www.cnis.ac.cn/zt/sjbzr/sjbzrhd/202410/W020241012346021638477.jpg
+  03.jpg <- https://pic1.zhimg.com/v2-7f7a558b41c6f90e71c7309cb22185ab_r.jpg
+  04.jpg <- http://pic.616pic.com/ys_bnew_img/00/08/32/3IX95knMYs.jpg
+  05.jpg <- http://wenhui.whb.cn/u/cms/www/202305/05182234qu4y.jpg
+  06.jpg <- https://boot-img.xuexi.cn/image/1005/process/ad5e0fa2a0584f0e9d71851f7af5ba77.jpg
+  07.jpg <- http://wenhui.whb.cn/u/cms/www/202201/02112601b8va.png
+==== homework | 关键词: 学生 课后 自主学习 阅读 | 候选 14 条 ====
+  01.jpg <- https://img-s.msn.cn/tenant/amp/entityid/AA2bi0RZ.img?w=630&amp;h=473&amp;m=6
+  02.jpg <- https://www.weibomn.com/images/image/20231108/f35ebfa0cf59a0ff3de0dff5f77a4b5e.jpg
+  03.jpg <- https://n.sinaimg.cn/spider20260831/200/w1080h720/20260831/19a9-d9c069ebaaf5504123cc88495169cd94.jpg
+  05.jpg <- https://img2.utuku.imgcdc.com/650x0/news/20260826/e9baae57-3064-4f3e-84ed-76aee5e1fc0c.jpg
+  06.jpg <- https://www.yuwenmi.com/uploads/00/d0a1d1a7c9fa05_5fbf7f1a6ffca.jpg
+  07.jpg <- https://www.aiyangedu.com/uploads/00/l/d1a7c9fa5_2.jpg

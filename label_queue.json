@@ -1,0 +1,55 @@
+{
+  "model_used": false,
+  "items": [
+    {
+      "a": "B-朋友做的-价值判断和价值选择.pptx",
+      "b": "工匠精神说课_16页_v3.pptx",
+      "uncertainty": 0.8282,
+      "a_score": 100.0,
+      "b_score": 100.0,
+      "a_tier": 5,
+      "b_tier": 4,
+      "why": "规则分差 0.0（差距越小越值得问）"
+    },
+    {
+      "a": "持之以恒推进全面从严治党_临夏州教育局思政课.pptx",
+      "b": "C1-张超-工匠精神.pptx",
+      "uncertainty": 0.8026,
+      "a_score": 80.1,
+      "b_score": 79.6,
+      "a_tier": 3,
+      "b_tier": 3,
+      "why": "规则分差 0.5（差距越小越值得问）"
+    },
+    {
+      "a": "工匠精神说课_16页.pptx",
+      "b": "v3_degraded.pptx",
+      "uncertainty": 0.7186,
+      "a_score": 60.0,
+      "b_score": 60.0,
+      "a_tier": 2,
+      "b_tier": 1,
+      "why": "规则分差 0.0（差距越小越值得问）"
+    },
+    {
+      "a": "标杆院系验收汇报_西北师大物电学院党委.pptx",
+      "b": "工匠精神说课_16页.pptx",
+      "uncertainty": 0.7,
+      "a_score": 60.0,
+      "b_score": 60.0,
+      "a_tier": 4,
+      "b_tier": 2,
+      "why": "规则分差 0.0（差距越小越值得问）"
+    },
+    {
+      "a": "标杆院系验收汇报_西北师大物电学院党委.pptx",
+      "b": "v3_degraded.pptx",
+      "uncertainty": 0.7,
+      "a_score": 60.0,
+      "b_score": 60.0,
+      "a_tier": 4,
+      "b_tier": 1,
+      "why": "规则分差 0.0（差距越小越值得问）"
+    }
+  ]
+}
