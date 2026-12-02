@@ -29,7 +29,7 @@ import sys
 from pathlib import Path
 
 from pptx import Presentation
-from pptx.enum.shapes import MSO_SHAPE_TYPE
+from pptx.enum.shapes import MSO_SHAPE_TYPE, PP_PLACEHOLDER
 
 HERE = Path(__file__).resolve().parent
 PARAMS = HERE / "design_params.json"
@@ -743,36 +743,112 @@ def palette_count(deck: Path, limit: int = 3) -> list[dict]:
     return []
 
 
-# ── DC-17 / DC-18：标题必须是"概括短语"，且与正文分层（2026-12-01 实测补）
-# 起因：AI 把结论句当标题（"座谈会是整风运动的必然要求"），
-# 又把"标题：正文"粘成一个段落（"文艺工作者云集延安：抗战爆发后……"），
-# 结果是标题不概括、正文没展开，整页读起来没有层级。
-_JUDGE_WORDS = ("是", "应", "要", "必须", "表明", "说明", "体现", "意味着", "要求", "需要", "在于")
+# ── DC-19 / DC-20：标题位置不许放叙述句（2026-12-02 实测重写）
+#
+# 起因：用户报「AI 做的 PPT，材料里的内容直接放在标题位置」。
+# 旧实现是 2026-12-01 加的 DC-17/DC-18（标题写成整句 / 标题与正文粘一段），
+# 2026-12-02 在 3 份人类稿（明天汇报 31 页、标杆A 26 页、标杆B 22 页）上实测后全部废弃：
+#
+#   旧判据                 人类稿         AI 稿      结论
+#   DC-17 句末标点          5 次           0 次      方向反了（人类引用原文会加句号）
+#   DC-17 判断词白名单      3 次（全误报） 0 次      含「要」「是」的合格标题被误杀
+#   DC-18 冒号后长内容      49 次（全误报）15 次     冒号小标题是标杆核心版式
+#   新 DC-17 长度上限       40 字仍有案例   26 字     完全重叠，长度不可分
+#
+# 站得住的两条来自「加粗短块 = 标题层」这个实测规律
+# （人类稿：加粗层是标题、正文条目不粗；AI 稿：把正文句塞进了加粗层）：
+#
+#   判据                          人类 552 条    AI 90 条
+#   加粗块带完成体「了」            0 条           6 条（6.7%）
+#   加粗块带口语推进连接            0 条           1 条
+#
+# 注意编号：DC-17 已被 leftovers.py（遗留模板文字）占用，
+# DC-18 已被 tplfidelity.py（模板保真）占用，本模块过去占用这两个编号是冲突，一并改掉。
+LE_INSIDE = ("为了", "除了", "了解", "了不起", "了结", "受不了", "罢了",
+             "饿了么", "明了", "明了", "罢了", "为了")
+# 口语推进连接：人类标题从不这么写，实测 0/552
+CONNECT_WORDS = ("也随之", "于是", "就得", "也就", "反而", "才行", "才好")
+# 候选上限：超过 30 字的块按正文处理——人类会把正文段落加粗（标杆A 有 33~40 字的加粗正文）
+TITLE_CAND_MAX = 30
+TITLE_PH_TYPES = {PP_PLACEHOLDER.TITLE, PP_PLACEHOLDER.CENTER_TITLE,
+                  PP_PLACEHOLDER.VERTICAL_TITLE}
+TITLE_NAME_HINT = ("标题", "title")
 
 
-def _paragraphs_with_size(slide):
-    out = []
-    def walk(shapes):
-        for s in shapes:
-            try:
-                if s.shape_type == 6:
-                    yield from walk(s.shapes); continue
-            except Exception:
-                pass
-            yield s
-    for sh in walk(slide.shapes):
+def _walk_shapes(shapes):
+    for sh in shapes:
+        try:
+            if sh.shape_type == MSO_SHAPE_TYPE.GROUP:
+                yield from _walk_shapes(sh.shapes)
+                continue
+        except Exception:
+            pass
+        yield sh
+
+
+def _para_text(para) -> str:
+    return "".join(r.text for r in para.runs).strip()
+
+
+def _norm_text(text: str) -> str:
+    return "".join(ch for ch in text if ch.strip())
+
+
+def _has_completion_le(text: str) -> bool:
+    """带完成体「了」。排除「为了/了解/饿了么」这类词内的「了」。"""
+    if "了" not in text:
+        return False
+    s = text
+    for word in LE_INSIDE:
+        s = s.replace(word, "")
+    return "了" in s
+
+
+def title_blocks(slide) -> list[tuple[str, str]]:
+    """被当作标题层排版的短块，返回 [(净文本, 来源)]。
+
+    三档来源，任一命中即算（顺序即优先级，用于报告来源）：
+      1. 占位符角色 TITLE / CENTER_TITLE
+      2. 形状名含「标题 / title」
+      3. 段落加粗
+    纯数字、单字、模板残留（「单击此处添加标题」这类）不算。
+    """
+    out: list[tuple[str, str]] = []
+    for sh in _walk_shapes(slide.shapes):
         if not getattr(sh, "has_text_frame", False):
             continue
+        try:
+            by_ph = bool(sh.is_placeholder and sh.placeholder_format.type in TITLE_PH_TYPES)
+        except Exception:
+            by_ph = False
+        by_name = any(h.lower() in str(sh.name or "").lower() for h in TITLE_NAME_HINT)
         for para in sh.text_frame.paragraphs:
-            txt = "".join(r.text for r in para.runs).strip()
-            if not txt:
+            text = _norm_text(_para_text(para))
+            if not text or len(text) > TITLE_CAND_MAX:
                 continue
-            size = 0.0
-            for r in para.runs:
-                if r.font.size:
-                    size = max(size, r.font.size.pt)
-            out.append((size, txt))
+            if any(r in text for r in RESIDUE_HINTS):
+                continue
+            if _is_numberish(text):
+                continue
+            bold = any(r.font.bold for r in para.runs)
+            if by_ph:
+                out.append((text, "占位符"))
+            elif by_name:
+                out.append((text, "形状名"))
+            elif bold:
+                out.append((text, "加粗"))
     return out
+
+
+# 模板自带的占位提示语，不算标题（实测明天汇报 P03 有「单机添加」「标题文本内容」）
+RESIDUE_HINTS = ("单机添加", "标题文本内容", "单击此处", "点击此处", "在此输入", "Lorem")
+
+
+def _is_numberish(text: str) -> bool:
+    """纯数字 / 纯符号 / 单字标签不当标题。"""
+    if len(text) <= 1:
+        return True
+    return all(not ch.isalnum() for ch in text) or text.isdigit()
 
 
 def headline_rules(deck: Path) -> list[dict]:
@@ -782,41 +858,21 @@ def headline_rules(deck: Path) -> list[dict]:
     except Exception:
         return findings
     for i, slide in enumerate(prs.slides, 1):
-        rows = _paragraphs_with_size(slide)
-        if not rows:
-            continue
-        top = max(sz for sz, _ in rows)
-        if top < 18:                      # 没有明显的标题层，不判
-            continue
-        for sz, txt in rows:
-            # 标题层 = 接近最大字号的那几档（22 页标题 + 20 小标题都算）
-            if sz < max(18.0, top - 4.0):
-                continue
-            if len(txt) > 20:             # 长度另由 contentgate 管
-                continue
-            if txt.rstrip().endswith(("。", "！", "？", "...", "…")):
+        for text, source in title_blocks(slide):
+            if _has_completion_le(text):
                 findings.append({
-                    "code": "DC-17", "level": "error", "page": i,
-                    "message": f"标题写成整句：「{txt}」",
-                    "fix": "标题只放概括（名词性短语，6~12 字，不带句号）；这句结论放到正文第一句",
+                    "code": "DC-19", "level": "warn", "page": i,
+                    "message": f"标题位出现叙述句（{source}，带完成体「了」）：「{text[:24]}」",
+                    "fix": ("标题只放概括（名词短语或动宾短语）；这句是叙述，移到正文第一句。"
+                            "若整句是引文（如党史标准表述），保留并在此页备注说明来源"),
                 })
-                continue
-            if len(txt) >= 10 and any(w in txt for w in _JUDGE_WORDS):
+            hits = [w for w in CONNECT_WORDS if w in text]
+            if hits:
                 findings.append({
-                    "code": "DC-17", "level": "warn", "page": i,
-                    "message": f"标题像是结论句：「{txt}」",
-                    "fix": "改成名词性短语（如「整风运动的必然要求」）；判断句留给正文",
+                    "code": "DC-20", "level": "error", "page": i,
+                    "message": f"标题位带口语推进连接（{source}，{hits[0]}）：「{text[:24]}」",
+                    "fix": "材料原句被放到了标题位。把整句移到正文，标题重写成概括这页的短语",
                 })
-        # DC-18：标题与正文粘在同一段（不限字号，正文层最常见）
-        for sz, txt in rows:
-            if "：" in txt or ":" in txt:
-                after = txt.split("：")[-1].split(":")[-1]
-                if len(after) >= 12:
-                    findings.append({
-                        "code": "DC-18", "level": "warn", "page": i,
-                        "message": f"标题与正文粘在一段：「{txt[:18]}…」",
-                        "fix": "拆成两 run：小标题加粗换色 + 正文常规；或用模板里的小标题框",
-                    })
     return findings
 
 

@@ -119,6 +119,10 @@ FIX_HINTS: dict[str, str] = {
     "DC-02": "正文提到 14pt 以上；放不下就减字或拆页，不要缩字",
     "DC-03": "加一个可复用的装饰母题（细线/笔触/角标），每页 1~3 处、位置固定",
     "DC-04": "每 4~5 页放一张满版图做节奏（10~35% 的页面）",
+    # 标题层（designcheck，2026-12-02 实测重写；DC-17/DC-18 编号已被 leftovers/tplfidelity 占用）
+    "DC-19": "标题位那句是叙述句（带「了」）：整句移到正文第一句，标题重写成概括这页的短语；"
+             "若整句是引文（党史标准表述等），保留并在该页备注写清来源",
+    "DC-20": "材料原句占了标题位：整句移到正文，标题重写成名词短语或动宾短语（如「服务的对象：四种人」）",
     # 去 AI 味（ai_smell 像素通道）
     "留白率": "留白 30% → 目标 45~60%：删装饰块、缩正文、加大边距（不是缩字号）",
     "强彩饱和度": "把主色换成降饱和档（S 100 → 55~70）；纯红/纯蓝是最典型的 AI 色",
@@ -294,8 +298,32 @@ def fix_for(code: str, message: str) -> str:
 
 # ---------------------------------------------------------------- 汇总
 
+def pick_deck(project: Path) -> Path | None:
+    """选「成稿」：优先 out/ 下的、排掉看着像模板的，最后才比大小。
+
+    踩过的坑（2026-12-02）：work41 目录里 `模板.pptx` 21.31 MB 比成品
+    `out/延安文艺座谈会.pptx` 21.05 MB 还大，原实现按 size 倒序取第一个，
+    于是 designcheck / ai_smell 全程查的是**模板**，门禁一片绿，
+    而真正成品上的 DC-20（标题位放材料原句）根本没被看见。
+    模板与成品同目录是本项目的常态，所以这条必须按语义排，不能按大小排。
+    """
+    cands = [p for p in [*project.glob("out/*.pptx"), *project.glob("out/**/*.pptx"),
+                         *project.glob("*.pptx")] if p.is_file()]
+    if not cands:
+        return None
+    TEMPLATE_HINTS = ("模板", "母版", "template", "tpl")
+
+    def rank(p: Path) -> tuple:
+        name = p.name.lower()
+        is_template = any(h in name for h in TEMPLATE_HINTS)
+        in_out = "out" in p.parts
+        # 非模板 > 在 out/ 里 > 体积大
+        return (not is_template, in_out, p.stat().st_size)
+
+    return max(cands, key=rank)
+
+
 def collect(project: Path) -> tuple[list[Ticket], dict[str, int]]:
-    """跑所有能跑的门禁，返回返工项与各门禁的 exit code。"""
     tickets: list[Ticket] = []
     codes: dict[str, int] = {}
 
@@ -366,9 +394,8 @@ def collect(project: Path) -> tuple[list[Ticket], dict[str, int]]:
             tickets.append(Ticket("image", level, code_name, slide, message,
                                   fix_for(code_name, message), ACCEPT_CMDS["image"]))
 
-    decks = sorted([*project.glob("*.pptx"), *project.glob("out/*.pptx"),
-                    *project.glob("out/**/*.pptx")],
-                   key=lambda p: p.stat().st_size, reverse=True)
+    deck = pick_deck(project)
+    decks = [deck] if deck else []
     if decks:
         code, text = run_gate("ai_smell", ["report", str(decks[0])])
         codes["aismell"] = code
