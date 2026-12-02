@@ -93,3 +93,8 @@ ppt-parser/
 docs/research/**/renders*/
 docs/research/**/*.png
 docs/research/**/*.jpg
+
+# 根目录调试残留（一次性探针脚本、抓取结果、临时报告）
+/_*
+# 本地服务配置二维码
+lark_*_qr.png
