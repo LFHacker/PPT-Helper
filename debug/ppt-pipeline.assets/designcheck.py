@@ -743,6 +743,83 @@ def palette_count(deck: Path, limit: int = 3) -> list[dict]:
     return []
 
 
+# ── DC-17 / DC-18：标题必须是"概括短语"，且与正文分层（2026-12-01 实测补）
+# 起因：AI 把结论句当标题（"座谈会是整风运动的必然要求"），
+# 又把"标题：正文"粘成一个段落（"文艺工作者云集延安：抗战爆发后……"），
+# 结果是标题不概括、正文没展开，整页读起来没有层级。
+_JUDGE_WORDS = ("是", "应", "要", "必须", "表明", "说明", "体现", "意味着", "要求", "需要", "在于")
+
+
+def _paragraphs_with_size(slide):
+    out = []
+    def walk(shapes):
+        for s in shapes:
+            try:
+                if s.shape_type == 6:
+                    yield from walk(s.shapes); continue
+            except Exception:
+                pass
+            yield s
+    for sh in walk(slide.shapes):
+        if not getattr(sh, "has_text_frame", False):
+            continue
+        for para in sh.text_frame.paragraphs:
+            txt = "".join(r.text for r in para.runs).strip()
+            if not txt:
+                continue
+            size = 0.0
+            for r in para.runs:
+                if r.font.size:
+                    size = max(size, r.font.size.pt)
+            out.append((size, txt))
+    return out
+
+
+def headline_rules(deck: Path) -> list[dict]:
+    findings: list[dict] = []
+    try:
+        prs = Presentation(str(deck))
+    except Exception:
+        return findings
+    for i, slide in enumerate(prs.slides, 1):
+        rows = _paragraphs_with_size(slide)
+        if not rows:
+            continue
+        top = max(sz for sz, _ in rows)
+        if top < 18:                      # 没有明显的标题层，不判
+            continue
+        for sz, txt in rows:
+            # 标题层 = 接近最大字号的那几档（22 页标题 + 20 小标题都算）
+            if sz < max(18.0, top - 4.0):
+                continue
+            if len(txt) > 20:             # 长度另由 contentgate 管
+                continue
+            if txt.rstrip().endswith(("。", "！", "？", "...", "…")):
+                findings.append({
+                    "code": "DC-17", "level": "error", "page": i,
+                    "message": f"标题写成整句：「{txt}」",
+                    "fix": "标题只放概括（名词性短语，6~12 字，不带句号）；这句结论放到正文第一句",
+                })
+                continue
+            if len(txt) >= 10 and any(w in txt for w in _JUDGE_WORDS):
+                findings.append({
+                    "code": "DC-17", "level": "warn", "page": i,
+                    "message": f"标题像是结论句：「{txt}」",
+                    "fix": "改成名词性短语（如「整风运动的必然要求」）；判断句留给正文",
+                })
+        # DC-18：标题与正文粘在同一段（不限字号，正文层最常见）
+        for sz, txt in rows:
+            if "：" in txt or ":" in txt:
+                after = txt.split("：")[-1].split(":")[-1]
+                if len(after) >= 12:
+                    findings.append({
+                        "code": "DC-18", "level": "warn", "page": i,
+                        "message": f"标题与正文粘在一段：「{txt[:18]}…」",
+                        "fix": "拆成两 run：小标题加粗换色 + 正文常规；或用模板里的小标题框",
+                    })
+    return findings
+
+
 def check(deck: Path, params: dict) -> list[dict]:
     data = scan(deck)
     pages = data["pages"]
@@ -790,6 +867,7 @@ def check(deck: Path, params: dict) -> list[dict]:
     findings.extend(text_image_layout(deck))
     findings.extend(font_tier_rules(deck))
     findings.extend(palette_count(deck))
+    findings.extend(headline_rules(deck))
     # DC-09c 暂不接入门禁：取色不可靠（主题色/继承色取不到 → 退化成白字），
     # 在标杆 B 的 P2/P7/P12（洗白照片+橙字）上算出 1.3:1，与肉眼不符。
     # 诊断入口：designcheck.py contrast <deck>（只报告，不判错）

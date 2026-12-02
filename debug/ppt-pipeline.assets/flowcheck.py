@@ -404,10 +404,34 @@ def gate_delivery(root: Path, spec: dict) -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
+HERE = Path(__file__).resolve().parent
+
+
+def gate_imageproc(root: Path, spec: dict) -> tuple[list[str], list[str]]:
+    """图片处理关：把 imageproc.py 的判定接进主流程。
+
+    只在项目已经有 images_plan.json 或 images/ 目录时才卡（没图的纯文字项目不该被拦）；
+    但一旦要放图，就必须是"搜集→视觉核对→读文档→处理→过门禁"这条路。
+    """
+    import importlib.util
+    plan = root / "images_plan.json"
+    imgs = root / "images"
+    if not plan.is_file() and not imgs.is_dir():
+        return [], []
+    spec = importlib.util.spec_from_file_location("imageproc_mod", HERE / "imageproc.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)                      # type: ignore[union-attr]
+    err, warn, n = mod.check(root)
+    if err:
+        return err, warn
+    return [], warn + [f"图片处理记录 {n} 条，全部合规"]
+
+
 STAGES = {
     "env": ("环境关", lambda root, spec: gate_env(root)),
     "requirement": ("需求关", lambda root, spec: gate_requirement(spec)),
     "materials": ("材料关", lambda root, spec: gate_materials(root, spec)),
+    "imageproc": ("图片处理关", gate_imageproc),
     "delivery": ("交付关", lambda root, spec: gate_delivery(root, spec)),
 }
 
@@ -416,9 +440,11 @@ def cmd_check(args: argparse.Namespace) -> int:
     root = Path(args.dir)
     if not root.is_dir():
         raise FlowError(f"目录不存在：{root}")
-    stages = [args.stage] if args.stage else ["env", "requirement", "materials"]
+    stages = [args.stage] if args.stage else ["env", "requirement", "materials", "imageproc"]
     # 环境关是第 1 步：那时还没有 02-需求规格.json（第 3 步才写），不能拿它卡住
-    spec = load_spec(root) if any(s != "env" for s in stages) else {}
+    # 只有需求/材料/交付关才依赖 02-需求规格.json；环境关和图片处理关不该被它卡住
+    need_spec = any(s in ("requirement", "materials", "delivery") for s in stages)
+    spec = load_spec(root) if need_spec else {}
     failed = False
     for stage in stages:
         label, fn = STAGES[stage]

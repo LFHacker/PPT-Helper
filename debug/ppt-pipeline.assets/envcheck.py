@@ -138,10 +138,11 @@ DEPS_REQUIRED = (
     ("PIL", "Pillow"),          # 8 个脚本
     ("numpy", "numpy"),         # ai_smell.py 像素判据
     ("docx", "python-docx"),    # contentgate.py 读 .docx 材料
+    ("cv2", "opencv-python"),   # imagetool.py：抠图/透视/修补/CLAHE 全靠它（v3.7 起）
+    ("lxml", "lxml"),           # effects.py 写 a:effectLst（v3.7 起；装 python-pptx 通常带上）
 )
 DEPS_OPTIONAL = (
     ("fontTools", "fonttools"),  # fonttool.py 解析 name 表；缺了走标准库降级
-    ("lxml", "lxml"),            # fontembed.py flatten；装 python-pptx 通常会带上
     ("yaml", "PyYAML"),          # 目前无脚本使用，仅保底
 )
 
@@ -167,7 +168,7 @@ def check_deps() -> dict:
                     + "（或 python -m pip install " + " ".join(missing) + "）")
     tail = f"；可选未装：{'、'.join(soft)}" if soft else ""
     return item("python_deps", "Python 依赖", True,
-                "python-pptx / Pillow / numpy / python-docx 齐全" + tail)
+                "python-pptx / Pillow / numpy / python-docx / opencv / lxml 齐全" + tail)
 
 
 def check_fonts() -> dict:

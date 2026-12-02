@@ -11,8 +11,9 @@ python-pptx>=0.6.21
 Pillow>=9.0
 numpy>=1.24
 python-docx>=1.1
+opencv-python>=4.8        # 图片处理：抠图/透视拉正/修补/局部对比（v3.7 起必需）
 
 # 可选 —— 缺了会自动降级，不拦门禁：
 #   fonttools   fonttool.py 解析 TTF name 表的兜底（缺了走标准库）
-#   lxml        fontembed.py flatten 转图（装 python-pptx 通常已带上）
+#   lxml        **v3.7 起升为必需**：effects.py 写原生形状效果要用（装 python-pptx 通常已带上）
 #   PyYAML      目前没有脚本使用，仅保底
