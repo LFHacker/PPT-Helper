@@ -1,0 +1,39 @@
+﻿{
+  "human_false_positive_blocking": 0,
+  "human_hits_advisory": 6,
+  "block_hit": 13,
+  "block_total": 13,
+  "adv_hit": 10,
+  "adv_total": 10,
+  "ai_decks": [
+    {
+      "name": "延安文艺座谈会.pptx",
+      "chars": 391,
+      "blocking": 0,
+      "advisory": 0,
+      "hits": []
+    },
+    {
+      "name": "测试-白衣秉丹心.pptx",
+      "chars": 1999,
+      "blocking": 0,
+      "advisory": 0,
+      "hits": []
+    },
+    {
+      "name": "班会破冰-图区规则版_v4效果随图缩放.pptx",
+      "chars": 1187,
+      "blocking": 0,
+      "advisory": 0,
+      "hits": []
+    },
+    {
+      "name": "deck.pptx",
+      "chars": 3174,
+      "blocking": 0,
+      "advisory": 0,
+      "hits": []
+    }
+  ],
+  "verdict": true
+}

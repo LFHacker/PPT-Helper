@@ -18,3 +18,66 @@ desktop.ini
 # 本机运行态（自更新标记、本地回执等），不入库
 debug/00-自更新.json
 debug/la/
+
+# ────────────────────────────────────────────────────────────────
+# 2026-12-02：改为「只备代码与文档」，大件不进 git
+#
+# 整个开发目录 29.6 GB / 61347 文件，其中 26 个文件超过 GitHub 单文件
+# 100MB 硬限制（最大 183.7MB），原样上传不可行。
+# 恢复开发所需（脚本/说明/规则表/测试/探针）不足 10 MB。
+#
+# 另有两个原因让大件必须走别处：
+#   1) fonts/ 有商业字体（方正楷体_GBK、方正北魏楷书_GBK、华康魏碑W7、
+#      华康行楷体W5、华文新魏、华文行楷、仿宋_GB2312），公开仓库分发有版权风险；
+#   2) skill-package/ 的类型包文件名与页面图带学生真实姓名。
+# 这两样恢复时要另外取，见 docs/备份与恢复.md。
+# ────────────────────────────────────────────────────────────────
+
+# 商业字体：117 MB
+debug/ppt-pipeline.assets/fonts/
+
+# 类型包：25 MB，含学生姓名与作品图
+debug/ppt-pipeline.assets/skill-package/
+
+# 构建产物
+debug/_build/
+
+# 产出物与素材（合计约 29 GB，不属于开发代码）
+new/out/
+new/inputs/
+new/.venv/
+projects/
+work*/
+skills/
+docs/skills/
+runTest/
+_fromD_conflicts/
+ppt/
+console/
+legacy/
+dataset/
+training/
+imagelab/
+out/
+cmp*/
+aesthetic_audits/
+aesthetic_reviews/
+shadow_training*/
+_ref_preview/
+_review/
+_intake/
+_tpl/
+_tpl_new/
+_srv/
+
+# 根目录成品与素材（单文件常超 100 MB）
+/*.pptx
+/*.pdf
+/*.docx
+/*.zip
+*.bundle
+
+# 探针产出的渲染图（体积大、可重跑）
+docs/research/**/renders*/
+docs/research/**/*.png
+docs/research/**/*.jpg
